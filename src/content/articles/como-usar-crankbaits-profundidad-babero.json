@@ -1,0 +1,189 @@
+{
+  "id": 290,
+  "slug": "como-usar-crankbaits-profundidad-babero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "senuelos-de-pesca",
+  "title": "Cómo saber a qué profundidad baja un crankbait según su babero",
+  "metaDescription": "Aprende a leer la inclinación del babero (Squarebill, Medium y Deep Diver), cómo influye el grosor del sedal y cómo provocar rebotes en rocas y troncos.",
+  "primaryKeyword": "como saber profundidad crankbait segun babero",
+  "secondaryKeywords": [
+    "senuelos pesca mar rio",
+    "minnows vinilos eging",
+    "pesca depredadores",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Strike King KVD Squarebill",
+    "Rapala DT-6"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Crankbaits (Squarebill / Medium / Deep)",
+    "diameterOrSize": "Profundidad 0,5 m a 6 m+",
+    "capacityOrAction": "Flotante / Flotación rápida",
+    "environment": "Agua dulce (ríos y embalses)",
+    "modality": "Spinning y Baitcasting"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1220,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La profundidad de natación de un crankbait depende directamente de la longitud y el ángulo de su babero respecto al cuerpo: cuanto más largo y paralelo al eje longitudinal sea el babero, más profundo buceará el señuelo. Un babero corto e inclinado casi a 45° (Squarebill) trabaja entre 0,6 y 1,5 metros, mientras que un babero largo y casi horizontal (Deep Diver) puede alcanzar entre 3 y 6 metros.",
+  "products": [
+    {
+      "name": "Strike King KVD Squarebill",
+      "badge": "🏆 Rey entre Obstáculos",
+      "bestFor": "Orillas con ramas, rocas y coberturas someras (0,9–1,5 m)",
+      "gearType": "Crankbait Squarebill",
+      "diameterOrWeight": "10,6 g (1.5) / 17,7 g (2.5)",
+      "capacityOrSpec": "Profundidad: 0,9 a 1,8 m",
+      "priceRange": "9–13 € / $8–$12",
+      "keySpecs": [
+        "Babero cuadrado de policarbonato resistente a impactos",
+        "Acción errática sin sonajero interno (Silent) para peces presionados",
+        "Flotabilidad rápida para librar troncos al detener la recogida",
+        "Anzuelos triples de alta penetración"
+      ],
+      "pros": [
+        "Rebota en piedras y madera sin engancharse con facilidad",
+        "Movimiento de búsqueda lateral ('hunting') muy provocador",
+        "Fácil de lanzar con caña de baitcasting M o MH"
+      ],
+      "cons": [
+        "No baja por debajo de los 2 metros",
+        "Con viento fuerte de cara pierde algo de distancia"
+      ],
+      "analysis": "El Strike King KVD 1.5 Squarebill es la referencia absoluta para entender cómo funciona un babero cuadrado y corto. Su ángulo pronunciado de unos 45 grados hace que el babero choque primero contra cualquier tronco sumergido o piedra de orilla, obligando al cuerpo del señuelo a dar un quiebro lateral violento manteniendo los triples protegidos hacia arriba. Ese cambio brusco de ritmo —conocido como 'deflection'— es precisamente lo que dispara el ataque reflejo de un black bass o un lucio apostado en la sombra.",
+      "queryES": "Strike King KVD 1.5 Squarebill señuelo",
+      "queryUS": "Strike King KVD 1.5 Squarebill crankbait"
+    },
+    {
+      "name": "Rapala DT-6",
+      "badge": "🎯 Precisión en Profundidad",
+      "bestFor": "Escalonados de roca y taludes a 1,8 metros exactos",
+      "gearType": "Crankbait Medium Diver",
+      "diameterOrWeight": "12 g / 5 cm",
+      "capacityOrSpec": "Profundidad calibrada: 1,8 m (6 pies)",
+      "priceRange": "11–15 € / $10–$13",
+      "keySpecs": [
+        "Cuerpo de madera de balsa de flotabilidad viva",
+        "Babero delgado de policarbonato que baja rápido a su cota",
+        "Sonajero interno sutil (Balsa + Cámara)",
+        "Equilibrado para alcanzar su profundidad máxima en pocos metros de recogida"
+      ],
+      "pros": [
+        "Mantiene la profundidad nominal (1,8 m) durante gran parte del lance",
+        "Vibración muy natural propia de la madera de balsa",
+        "Lanza lejos y recto gracias a su lastre interno"
+      ],
+      "cons": [
+        "La madera de balsa es más delicada ante golpes fuertes contra hormigón",
+        "Menor resistencia a dientes de lucio que el plástico ABS"
+      ],
+      "analysis": "La serie DT (Dives-To) de Rapala resuelve la duda de todo pescador mostrando la profundidad exacta en pies directamente en el nombre: el DT-6 baja a 6 pies (1,8 metros), el DT-10 a 3 metros y el DT-16 a casi 5 metros. Gracias a su babero fino y alargado en ángulo cerrado, el DT-6 desciende en picado nada más empezar a recoger, pasando mucho más tiempo en la zona de picada útil que un crankbait convencional.",
+      "queryES": "Rapala DT-6 crankbait señuelo",
+      "queryUS": "Rapala DT-6 Dives-To crankbait"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Anatomía del babero: ángulo, longitud y forma",
+      "level": 2,
+      "paragraphs": [
+        "Al mirar un crankbait de perfil, el babero actúa como un alerón invertido: la presión del agua sobre su cara superior empuja el señuelo hacia el fondo mientras la línea tira hacia adelante. Dos variables definen hasta dónde bajará: el ángulo de salida respecto a la nariz del pez artificial y la superficie total de la pala.",
+        "Cuando el babero es corto y forma un ángulo cercano a 45 grados hacia abajo, ofrece resistencia frontal rápida y empuja poco hacia el abismo; son los crankbaits someros y Squarebills. En cambio, cuando el babero es largo, estrecho y casi paralelo al eje del cuerpo (ángulo de 15–20 grados), corta el agua como una cuchilla y dirige el señuelo en picado hacia cotas de 3 a 6 metros."
+      ],
+      "bullets": [
+        "Babero corto a 45° (Squarebill / Wakebait): 0 a 1,5 m de profundidad.",
+        "Babero mediano a 30° (Medium Diver): 1,5 a 2,7 m de profundidad.",
+        "Babero largo a 15° (Deep Diver): 3 a 6+ m de profundidad."
+      ]
+    },
+    {
+      "heading": "Guía visual rápida para clasificar cualquier crankbait",
+      "level": 2,
+      "paragraphs": [
+        "Aunque no conserves la caja original del señuelo, puedes estimar su rango de trabajo en segundos observando la pala y la ubicación de la anilla de atado (cuanto más avanzada sobre el propio babero esté la anilla, más vertical será su descenso)."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de crankbait",
+          "Forma y ángulo del babero",
+          "Profundidad típica",
+          "Escenario óptimo"
+        ],
+        "rows": [
+          [
+            "Shallow / Squarebill",
+            "Corto, ancho o cuadrado (~45°)",
+            "0,5–1,5 m",
+            "Orillas, troncos, piedras someras"
+          ],
+          [
+            "Medium Diver",
+            "Mediano, redondeado (~30°)",
+            "1,5–2,8 m",
+            "Cortados de roca, algas sumergidas"
+          ],
+          [
+            "Deep Diver",
+            "Largo, en cuchara (~15°)",
+            "3,0–6,0 m",
+            "Puntas profundas, taludes y embalses"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo influye el grosor del hilo en la profundidad real",
+      "level": 2,
+      "paragraphs": [
+        "Las profundidades que anuncian los fabricantes suelen estar calculadas con monofilamento o fluorocarbono estándar de 10 lb (aproximadamente 0,26–0,28 mm). Sin embargo, el diámetro del sedal genera resistencia hidráulica: una línea gruesa frena el descenso y levanta el señuelo antes de tiempo.",
+        "Si montas fluorocarbono de 0,25 mm (8–10 lb), el crankbait bajará entre un 10 % y un 15 % más hondo que si utilizas un 0,35 mm (15–17 lb). Del mismo modo, pescar con la puntera de la caña apuntando hacia el agua —incluso sumergida unos centímetros— permite ganar entre 30 y 50 centímetros extra de profundidad en lances largos."
+      ],
+      "callout": {
+        "label": "Técnica del 'Stop & Go' al tocar obstáculo",
+        "text": "Cuando notes que el babero golpea una rama o una piedra en el fondo, detén la manivela medio segundo en lugar de seguir tirando a ciegas. La flotabilidad del crankbait lo hará retroceder unos centímetros hacia arriba, librando el enganche y provocando picadas justo en la pausa."
+      }
+    },
+    {
+      "heading": "Velocidad de carrete y caña adecuada para pescar con babero",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual con los crankbaits de babero grande es utilizar carretes de ratio muy rápido (7.5:1 o superior). Recoger demasiado deprisa cansa la muñeca por la enorme tracción del babero y hace que el señuelo pierda su ritmo natural.",
+        "Para Medium y Deep Divers funciona mucho mejor un carrete de ratio contenido (5.4:1 a 6.4:1) combinado con una caña de acción moderada o mezcla de carbono y fibra de vidrio. Esa puntera más elástica absorbe la vibración continua del señuelo y deja que el depredador succione el crankbait sin arrancárselo de la boca al clavar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué un crankbait se viene a la superficie cuando recojo muy rápido?",
+      "answer": "Si el señuelo se ladea y sube hacia la superficie al acelerar, suele deberse a una anilla de atado descentrada tras golpear una roca. Endereza suavemente el ojal metálico con unos alicates hacia el lado contrario al que se desvía."
+    },
+    {
+      "question": "¿Es mejor pescar crankbaits con trenzado o con fluorocarbono?",
+      "answer": "Para aguas claras y crankbaits de profundidad, el fluorocarbono de 0,26–0,31 mm (10–14 lb) es superior porque se hunde y tiene la elasticidad justa para no perder peces con anzuelos triples. El trenzado se usa con bajo largo de fluorocarbono si buscas lances máximos."
+    },
+    {
+      "question": "¿Qué diferencia práctica hay entre un babero cuadrado y uno redondeado?",
+      "answer": "El babero cuadrado (Squarebill) tiene esquinas que rebotan lateralmente al chocar contra madera o piedra, reduciendo enganches y creando quiebros erráticos. El babero redondeado es más estable en aguas abiertas y alcanza cotas más profundas."
+    },
+    {
+      "question": "¿Cómo sé si mi crankbait está tocando el fondo correctamente?",
+      "answer": "Notarás pequeños golpes secos en la puntera de la caña seguidos de una ligera pérdida de vibración durante una fracción de segundo. Si raspas el fondo cada tres o cuatro vueltas de manivela, estás en la profundidad perfecta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-senuelos-spinning-mar-lubina",
+    "mejores-jibioneras-eging-calamar-sepia",
+    "rapala-original-floating-x-rap-analisis",
+    "mejores-senuelos-black-bass-lucio-agua-dulce"
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "id": 71,
+  "slug": "shimano-catana-fe-carrete-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "carretes-de-pesca",
+  "title": "Shimano Catana FE: análisis, capacidad de hilo y opiniones",
+  "metaDescription": "Evaluamos el renovado Shimano Catana FE (1000 a 4000): cuerpo G-Free, bobina AR-C, metros reales de monofilamento/trenzado y comparativa frente a Sienna.",
+  "primaryKeyword": "shimano catana fe analisis opiniones",
+  "secondaryKeywords": [
+    "carrete spinning surfcasting",
+    "capacidad hilo bobina",
+    "freno agua salada",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Shimano Catana FE",
+    "Shimano Sienna FG",
+    "Shimano Sedona FJ",
+    "Daiwa Ninja LT"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Carrete spinning freno delantero",
+    "diameterOrSize": "Tallas 1000, C2000, 2500, C3000 y 4000",
+    "capacityOrAction": "Freno 3 a 8,5 kg / Ratio 5.0:1 – 6.2:1",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning ligero, medio, boya y fondo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "9 min de lectura",
+  "wordCount": 1874,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Shimano Catana FE es uno de los carretes de spinning de acceso más equilibrados del mercado gracias a su cuerpo G-Free, que desplaza el centro de gravedad hacia la caña, y a su bobina AR-C de aluminio que mejora el lance y reduce pelucas. Por unos 40–55 €, ofrece una suavidad superior al Sienna FG y capacidades generosas de hilo en tallas 2500, C3000 y 4000.",
+  "comparisonTable": {
+    "caption": "Shimano Catana FE frente a sus rivales directos en Amazon (referencia talla 2500 / 3000)",
+    "headers": [
+      "Modelo",
+      "Rodamientos",
+      "Freno máx.",
+      "Peso aprox.",
+      "Diferencia clave"
+    ],
+    "rows": [
+      [
+        "Shimano Catana FE",
+        "3+1 BB",
+        "4 kg (2500) / 8,5 kg (4000)",
+        "260 g (2500)",
+        "Cuerpo G-Free + bobina AR-C"
+      ],
+      [
+        "Shimano Sienna FG",
+        "3+1 BB",
+        "4 kg (2500) / 8,5 kg (4000)",
+        "250 g (2500)",
+        "Sin sistema de oscilación Varispeed II"
+      ],
+      [
+        "Shimano Sedona FJ",
+        "3+1 BB",
+        "4 kg (2500) / 11 kg (4000)",
+        "240 g (2500)",
+        "Engranaje Hagane + SilentDrive"
+      ],
+      [
+        "Daiwa Ninja LT",
+        "4+1 BB",
+        "10 kg (2500/3000)",
+        "240 g (2500)",
+        "Freno ATD más potente y cuerpo más ligero"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shimano Catana FE",
+      "badge": "🏆 Protagonista del Análisis",
+      "bestFor": "Spinning polivalente, trucha, black bass y lubina ligera",
+      "gearType": "Carrete spinning con cuerpo G-Free y bobina AR-C",
+      "diameterOrWeight": "230 g (1000) a 320 g (4000)",
+      "capacityOrSpec": "Freno 3–8,5 kg / 3+1 rodamientos / Varispeed II",
+      "priceRange": "40–58 € / $",
+      "keySpecs": [
+        "Cuerpo G-Free Body para menor fatiga en la muñeca",
+        "Bobina de aluminio forjado en frío con labio AR-C",
+        "Oscilación Varispeed II de bobinado uniforme",
+        "Disponible en versiones estándar y HG (alta velocidad)"
+      ],
+      "pros": [
+        "Bobinado muy limpio apto tanto para nylon como para trenzado PE",
+        "Equilibrio excelente en cañas de spinning de 2,10 m a 2,70 m",
+        "Disponibilidad de tallas desde 1000 hasta 4000HG"
+      ],
+      "cons": [
+        "No incluye bobina de repuesto en la caja",
+        "Sin sellado específico para inmersiones en agua salada"
+      ],
+      "analysis": "La generación FE supone un salto notable frente al antiguo Catana FD. Shimano ha incorporado por fin el diseño G-Free Body en esta gama de entrada, acercando el tornillo sinfín y el peso principal hacia el portacarretes para que la caña cabecee mucho menos durante jornadas largas de lance y recogida. Su bobina AR-C con labio biselado reduce el diámetro de las espiras al salir, evitando enredos cuando pescamos con trenzados finos de 0,13 a 0,18 mm. Además, el sistema Varispeed II cruza las vueltas de hilo con dos velocidades variables para que no se claven entre sí bajo presión. No es un carrete pensado para jigging pesado ni inmersiones continuas en el rebalaje, pero como primer equipo serio de spinning en río, embalse o espigón, cumple con creces y ofrece una progresividad de freno muy noble.",
+      "queryES": "Shimano Catana FE carrete spinning",
+      "queryUS": "Shimano Catana FE spinning reel"
+    },
+    {
+      "name": "Shimano Sienna FG",
+      "badge": "💸 Alternativa Más Económica",
+      "bestFor": "Iniciación, pesca a boya y cañas secundarias",
+      "gearType": "Carrete spinning gama básica",
+      "diameterOrWeight": "205 g (1000) a 320 g (4000)",
+      "capacityOrSpec": "Freno 3–8,5 kg / 3+1 rodamientos",
+      "priceRange": "28–38 € / $",
+      "keySpecs": [
+        "Bobina AR-C de aluminio con buen labio de salida",
+        "Cuerpo XT-7 resistente a golpes leves",
+        "Relación de giro 5.0:1 en 2500 y 5.2:1 en 4000",
+        "Mantenimiento sencillo con acceso rápido"
+      ],
+      "pros": [
+        "Precio muy accesible para presupuestos ajustados",
+        "Mecánica fiable para pesca ocasional con monofilamento",
+        "Buena disponibilidad de tallas en Amazon"
+      ],
+      "cons": [
+        "Bobinado menos homogéneo que el Catana FE con trenzados finos",
+        "Algo más de holgura en la manivela tras uso intensivo"
+      ],
+      "analysis": "El Shimano Sienna FG comparte estética roja y negra y la misma cifra nominal de rodamientos (3+1) que el Catana FE, por lo que muchos pescadores dudan entre ambos. La diferencia real está en la calidad del bobinado y la ergonomía: el Sienna carece de Varispeed II y del diseño G-Free más refinado del Catana, lo que se nota si montas hilo trenzado de 0,14 mm o si lanzas durante cuatro horas seguidas. Si vas a pescar con nylon de 0,25 mm a fondo ligero, corcho o trucha ocasional, el Sienna cumple sobradamente y ahorra unos 15 euros; para spinning activo con artificiales, el Catana FE merece la pequeña inversión extra.",
+      "queryES": "Shimano Sienna FG carrete",
+      "queryUS": "Shimano Sienna FG spinning reel"
+    },
+    {
+      "name": "Shimano Sedona FJ",
+      "badge": "⚙️ Salto de Gama Recomendado",
+      "bestFor": "Spinning frecuente en mar y embalse",
+      "gearType": "Carrete spinning con engranaje Hagane",
+      "diameterOrWeight": "215 g (1000) a 290 g (4000)",
+      "capacityOrSpec": "Freno 3–11 kg / SilentDrive / 3+1 BB",
+      "priceRange": "68–85 € / $",
+      "keySpecs": [
+        "Engranaje principal Hagane forjado en frío",
+        "Tecnología SilentDrive que elimina holguras internas",
+        "Mayor potencia de freno en tallas 3000 y 4000",
+        "Peso contenido en toda la serie"
+      ],
+      "pros": [
+        "Giro notablemente más silencioso y sólido bajo carga",
+        "Mayor durabilidad de corona y piñón con señuelos de tracción",
+        "Freno de hasta 11 kg en talla 4000"
+      ],
+      "cons": [
+        "Cuesta entre 25 y 30 euros más que el Catana FE",
+        "Tampoco incluye bobina adicional de serie"
+      ],
+      "analysis": "Si tu presupuesto permite subir un peldaño respecto al Catana FE, el renovado Shimano Sedona FJ incorpora dos tecnologías clave de gamas superiores: engranajes Hagane forjados en frío y arquitectura SilentDrive. En acción de pesca con paseantes, crankbaits o vinilos plomados, la sensación de recogida es mucho más compacta y libre de vibraciones. También eleva el freno máximo en talla 4000 hasta los 11 kg, aportando un extra de autoridad ante anjovas, lucios o robalos en corriente. Frente al Catana FE, el Sedona FJ es mejor inversión si pescas más de dos veces por semana.",
+      "queryES": "Shimano Sedona FJ carrete spinning",
+      "queryUS": "Shimano Sedona FJ spinning reel"
+    },
+    {
+      "name": "Daiwa Ninja LT",
+      "badge": "🔥 Principal Rival Directo",
+      "bestFor": "Spinning ligero-medio y máxima suavidad de giro",
+      "gearType": "Carrete spinning concepto Light & Tough",
+      "diameterOrWeight": "210 g (1000) a 280 g (4000)",
+      "capacityOrSpec": "Freno ATD 5–12 kg / 4+1 rodamientos",
+      "priceRange": "48–65 € / $",
+      "keySpecs": [
+        "Freno ATD progresivo sin tirones iniciales",
+        "Rotor Air Rotor más ligero y equilibrado",
+        "Engranaje Tough Digigear de gran suavidad",
+        "Gran variedad de bobinas estándar y compactas"
+      ],
+      "pros": [
+        "Peso inferior a igualdad de talla frente al Catana FE",
+        "Freno más potente (hasta 10 kg en talla 2500)",
+        "Inercia de arranque muy ligera"
+      ],
+      "cons": [
+        "El guía-hilos requiere limpieza frecuente en agua salada",
+        "Asa del pick-up algo más fina en versiones antiguas"
+      ],
+      "analysis": "El Daiwa Ninja LT es el competidor natural del Shimano Catana FE en Amazon. A un precio muy cercano, el modelo de Daiwa ofrece un peso ligeramente menor gracias al concepto LT y un freno ATD de 10 kg en talla 2500 que responde con extrema suavidad en la arrancada del pez. En mano, el Ninja LT transmite una sensación más aérea, mientras que el Catana FE destaca por la solidez del pick-up Shimano y un cuerpo ligeramente más robusto al tacto. Cualquiera de los dos es una apuesta segura; la elección suele depender de si prefieres la ligereza del Air Rotor o la ergonomía G-Free de Shimano.",
+      "queryES": "Daiwa Ninja LT carrete spinning",
+      "queryUS": "Daiwa Ninja LT spinning reel"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tabla real de capacidad de hilo del Shimano Catana FE (1000 a 4000)",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos fuertes del Shimano Catana FE es que conserva bobinas de capacidad profunda estándar (salvo en versiones compactas C3000 que comparten cuerpo 2500 con bobina más honda). Conocer cuántos metros exactos caben en cada talla te evita comprar bobinas de hilo insuficientes o tener que rellenar media bobina con cinta.",
+        "En la siguiente tabla recogemos los datos oficiales de monofilamento y una estimación realista de trenzado PE equivalente teniendo en cuenta el diámetro real en el agua."
+      ],
+      "table": {
+        "headers": [
+          "Talla Catana FE",
+          "Ratio / TMV",
+          "Capacidad Nylon (mm / m)",
+          "Capacidad Trenzado PE aprox.",
+          "Freno máx."
+        ],
+        "rows": [
+          [
+            "1000",
+            "5.0:1 / 66 cm",
+            "0,18-170 / 0,20-140 / 0,25-90",
+            "PE #0.6 (0,13 mm) ~ 150 m",
+            "3,0 kg"
+          ],
+          [
+            "2500",
+            "5.0:1 / 73 cm",
+            "0,25-160",
+            "PE #1.0 (0,16 mm) ~ 210 m",
+            "4,0 kg"
+          ],
+          [
+            "2500HG",
+            "6.2:1 / 91 cm",
+            "0,25-160",
+            "PE #1.0 (0,16 mm) ~ 210 m",
+            "4,0 kg"
+          ],
+          [
+            "C3000",
+            "5.0:1 / 73 cm",
+            "0,25-210 / 0,30-130",
+            "PE #1.5 (0,20 mm) ~ 220 m",
+            "8,5 kg"
+          ],
+          [
+            "4000",
+            "5.2:1 / 83 cm",
+            "0,30-180 / 0,35-130",
+            "PE #2.0 (0,23 mm) ~ 240 m",
+            "8,5 kg"
+          ],
+          [
+            "4000HG",
+            "5.8:1 / 93 cm",
+            "0,30-180 / 0,35-130",
+            "PE #2.0 (0,23 mm) ~ 240 m",
+            "8,5 kg"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo de carga óptima",
+        "text": "Si montas una bobina estándar de 150 metros de trenzado de 0,16 mm en un Catana FE 2500 o C3000, añade debajo unos 60–90 metros de nylon 0,25 mm como cama (backing) para dejar la bobina perfectamente llena a 1,5 mm del borde."
+      }
+    },
+    {
+      "heading": "Qué talla elegir: 2500, C3000 o 4000",
+      "level": 2,
+      "paragraphs": [
+        "La talla 1000 está orientada a cañas ultraligeras de 1,80 a 2,10 metros para trucha en arroyo, rockfishing o pesca vertical ligera. La 2500 es la más equilibrada para black bass, lucio ligero y spinning en ría con cañas de acción 5–20 g o 7–28 g.",
+        "Por su parte, la C3000 comparte exactamente el mismo tamaño de cuerpo que la 2500, pero monta una bobina más profunda y eleva el freno máximo de 4 kg a 8,5 kg, siendo la opción predilecta para quienes buscan polivalencia en costa con lubinas y bailas. La talla 4000 (y 4000HG para recogida rápida de 93 cm por vuelta) es la indicada para cañas de 2,70 m a 3,00 m, lances largos en playa y señuelos de 20 a 45 gramos."
+      ]
+    },
+    {
+      "heading": "Comportamiento en agua salada y mantenimiento básico",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el Shimano Catana FE no cuenta con juntas de goma X-Protect como gamas superiores (Ultegra o Stradic), puede utilizarse sin problemas en mar desde espigón, playa o embarcación ligera siempre que sigas una rutina mínima. Al volver a casa, cierra el freno a tope para que no entre humedad en los discos, pasa un paño húmedo con agua dulce por el cuerpo y el guía-hilos, y lubrica el rodamiento del guía-hilos cada pocas salidas con una gota de aceite fino."
+      ],
+      "bullets": [
+        "Evita sumergir el carrete en agua salada o apoyarlo directamente en arena seca.",
+        "Afloja el freno por completo al guardarlo para no aplastar los discos de fieltro.",
+        "Comprueba que el tornillo de la manivela queda firme tras cada jornada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar el Shimano Catana FE (y cuándo subir al Sedona)",
+    "paragraphs": [
+      "El Shimano Catana FE es una compra sobresaliente si buscas un carrete fiable entre 40 y 55 euros para iniciarte con garantías o completar una segunda caña de spinning, eging o boya. Su combinación de cuerpo G-Free, bobina AR-C y oscilación Varispeed II resuelve el principal defecto de los carretes baratos: las pelucas al lanzar hilo trenzado.",
+      "Solo te recomendaría saltar al Shimano Sedona FJ o al Daiwa Ninja LT si pescas con mucha frecuencia en mar abierto con señuelos pesados de fuerte tracción, donde un engranaje forjado en frío o un freno superior a 10 kg aportan mayor margen de durabilidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Shimano Catana FE sirve para pescar en el mar?",
+      "answer": "Sí, puede utilizarse en agua salada para spinning costero, eging o pesca a fondo ligera. No lleva sellado hermético contra inmersiones, por lo que basta con evitar que se moje por completo, limpiarlo con un paño húmedo en agua dulce al regresar y lubricar el guía-hilos periódicamente."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Catana FE 2500 y el C3000?",
+      "answer": "Ambos comparten el mismo tamaño compacto de cuerpo y el mismo peso aproximado (260 g), pero el C3000 monta una bobina de mayor capacidad (210 m de 0,25 mm frente a 160 m) y un freno más potente de 8,5 kg frente a los 4 kg del 2500."
+    },
+    {
+      "question": "¿Viene con bobina de repuesto incluida?",
+      "answer": "No. Al igual que la mayoría de carretes actuales de Shimano en esta franja de precio, el Catana FE se comercializa únicamente con una bobina de aluminio principal."
+    },
+    {
+      "question": "¿Qué versión elegir: ratio normal o HG (High Gear)?",
+      "answer": "Elige el ratio normal (5.0:1 / 5.2:1) para recogidas pausadas con vinilos, cucharillas o crankbaits. Elige la versión HG (5.8:1 / 6.2:1) si pescas en corrientes fuertes, con paseantes rápidos en superficie o necesitas recoger línea velozmente al perder contacto con el señuelo."
+    }
+  ],
+  "relatedSlugs": [
+    "tamanos-carretes-pesca-1000-2500-4000-8000-guia",
+    "que-significan-letras-carretes-shimano-daiwa-c-s-hg-xg",
+    "como-regular-freno-carrete-pesca-porcentaje-linea",
+    "ratio-recogida-tmv-carrete-lento-vs-rapido"
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": 170,
+  "slug": "rodamientos-carrete-pesca-cuantos-son-necesarios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-de-pesca",
+  "title": "Cuántos rodamientos necesita un carrete (calidad vs cantidad)",
+  "metaDescription": "Por qué 4 rodamientos sellados de acero inoxidable en Shimano o Daiwa rinden mucho mejor que 14 rodamientos sin sellar en carretes genéricos baratos.",
+  "primaryKeyword": "cuantos rodamientos debe tener un carrete de pesca",
+  "secondaryKeywords": [
+    "carrete spinning surfcasting",
+    "capacidad hilo bobina",
+    "freno agua salada",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Shimano Sedona FJ",
+    "Okuma Ceymar"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Rodamientos a bolas (BB) y antirretroceso (RB)",
+    "diameterOrSize": "Configuraciones 3+1 a 7+1",
+    "capacityOrAction": "Acero inoxidable sellado vs acero al carbono",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning, surfcasting y baitcasting"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1221,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un carrete de pesca de spinning o surfcasting necesita entre 4 y 6 rodamientos a bolas bien ubicados (3+1 a 5+1 contando el antirretroceso) para ofrecer un giro suave y duradero. Un modelo de marca reconocida como Shimano o Daiwa con 3+1 rodamientos sellados de acero inoxidable rinde mucho mejor y dura más años que un carrete genérico barato que anuncia 12 o 14 rodamientos sin sellar.",
+  "products": [
+    {
+      "name": "Shimano Sedona FJ",
+      "badge": "🏆 Ejemplo de 3+1 Real",
+      "bestFor": "Spinning polivalente en agua dulce y costa ligera con fiabilidad mecánica",
+      "gearType": "Carrete spinning HAGANE Gear",
+      "diameterOrWeight": "240 g (talla 2500) / 280 g (4000)",
+      "capacityOrSpec": "3+1 rodamientos sellados + engranaje forjado en frío",
+      "priceRange": "65–85 € / $",
+      "keySpecs": [
+        "3 rodamientos de bolas de acero inoxidable + 1 rodamiento de rodillos (antirretroceso)",
+        "Tecnología SilentDrive heredada de gamas superiores",
+        "Engranaje principal HAGANE y bobina AR-C"
+      ],
+      "pros": [
+        "Gira más fino y silencioso con 3+1 rodamientos que modelos baratos de 10+1",
+        "Ausencia casi total de holguras en el eje del piñón"
+      ],
+      "cons": [
+        "El pomo de la manivela y el guiahilos no llevan rodamientos extra en talla básica"
+      ],
+      "analysis": "El Shimano Sedona FJ demuestra perfectamente por qué la cifra de rodamientos en la caja engaña. Con solo 3 rodamientos de bolas y 1 de rodillos, la precisión de su mecanizado y el diseño SilentDrive logran un giro sedoso y sin vibraciones, manteniendo el piñón centrado bajo carga.",
+      "queryES": "Shimano Sedona FJ carrete spinning",
+      "queryUS": "Shimano Sedona FJ Spinning Reel"
+    },
+    {
+      "name": "Okuma Ceymar",
+      "badge": "⚙️ Gran Suavidad 7+1",
+      "bestFor": "Quien busca máxima suavidad inicial en presupuesto contenido",
+      "gearType": "Carrete spinning grafito anticorrosión",
+      "diameterOrWeight": "227 g (talla C-30)",
+      "capacityOrSpec": "7+1 rodamientos (6+1 en tallas pequeñas)",
+      "priceRange": "45–65 € / $",
+      "keySpecs": [
+        "7 rodamientos de bolas + 1 antirretroceso infinito Quick-Set",
+        "Rotor de flujo ciclónico (CFR) que acelera el secado",
+        "Piñón de latón mecanizado con precisión"
+      ],
+      "pros": [
+        "Excelente relación suavidad-precio para agua dulce y mar ligero",
+        "Ligero y muy cómodo para spinning de trucha o black bass"
+      ],
+      "cons": [
+        "En agua salada intensa requiere aclarado cuidadoso tras cada salida"
+      ],
+      "analysis": "El Okuma Ceymar representa el equilibrio bien hecho cuando una marca solvente sí añade rodamientos útiles (hasta 7+1) en puntos clave como el guiahilos y ambos lados de la corona, ofreciendo un giro muy suelto por debajo de los 65 €.",
+      "queryES": "Okuma Ceymar carrete spinning",
+      "queryUS": "Okuma Ceymar Spinning Reel"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El mito comercial de los 12 o 14 rodamientos en carretes baratos",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar carretes económicos en internet es habitual encontrar modelos genéricos sin marca conocida que presumen en letras grandes de montar 12+1 o 14+1 rodamientos por menos de 30 €. Muchos pescadores principiantes asumen que más bolas equivalen automáticamente a un carrete mejor y más suave.",
+        "En la práctica ocurre justo lo contrario. Para encajar catorce rodamientos en un presupuesto tan bajo, el fabricante utiliza acero al carbono sin tratamiento anticorrosión, con tolerancias imprecisas y sin sellado lateral. Además, colocan rodamientos minúsculos en lugares irrelevantes —como dos dentro del pomo plástico de la manivela o en tapas decorativas— que se gripan con la primera salpicadura de salitre o grano de arena."
+      ]
+    },
+    {
+      "heading": "Qué significan las cifras 3+1, 5+1 o 7+1 y dónde van ubicados",
+      "level": 2,
+      "paragraphs": [
+        "En las especificaciones técnicas de cualquier carrete verás la cifra dividida en dos números, por ejemplo 5+1. El primer número indica los rodamientos a bolas tradicionales (BB, Ball Bearings) y el '+1' corresponde al rodamiento de rodillos unidireccional (RB, Roller Bearing), encargado del antirretroceso instantáneo que impide que la manivela gire hacia atrás cuando clavas un pez.",
+        "Los cinco puntos realmente críticos donde un rodamiento de calidad marca la diferencia son: dos apoyos en los extremos del eje de la corona (uno a cada lado de la manivela), dos apoyos en el eje del piñón (sistema X-Ship o equivalente para que no flexe al recoger peso) y un rodamiento bien sellado dentro del guiahilos para evitar torsión en la línea."
+      ],
+      "table": {
+        "headers": [
+          "Ubicación en el carrete",
+          "Importancia mecánica",
+          "Qué pasa si falta o lleva casquillo",
+          "Prioridad en agua salada"
+        ],
+        "rows": [
+          [
+            "Eje del piñón (superior e inferior)",
+            "Muy alta",
+            "El piñón cabecea bajo carga y pierde fuerza",
+            "Crítica (sellado)"
+          ],
+          [
+            "Lados de la corona principal (2)",
+            "Muy alta",
+            "Holgura lateral en manivela y desgaste prematuro",
+            "Alta"
+          ],
+          [
+            "Antirretroceso (+1 rodillos)",
+            "Esencial",
+            "Retroceso brusco al clavar (en carretes antiguos)",
+            "Crítica (no lubricar en exceso)"
+          ],
+          [
+            "Guiahilos (Line Roller)",
+            "Alta en spinning",
+            "El hilo roza y se retuerce (line twist)",
+            "Crítica (aclarar tras pescar)"
+          ],
+          [
+            "Pomo de manivela y eje bobina",
+            "Secundaria (confort)",
+            "Un casquillo de teflón bien engrasado cumple bien",
+            "Baja (los pomos se oxidan fácil)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Rodamientos sellados vs abiertos y acero inoxidable vs híbridos",
+      "level": 2,
+      "paragraphs": [
+        "Más importante que contar cuántas bolas lleva el carrete es saber de qué material están hechas y si cuentan con tapas laterales (sellado o blindado). Los rodamientos de acero inoxidable tratado (como los S A-RB de Shimano o los CRBB de Daiwa) resisten muchísimo mejor la humedad salina que los rodamientos estándar de acero cromado.",
+        "Un rodamiento sellado incorpora retenes de goma o metal que mantienen la grasa limpia dentro y bloquean la entrada de polvo o sal. Por eso un Shimano Sedona o un Daiwa Legalis con 3+1 o 5+1 rodamientos inoxidables sigue girando suave tras tres temporadas, mientras un carrete barato de 14 rodamientos abiertos empieza a rascar y hacer ruido metálico al tercer mes."
+      ],
+      "callout": {
+        "label": "Dato técnico sobre casquillos",
+        "text": "En carretes de gama media-baja para agua salada, un casquillo de teflón o latón autolubricado dentro del pomo de la manivela suele dar menos problemas a largo plazo que un micro-rodamiento barato que se bloquea con la primera gota de salitre."
+      }
+    },
+    {
+      "heading": "Cuántos rodamientos elegir según tu modalidad de pesca",
+      "level": 2,
+      "paragraphs": [
+        "Para spinning ligero o medio y surfcasting recreativo, un conjunto de 4+1 o 5+1 rodamientos de una marca contrastada (Shimano, Daiwa, Penn, Okuma) cubre todas las zonas críticas de transmisión y guiahilos. Subir a 6+1 u 8+1 aporta un extra de finura en el eje de la bobina (muy útil para frenos suaves en líneas ultraligeras de 0,10-0,14 mm) y en el pomo.",
+        "En carretes de baitcasting para black bass o lucio sí cobran protagonismo dos rodamientos adicionales: los que sujetan el eje del tambor (spool bearings), ya que determinan qué tan libre gira la bobina para lanzar señuelos ligeros de 5 a 10 gramos sin frenarse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué un carrete de 3+1 rodamientos puede costar más que uno de 12+1?",
+      "answer": "Porque pagas por la precisión del mecanizado de los engranajes, la rigidez del cuerpo para que no flexe y la calidad del acero inoxidable sellado de esos 4 rodamientos, frente a 13 piezas de acero barato sin sellar montadas en un molde plástico impreciso."
+    },
+    {
+      "question": "¿Se pueden cambiar los casquillos plásticos de un carrete por rodamientos reales?",
+      "answer": "Sí, en muchos carretes de Shimano y Daiwa de gama media-baja el pomo de la manivela, el apoyo de la bobina o el sinfín vienen con casquillos de plástico blanco que coinciden con medidas estándar de rodamientos (por ejemplo 4x7x2,5 mm), pudiendo actualizarlos fácilmente."
+    },
+    {
+      "question": "¿Qué rodamiento falla primero en los carretes de pesca en mar?",
+      "answer": "El rodamiento del guiahilos (line roller) es casi siempre el primero en sufrir porque está en contacto continuo con el agua salada que arrastra el hilo en cada recogida. Si notas un chirrido agudo al recoger, conviene limpiarlo o sustituirlo."
+    },
+    {
+      "question": "¿Los rodamientos cerámicos merecen la pena en carretes spinning?",
+      "answer": "En spinning convencional no aportan ventaja real y resultan más ruidosos y frágiles ante golpes. Los rodamientos híbridos cerámicos solo tienen sentido en carretes de baitcasting (especialmente Finesse o BFS) para lanzar microseñuelos a mayor distancia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carretes-spinning-calidad-precio",
+    "mejores-carretes-surfcasting-lance-largo",
+    "shimano-fx-sienna-carrete-analisis-capacidad",
+    "daiwa-ninja-lt-carrete-analisis-opiniones"
+  ]
+}

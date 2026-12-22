@@ -1,0 +1,299 @@
+{
+  "id": 99,
+  "slug": "shimano-nasci-fc-carrete-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "carretes-de-pesca",
+  "title": "Shimano Nasci FC: análisis del sellado CoreProtect para mar y río",
+  "metaDescription": "Análisis técnico de Shimano Nasci FC (1000 a C5000XG): estanqueidad CoreProtect frente al agua salada, bobinado de trenzado y rivales directos en Amazon.",
+  "primaryKeyword": "shimano nasci fc analisis opiniones",
+  "secondaryKeywords": [
+    "carrete spinning surfcasting",
+    "capacidad hilo bobina",
+    "freno agua salada",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Shimano Nasci FC",
+    "Daiwa Fuego LT",
+    "Shimano Miravel",
+    "Shimano Stradic FM"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Carrete spinning gama media-alta",
+    "diameterOrSize": "Tallas 1000 a C5000XG",
+    "capacityOrAction": "Freno 3–11 kg / 5+1 rodamientos",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning mar, eging, trucha y bass"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1670,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Shimano Nasci FC es el carrete de entrada más sólido para pescar en agua salada gracias a su sellado CoreProtect, engranajes HAGANE forjados en frío y sistema SilentDrive. En tallas 2500, C3000 y 4000XG ofrece un bobinado limpio para trenzado PE, freno progresivo de hasta 11 kg y una durabilidad mecánica superior a modelos no sellados como el Sedona, compitiendo directamente con el Daiwa Fuego LT.",
+  "comparisonTable": {
+    "caption": "Comparativa de Shimano Nasci FC frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Peso (talla 2500/3000)",
+      "Freno máx.",
+      "Sellado agua salada",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Shimano Nasci FC",
+        "240 g",
+        "9 kg (11 kg en 4000)",
+        "CoreProtect (cuerpo + pick-up)",
+        "95–125 € / $"
+      ],
+      [
+        "Daiwa Fuego LT",
+        "205 g",
+        "10 kg",
+        "MagSealed en eje principal",
+        "90–120 € / $"
+      ],
+      [
+        "Shimano Miravel",
+        "205 g",
+        "9 kg",
+        "CoreProtect (cuerpo CI4+ ligero)",
+        "120–145 € / $"
+      ],
+      [
+        "Shimano Stradic FM",
+        "225 g",
+        "9 kg (11 kg en 4000)",
+        "X-Protect avanzado",
+        "185–230 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shimano Nasci FC",
+      "badge": "🏆 Mejor Carrete Sellado Calidad-Precio",
+      "bestFor": "Spinning en mar, estuarios, eging y depredadores de río",
+      "gearType": "Carrete spinning freno delantero con CoreProtect",
+      "diameterOrWeight": "205 g (1000) a 305 g (C5000XG)",
+      "capacityOrSpec": "Talla 2500: 0,25 mm / 160 m | PE #1.2 / 150 m",
+      "priceRange": "95–125 € / $",
+      "keySpecs": [
+        "Engranajes HAGANE forjados en frío + X-Ship",
+        "SilentDrive para eliminar holguras en manivela y eje",
+        "Sellado CoreProtect repelente al agua en rotor y cuerpo",
+        "5+1 rodamientos S A-RB blindados"
+      ],
+      "pros": [
+        "Giro muy suave y silencioso desde el primer día",
+        "Resiste salpicaduras de agua salada mucho mejor que el Sedona",
+        "Manivela roscada directa al engranaje sin holguras"
+      ],
+      "cons": [
+        "Algo más pesado que el Daiwa Fuego LT o el Shimano Miravel",
+        "La talla 1000 no incluye pomo de combate en T"
+      ],
+      "analysis": "La generación FC dio al Shimano Nasci un salto de calidad notable al heredar tecnologías de gamas superiores como SilentDrive y la manivela roscada directamente sobre la corona motriz. Esto elimina el típico juego mecánico al detener una recogida en seco durante el twitching o el eging. Su mayor argumento frente a otros carretes de alrededor de 100 euros es el sistema CoreProtect: mediante juntas y tratamientos hidrófobos en el embrague de rodillos y el cuerpo, bloquea la entrada de agua salada sin añadir resistencia al giro. En tallas 2500HG y C3000HG bobina trenzados finos de PE #0.8 a #1.2 de manera uniforme hasta el labio AR-C de la bobina, favoreciendo lances largos y cero pelucas.",
+      "queryES": "Shimano Nasci FC carrete spinning",
+      "queryUS": "Shimano Nasci FC Spinning Reel"
+    },
+    {
+      "name": "Daiwa Fuego LT",
+      "badge": "🪶 Más Ligero en Mano",
+      "bestFor": "Cañas ultraligeras y jornadas largas de spinning fino",
+      "gearType": "Carrete LT con aceite magnético MagSealed",
+      "diameterOrWeight": "205 g (talla 2500)",
+      "capacityOrSpec": "Talla 2500: 0,20 mm / 150 m | Freno ATD 10 kg",
+      "priceRange": "90–120 € / $",
+      "keySpecs": [
+        "Cuerpo Zaion V de carbono ligero",
+        "Sellado MagSealed en el eje principal",
+        "Freno progresivo ATD de hasta 10 kg",
+        "6+1 rodamientos"
+      ],
+      "pros": [
+        "Unos 35 g más ligero que el Nasci en talla 2500",
+        "Arranque de giro extremadamente liviano",
+        "Freno ATD muy progresivo con líneas finas"
+      ],
+      "cons": [
+        "El mantenimiento del MagSealed requiere servicio técnico",
+        "Sensación ligeramente menos aplomada bajo cargas pesadas"
+      ],
+      "analysis": "El Daiwa Fuego LT es el rival histórico del Nasci FC. Su baza principal es el peso reducido gracias al compuesto Zaion V y un rotor muy ágil al iniciar la recogida. Si pescas con cañas de menos de 110 gramos en rockfishing, trucha o eging ligero, notarás esos 35 gramos de diferencia; en cambio, si buscas aplomo para señuelos con mucha pala o mar revuelto, el Nasci transmite mayor robustez.",
+      "queryES": "Daiwa Fuego LT carrete",
+      "queryUS": "Daiwa Fuego LT Spinning Reel"
+    },
+    {
+      "name": "Shimano Miravel",
+      "badge": "⚡ Alternativa Ligera en Cuerpo CI4+",
+      "bestFor": "Pescadores Shimano que priorizan ligereza sobre peso",
+      "gearType": "Carrete spinning MGL rotor CI4+",
+      "diameterOrWeight": "205 g (talla 2500)",
+      "capacityOrSpec": "Talla 2500: 0,25 mm / 160 m | Freno 9 kg",
+      "priceRange": "120–145 € / $",
+      "keySpecs": [
+        "Cuerpo y rotor en carbono CI4+ de baja inercia",
+        "Sellado CoreProtect",
+        "SilentDrive y engranajes HAGANE",
+        "5+1 rodamientos"
+      ],
+      "pros": [
+        "Misma estanqueidad que el Nasci con 35 g menos",
+        "Rotor Magnumlite ideal para paradas y arranques rápidos"
+      ],
+      "cons": [
+        "Cuesta 25–30 € más que el Nasci FC",
+        "El cuerpo de carbono flexa algo más bajo tirones extremos"
+      ],
+      "analysis": "El Shimano Miravel comparte la base interna del Nasci FC pero traslada el cuerpo y el rotor al compuesto de carbono CI4+. Esto lo convierte en un carrete muy reactivo para técnicas de vinilo y eging donde paras y arrancas el señuelo constantemente, aunque a costa de un desembolso ligeramente superior.",
+      "queryES": "Shimano Miravel carrete spinning",
+      "queryUS": "Shimano Miravel Spinning Reel"
+    },
+    {
+      "name": "Shimano Stradic FM",
+      "badge": "👑 Salto a Gama Alta",
+      "bestFor": "Uso intensivo en mar y depredadores potentes",
+      "gearType": "Carrete spinning cuerpo metálico Hagane Body",
+      "diameterOrWeight": "225 g (talla 2500)",
+      "capacityOrSpec": "Talla 4000XG: 0,30 mm / 180 m | Freno 11 kg",
+      "priceRange": "185–230 € / $",
+      "keySpecs": [
+        "Cuerpo metálico HAGANE Body de alta rigidez",
+        "Sellado X-Protect de triple labio",
+        "InfinityXross e InfinityDrive",
+        "Freno Duracross mucho más resistente al desgaste"
+      ],
+      "pros": [
+        "Rigidez y potencia de recuperación muy superiores",
+        "Sellado X-Protect apto para condiciones marinas exigentes"
+      ],
+      "cons": [
+        "Casi duplica el precio del Nasci FC"
+      ],
+      "analysis": "Si pescas 80 o 100 jornadas al año en escolleras batidas por el mar, el Shimano Stradic FM justifica su sobrecoste frente al Nasci gracias a su cuerpo metálico y al sellado X-Protect. Para un uso semanal o mixto entre mar y agua dulce, el Nasci FC cubre el 90 % de las prestaciones por la mitad de presupuesto.",
+      "queryES": "Shimano Stradic FM carrete",
+      "queryUS": "Shimano Stradic FM Spinning Reel"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tecnología interna del Nasci FC: HAGANE, SilentDrive y CoreProtect",
+      "level": 2,
+      "paragraphs": [
+        "Lo que distingue al Shimano Nasci FC de los carretes económicos (como el FX, Sienna o Nexave) es el conjunto de tres tecnologías heredadas de la gama alta. La primera es la corona HAGANE forjada en frío, que ofrece dientes más densos y resistentes al desgaste cuando trabajas señuelos que ofrecen mucha resistencia como crankbaits profundos o jigs.",
+        "La segunda es SilentDrive, que ajusta al milímetro las tolerancias del sinfín y los casquillos para eliminar ruidos y vibraciones al recoger. La tercera, y más valorada por pescadores costeros, es CoreProtect: juntas de estanqueidad en el cuerpo y en el embrague antirretroceso que evitan que el salitre penetre tras salpicaduras o niebla marina."
+      ],
+      "bullets": [
+        "Manivela roscada directamente al engranaje: cero holgura lateral al clavar.",
+        "Bobina AR-C de aluminio con labio biselado para reducir la fricción en el lance.",
+        "Gía-hilos con rodamiento sellado que gira suave bajo tensión de trenzado fino."
+      ]
+    },
+    {
+      "heading": "Tallas del Shimano Nasci FC: capacidades reales y TMV",
+      "level": 2,
+      "paragraphs": [
+        "Elegir la talla correcta dentro de la familia Nasci FC es tan importante como el propio modelo. Recuerda que las siglas C3000 indican un cuerpo compacto de talla 2500 con una bobina ligeramente más profunda y pomo en T, mientras que HG (High Gear) y XG (Extra High Gear) aumentan la relación de engranajes y los centímetros recuperados por vuelta de manivela (TMV)."
+      ],
+      "table": {
+        "headers": [
+          "Talla Nasci FC",
+          "Ratio / TMV",
+          "Peso",
+          "Capacidad nylon / PE",
+          "Escenario ideal"
+        ],
+        "rows": [
+          [
+            "1000",
+            "5.0:1 / 66 cm",
+            "205 g",
+            "0,20 mm – 140 m / PE #0.8 – 240 m",
+            "Trucha en río, rockfishing ultraligero"
+          ],
+          [
+            "2500HG",
+            "6.2:1 / 91 cm",
+            "240 g",
+            "0,25 mm – 160 m / PE #1.2 – 150 m",
+            "Black bass, eging, spinning ligero mar"
+          ],
+          [
+            "C3000HG",
+            "6.2:1 / 91 cm",
+            "240 g",
+            "0,25 mm – 210 m / PE #1.5 – 270 m",
+            "Spinning polivalente ría, lubina y lucio"
+          ],
+          [
+            "4000XG",
+            "6.2:1 / 99 cm",
+            "285 g",
+            "0,30 mm – 180 m / PE #2.0 – 240 m",
+            "Lubina en playa/escollera, anjova media"
+          ],
+          [
+            "C5000XG",
+            "6.2:1 / 105 cm",
+            "305 g",
+            "0,35 mm – 175 m / PE #2.5 – 260 m",
+            "Spinning pesado, bonito, llampuga ligera"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Nota de mantenimiento en mar",
+        "text": "Aunque CoreProtect protege frente a salpicaduras, el Nasci FC no es un carrete sumergible para pescar dentro de las olas. Tras cada jornada marina, cierra el freno, pasa un paño húmedo con agua dulce y deja secar con la manivela hacia abajo."
+      }
+    },
+    {
+      "heading": "Rendimiento del freno y bobinado con trenzados finos",
+      "level": 2,
+      "paragraphs": [
+        "El freno delantero de fieltro engrasado ofrece entre 3 kg en talla 1000 y 11 kg en tamaños 4000/C5000. En la práctica, entrega hilo de forma muy lineal cuando una lubina o una trucha grande arrancan en corto, sin esos tirones iniciales que parten bajos finos de 0,22 mm.",
+        "El patrón de oscilación de la bobina deposita el trenzado de 8 hebras de forma paralela y uniforme. Si al bobinar un PE #0.8 o #1.0 observas una ligera conicidad hacia arriba o hacia abajo, basta con añadir o retirar una de las arandelas plásticas incluidas en la caja del carrete."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué versión de Shimano Nasci FC comprar según tu caña",
+    "paragraphs": [
+      "Si pescas con una caña de 2,10 a 2,40 metros y acción 5–21 g o 7–28 g para black bass, eging o rías tranquilas, la talla 2500HG o C3000HG equilibrará el conjunto sin añadir peso innecesario. La diferencia práctica entre ambas es la profundidad de la bobina y el pomo en T de la C3000, más cómodo al pelear peces potentes.",
+      "Para cañas de spinning costero de 2,70 a 3,00 metros y acción 15–45 g o 20–60 g frente a oleaje y corriente, sube directamente al 4000XG o al C5000XG. Su mayor corona, freno de 11 kg y recogida de casi un metro por vuelta te permitirán controlar el señuelo en espumeros y despegar las capturas de las rocas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Shimano Nasci FC sirve para pescar en el mar?",
+      "answer": "Sí. Gracias al sellado CoreProtect y a los rodamientos S A-RB resistentes a la corrosión, soporta perfectamente las salpicaduras de agua salada y la humedad marina, siempre que no lo sumerjas y lo endulces por fuera tras cada salida."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Nasci FC 2500 y el C3000?",
+      "answer": "Comparten exactamente el mismo tamaño de cuerpo y peso (240 g). El C3000 tiene una bobina más profunda con mayor capacidad de hilo y suele incorporar pomo en forma de T para mejorar el agarre."
+    },
+    {
+      "question": "¿Shimano Nasci FC o Daiwa Fuego LT, cuál conviene más?",
+      "answer": "El Fuego LT pesa unos 35 g menos y tiene un arranque de rotor muy ligero, ideal para cañas ultraligeras. El Nasci FC transmite mayor solidez de engranajes bajo cargas medias-altas y tiene un mantenimiento más sencillo."
+    },
+    {
+      "question": "¿Cuántos metros de trenzado PE #1.2 caben en el Nasci FC C3000?",
+      "answer": "En la bobina profunda del C3000 caben alrededor de 300 metros de PE #1.2, por lo que conviene poner una cama previa de nylon de 0,25 mm para cargar encima una bobina estándar de 150 metros de trenzado."
+    }
+  ],
+  "relatedSlugs": [
+    "tamanos-carretes-pesca-1000-2500-4000-8000-guia",
+    "que-significan-letras-carretes-shimano-daiwa-c-s-hg-xg",
+    "como-regular-freno-carrete-pesca-porcentaje-linea",
+    "ratio-recogida-tmv-carrete-lento-vs-rapido"
+  ]
+}

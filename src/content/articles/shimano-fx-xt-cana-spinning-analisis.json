@@ -1,0 +1,293 @@
+{
+  "id": 73,
+  "slug": "shimano-fx-xt-cana-spinning-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "canas-de-pesca",
+  "title": "Shimano FX XT Spinning: análisis de medidas, acciones y precio",
+  "metaDescription": "Analizamos la caña de iniciación más buscada de Shimano: blank XT30+Glass, anillas Shimano Hardlite, medidas 2,10 a 2,70 m y qué carrete montarle.",
+  "primaryKeyword": "shimano fx xt cana spinning analisis",
+  "secondaryKeywords": [
+    "cana pesca carbono",
+    "accion lance gramos",
+    "anillas trenzado",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Shimano FX XT 210 / 240 / 270",
+    "Shimano Catana FX",
+    "Daiwa Crossfire Spinning",
+    "Ugly Stik GX2"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Caña spinning carbono XT30 + Glass",
+    "diameterOrSize": "2,10 m (7') / 2,40 m (8') / 2,70 m (9')",
+    "capacityOrAction": "Acciones M (7-21 g), MH (14-40 g) y H (20-50 g)",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning iniciación y polivalente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "10 min de lectura",
+  "wordCount": 1946,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Shimano FX XT Spinning es la caña de acceso más equilibrada del catálogo japonés para quienes buscan fiabilidad real por debajo de los 45 euros. Su blank compuesto de carbono XT30 y fibra de vidrio ofrece una resistencia sobresaliente ante golpes accidentales, mientras que sus anillas Shimano Hardlite permiten pescar tanto con nylon como con trenzado fino. Destaca especialmente en 2,40 m acción MH (14-40 g) para mar y embalse.",
+  "comparisonTable": {
+    "caption": "Comparativa: Shimano FX XT frente a las mejores cañas de spinning de iniciación en Amazon",
+    "headers": [
+      "Modelo",
+      "Material del blank",
+      "Anillas",
+      "Medidas habituales",
+      "Rango de precio"
+    ],
+    "rows": [
+      [
+        "Shimano FX XT",
+        "Carbono XT30 + Fibra de vidrio",
+        "Shimano Hardlite",
+        "2,10 m / 2,40 m / 2,70 m",
+        "32–48 € / $"
+      ],
+      [
+        "Shimano Catana FX",
+        "Carbono Full Carbon + Geofibre",
+        "Shimano Hardlite",
+        "2,10 m / 2,40 m / 2,70 m",
+        "52–72 € / $"
+      ],
+      [
+        "Daiwa Crossfire Spinning",
+        "Fibra de carbono + EVA",
+        "Óxido de aluminio",
+        "2,10 m / 2,40 m / 2,70 m",
+        "38–55 € / $"
+      ],
+      [
+        "Ugly Stik GX2",
+        "Grafito + Fibra de vidrio (Ugly Tech)",
+        "Ugly Tuff acero inoxidable",
+        "1,83 m / 2,13 m / 2,44 m",
+        "48–68 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shimano FX XT 210 / 240 / 270",
+      "badge": "🏆 Mejor Calidad-Precio",
+      "bestFor": "Iniciación seria en spinning de mar y agua dulce",
+      "gearType": "Caña de spinning de 2 tramos enchufables",
+      "diameterOrWeight": "135 g a 215 g según longitud y acción",
+      "capacityOrSpec": "Lances 7-21 g (M), 10-30 g (M), 14-40 g (MH), 20-50 g (H)",
+      "priceRange": "32–48 € / $",
+      "keySpecs": [
+        "Blank XT30 reforzado con fibra de vidrio",
+        "Anillas Shimano Hardlite aptas para trenzado",
+        "Portacarretes Shimano DPS ergonómico",
+        "Empuñadura de EVA partida fácil de limpiar"
+      ],
+      "pros": [
+        "Perdona errores de lance y golpes mejor que cañas de carbono puro",
+        "Anillas de cerámica bien alineadas para evitar nudos",
+        "Amplia variedad de longitudes y gramajes en Amazon"
+      ],
+      "cons": [
+        "Algo más pesada y menos rápida de puntera que la Catana FX",
+        "No incluye tubo rígido de transporte, solo funda de tela"
+      ],
+      "analysis": "La Shimano FX XT sustituye a las clásicas gamas económicas de la marca mejorando el reparto de pesos y el acabado del portacarretes DPS. Al combinar carbono XT30 con un porcentaje controlado de fibra de vidrio, la caña posee una acción progresiva (moderada-rápida) que carga el señuelo con mucha facilidad incluso si el pescador aún no domina el látigo seco del spinning moderno. En su versión de 2,40 metros y acción 14-40 gramos (MH), trabaja con soltura minnows de 12 a 25 gramos, cucharillas, vinilos plomados y paseantes de superficie, aguantando sin problemas embestidas de lubinas, robalos, black bass o lucios medianos. Además, sus anillas Hardlite de óxido de aluminio resisten el roce continuo de líneas trenzadas PE #1.0 a #1.5 sin marcar surcos.",
+      "queryES": "Shimano FX XT cana spinning",
+      "queryUS": "Shimano FX spinning rod"
+    },
+    {
+      "name": "Shimano Catana FX",
+      "badge": "⚡ Más Sensible y Ligera",
+      "bestFor": "Quienes buscan mayor tacto con vinilos y mejor lance",
+      "gearType": "Caña de spinning 2 tramos (Full Carbon + Geofibre)",
+      "diameterOrWeight": "118 g a 195 g",
+      "capacityOrSpec": "Lances 7-21 g, 10-30 g, 14-40 g y 20-50 g",
+      "priceRange": "52–72 € / $",
+      "keySpecs": [
+        "Blank Full Carbon más reactivo y ligero",
+        "Tecnología Geofibre para mayor resistencia a la tracción",
+        "Portacarretes Seaguide XSS ergonómico",
+        "Disponible en acción Fast y Moderate-Fast"
+      ],
+      "pros": [
+        "Transmite mucho mejor la picada sutil en pesca con vinilos",
+        "Pesa menos en la mano tras cuatro horas lanzando",
+        "Recuperación más rápida de puntera al animar paseantes"
+      ],
+      "cons": [
+        "Requiere más cuidado ante golpes secos contra rocas o puertas",
+        "Cuesta entre 18 y 25 euros más que la FX XT"
+      ],
+      "analysis": "La Shimano Catana FX es el escalón inmediatamente superior dentro de la propia marca. Al prescindir de la fibra de vidrio tradicional en favor de carbono completo reforzado con Geofibre, reduce el peso total y acelera la respuesta de la puntera. Si pescas principalmente con vinilos ligeros buscando el fondo o animando jerkbaits a golpe de muñeca, notarás esa nitidez extra frente a la FX XT. Sin embargo, para pesca ocasional o desde escolleras complicadas, la robustez del blank XT30+Glass de la FX XT sigue resultando más indulgente.",
+      "queryES": "Shimano Catana FX spinning",
+      "queryUS": "Shimano Catana spinning rod"
+    },
+    {
+      "name": "Daiwa Crossfire Spinning",
+      "badge": "🎯 Alternativa Directa",
+      "bestFor": "Spinning polivalente en río, pantano y puerto",
+      "gearType": "Caña spinning 2 tramos de carbono",
+      "diameterOrWeight": "125 g a 210 g",
+      "capacityOrSpec": "Medidas 2,10 m a 2,70 m / Acciones 7-28 g a 15-50 g",
+      "priceRange": "38–55 € / $",
+      "keySpecs": [
+        "Blank de fibra de carbono con buena reserva de potencia",
+        "Anillas de óxido de aluminio",
+        "Mango de espuma EVA de alta densidad",
+        "Estética moderna en negro y detalles metálicos"
+      ],
+      "pros": [
+        "Acción algo más rápida que la Shimano FX XT",
+        "Excelente rango 7-28 g en 2,40 m para spinning ligero",
+        "Muy fácil de equilibrar con carretes Daiwa LT 2500/3000"
+      ],
+      "cons": [
+        "Anillado ligeramente más sencillo en los tramos finales",
+        "Menor variedad de acciones pesadas en stock europeo"
+      ],
+      "analysis": "La Daiwa Crossfire Spinning compite euro a euro con la Shimano FX XT. Su blank ofrece una sensación algo más seca y rápida al clavar, lo que beneficia la pesca de black bass o lucioperca con señuelos duros y vinilos plomados. En 2,40 metros con acción 7-28 gramos forma un equipo muy equilibrado junto a un carrete ligero talla 2500 cargado con trenzado de 0,13 mm.",
+      "queryES": "Daiwa Crossfire cana spinning",
+      "queryUS": "Daiwa Crossfire spinning rod"
+    },
+    {
+      "name": "Ugly Stik GX2",
+      "badge": "🛡️ Máxima Resistencia",
+      "bestFor": "Pesca dura, kayak, niños y principiantes sin contemplaciones",
+      "gearType": "Caña spinning carbono y fibra de vidrio maciza en puntera",
+      "diameterOrWeight": "155 g a 240 g",
+      "capacityOrSpec": "Medidas 6'0\" a 8'0\" (1,83 m a 2,44 m)",
+      "priceRange": "48–68 € / $",
+      "keySpecs": [
+        "Puntera Clear Tip casi irrompible en flexión",
+        "Anillas Ugly Tuff de acero inoxidable de una pieza",
+        "Sin insertos cerámicos que puedan saltar por golpes",
+        "Empuñadura EVA antideslizante muy duradera"
+      ],
+      "pros": [
+        "Prácticamente indestructible frente a maltrato y transporte",
+        "No se rompen los anillos cerámicos al caer sobre piedra",
+        "Ideal para llevar en kayak o maletero sin funda rígida"
+      ],
+      "cons": [
+        "Significativamente más pesada y blanda que la Shimano FX XT",
+        "Menor sensibilidad con señuelos ligeros por debajo de 10 gramos"
+      ],
+      "analysis": "Si tu prioridad absoluta es que la caña sobreviva a golpes en rocas, transporte diario en coche o manos inexpertas, la Ugly Stik GX2 es famosa por su puntera de fibra maciza prácticamente irrompible. A cambio de esa tenacidad extrema, sacrifica ligereza y velocidad de puntera respecto a la Shimano FX XT, por lo que resulta menos cómoda para lanzar señuelos pequeños durante horas.",
+      "queryES": "Ugly Stik GX2 spinning",
+      "queryUS": "Ugly Stik GX2 spinning rod"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Análisis del blank XT30+Glass y las anillas Shimano Hardlite",
+      "level": 2,
+      "paragraphs": [
+        "En el segmento por debajo de los 50 euros abundan cañas de fibra de vidrio barata que resultan pesadas y cabezonas. Shimano ha resuelto este problema en la FX XT combinando carbono XT30 como base estructural con un porcentaje medido de fibra de vidrio para aportar tenacidad. El resultado es un blank con nervio suficiente para clavar a distancia, pero con una reserva de flexión que absorbe los cabezazos finales cerca de la orilla.",
+        "Otro punto clave son las anillas Shimano Hardlite. Incorporan bastidores de acero inoxidable ligero con anillos interiores de óxido de aluminio pulido. Aunque no alcanzan la disipación térmica de unas Fuji SIC de gama alta, soportan sin problemas el paso continuo de hilos trenzados de 8 hebras siempre que mantengas las anillas limpias de salitre tras pescar en el mar."
+      ]
+    },
+    {
+      "heading": "Qué medida y acción de Shimano FX XT elegir según tu pesca",
+      "level": 2,
+      "paragraphs": [
+        "Elegir mal la longitud o el rango de lance es la causa número uno de decepción al comprar una caña por internet. La gama FX XT cubre desde modelos cortos de 2,10 metros hasta cañas de 2,70 metros pensadas para ganar distancia desde playa o espigón alto."
+      ],
+      "table": {
+        "headers": [
+          "Modelo Shimano FX XT",
+          "Longitud / Tramos",
+          "Acción de lance (g)",
+          "Escenario y especies ideales"
+        ],
+        "rows": [
+          [
+            "FX XT 210 M",
+            "2,10 m (2 tramos)",
+            "7 – 21 g",
+            "Río con vegetación, kayak, pato, trucha y black bass"
+          ],
+          [
+            "FX XT 240 M",
+            "2,40 m (2 tramos)",
+            "10 – 30 g",
+            "Embalse, puerto, spinning ligero de lubina y jurel"
+          ],
+          [
+            "FX XT 240 MH",
+            "2,40 m (2 tramos)",
+            "14 – 40 g",
+            "Polivalente mar/río: minnows, vinilos, chivos y paseantes"
+          ],
+          [
+            "FX XT 270 MH / H",
+            "2,70 m (2 tramos)",
+            "14 – 40 g / 20 – 50 g",
+            "Costa abierta, escollera alta, playa y piezas combativas"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Regla del punto dulce de lance",
+        "text": "Una caña lanza y trabaja mejor en el centro de su rango declarado. En la Shimano FX XT 240 MH (14-40 g), tus mejores lances llegarán con señuelos de entre 18 y 30 gramos; si lanzas habitualmente paseantes de 8 gramos, elige la versión M (7-21 g o 10-30 g)."
+      }
+    },
+    {
+      "heading": "Qué carrete e hilo equilibran mejor la Shimano FX XT",
+      "level": 2,
+      "paragraphs": [
+        "Para no fatigar la muñeca, el conjunto debe equilibrarse justo delante del pie del portacarretes. En la versión de 2,10 metros (7-21 g), el compañero natural es un carrete talla 2000 o 2500 de entre 210 y 250 gramos —como un Shimano FX 2500, Shimano Sienna 2500 o Daiwa Ninja LT 2500— cargado con trenzado de 0,10 a 0,13 mm.",
+        "Para la polivalente de 2,40 metros (14-40 g) o la de 2,70 metros, sube a un carrete talla 3000 o 4000 con un peso de 250 a 290 gramos y trenzado de 0,16 mm (PE #1.2) rematado con bajo de fluorocarbono de 0,30 a 0,35 mm. Así lograrás una salida de hilo limpia por la primera anilla y suficiente capacidad de bobina (150-200 metros) para frenar carreras largas."
+      ]
+    },
+    {
+      "heading": "Opiniones reales y mantenimiento tras pescar en agua salada",
+      "level": 2,
+      "paragraphs": [
+        "Los compradores en Amazon destacan de forma repetida la rigidez justa y el buen acabado general frente a combos sin marca de precio similar. No es una caña pensada para competición de jigging técnico ni para sentir picadas microscópicas de rockfishing ultraligero, pero cumple con nota en todo lo que pide un pescador recreativo o intermedio.",
+        "Al regresar de la costa, pasa un paño húmedo con agua dulce por las anillas Hardlite y seca la unión macho-hembra entre tramos antes de guardarla en su funda. Un poco de parafina o cera de vela en el enchufe evita que los tramos se queden trabados tras horas de lances."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar tu Shimano FX XT en Amazon",
+    "paragraphs": [
+      "Fíjate siempre en el código exacto del título antes de comprar: la nomenclatura de Shimano indica primero la longitud en centímetros (210, 240, 270) y después la potencia (L, ML, M, MH, H). Si solo vas a tener una caña para salir tanto a pantanos como a puertos o playas tranquilas, la FX XT 240 MH (14-40 g) o la 240 M (10-30 g) son las opciones más versátiles.",
+      "Comprueba también si estás comprando la caña suelta o el combo que incluye carrete Shimano FX prebobinado con monofilamento. Si ya tienes un carrete decente talla 2500 o 3000, comprar la caña suelta y montarle un buen trenzado de 8 hebras te dará el doble de sensibilidad y distancia de lance."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La caña Shimano FX XT sirve para pescar en el mar?",
+      "answer": "Sí, es totalmente válida para spinning ligero y medio en el mar desde puerto, espigón o playa. Sus anillas Shimano Hardlite y el portacarretes resisten el ambiente marino, aunque conviene endulzar las anillas con agua dulce al terminar la jornada."
+    },
+    {
+      "question": "¿Se puede usar hilo trenzado con las anillas de la Shimano FX XT?",
+      "answer": "Sí. Las anillas Hardlite llevan interior cerámico de óxido de aluminio preparado para soportar la fricción del multifilamento trenzado. Se recomienda usar calibres entre 0,10 mm y 0,18 mm según la potencia de la caña."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Shimano FX XT y la Catana FX?",
+      "answer": "La FX XT mezcla carbono XT30 con fibra de vidrio, lo que la hace más barata y muy resistente a golpes. La Catana FX usa blank Full Carbon con Geofibre, resultando más ligera, más rápida y más sensible al tacto."
+    },
+    {
+      "question": "¿Qué tamaño de carrete le pongo a la Shimano FX XT de 2,40 m?",
+      "answer": "Para la versión de 2,40 m en acción 10-30 g o 14-40 g, el tamaño ideal es un carrete talla 3000 (o un 4000 compacto tipo LT). Equilibra perfectamente el mango y ofrece capacidad para unos 150-200 metros de trenzado."
+    }
+  ],
+  "relatedSlugs": [
+    "como-leer-accion-potencia-cana-pesca-gramos-onzas",
+    "como-equilibrar-cana-carrete-hilo-pesca",
+    "cana-telescopica-vs-cana-tramos-enchufable",
+    "carbono-alto-modulo-vs-fibra-vidrio-canas-pesca"
+  ]
+}

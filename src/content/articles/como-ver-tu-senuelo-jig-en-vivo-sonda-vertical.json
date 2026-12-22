@@ -1,0 +1,200 @@
+{
+  "id": 178,
+  "slug": "como-ver-tu-senuelo-jig-en-vivo-sonda-vertical",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "detectores-de-peces-y-sondas",
+  "title": "Cómo ver tu jig o vinilo en tiempo real en una sonda tradicional",
+  "metaDescription": "Configura velocidad de desplazamiento, zoom de fondo y cono de 200 kHz para seguir la subida y bajada del señuelo y provocar ataques al instante.",
+  "primaryKeyword": "como ver el jig en la sonda pesca vertical",
+  "secondaryKeywords": [
+    "sonda pesca gps chirp",
+    "detector peces orilla kayak",
+    "transductor batimetria",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Striker Vivid 4cv",
+    "Lowrance Eagle 5 SplitShot"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Sonda tradicional 2D / CHIRP (200 kHz)",
+    "diameterOrSize": "Transductor bajo el casco o kayak",
+    "capacityOrAction": "Zoom de fondo + A-Scope activado",
+    "environment": "Embalses profundos, lagos y mar",
+    "modality": "Pesca vertical (vertical jigging, slow jigging, dropshot)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1434,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ver tu jig o vinilo en tiempo real en una sonda tradicional (sin necesitar tecnología Live), selecciona la frecuencia de 200 kHz o High CHIRP, desactiva los iconos de peces, aumenta la velocidad de desplazamiento de pantalla al máximo (o 2x–4x), sube la sensibilidad hasta que aparezca un ligero ruido y activa el A-Scope en el lateral derecho para seguir cada subida, parada y ataque al instante.",
+  "products": [
+    {
+      "name": "Garmin Striker Vivid 4cv",
+      "badge": "🏆 Mejor Sonda Compacta para Vertical",
+      "bestFor": "Kayak, pato y embarcaciones ligeras",
+      "gearType": "Sonda GPS de 4,3 pulgadas con transductor GT20-TM",
+      "diameterOrWeight": "Pantalla 4,3\" / 300 g",
+      "capacityOrSpec": "CHIRP tradicional + ClearVü + Quickdraw Contours",
+      "priceRange": "175–215 € / $",
+      "keySpecs": [
+        "Paletas Vivid de alto contraste ideales para distinguir el eco del jig",
+        "Modo Flasher y A-Scope integrados para pesca vertical",
+        "GPS de alta sensibilidad para marcar puntos exactos sobre peces",
+        "Incluye transductor CHIRP 77/200 kHz y ClearVü 455/800 kHz"
+      ],
+      "pros": [
+        "Excelente visibilidad bajo luz solar directa",
+        "Muy fácil de configurar en vertical activando el zoom dividido",
+        "Consumo eléctrico mínimo ideal para baterías de litio pequeñas en kayak"
+      ],
+      "cons": [
+        "Pantalla de 4,3 pulgadas algo justa si divides tres vistas a la vez",
+        "No admite tarjetas cartográficas externas"
+      ],
+      "analysis": "La Garmin Striker Vivid 4cv demuestra que no hace falta gastar miles de euros para pescar en vertical viendo el señuelo en pantalla. Con su transductor GT20-TM en modo High CHIRP o 200 kHz y la vista dividida (sonda completa a la izquierda + zoom de los últimos 3 metros del fondo a la derecha), se dibuja con claridad la línea continua del plomo o jig metálico y se aprecia de inmediato cómo un lucioperca, black bass o dentón despega del lecho para interceptarlo.",
+      "queryES": "Garmin Striker Vivid 4cv sonda",
+      "queryUS": "Garmin Striker Vivid 4cv fishfinder"
+    },
+    {
+      "name": "Lowrance Eagle 5 SplitShot",
+      "badge": "🖥️ Mayor Pantalla y Autoajuste",
+      "bestFor": "Pescadores que buscan pantalla panorámica de 5 pulgadas",
+      "gearType": "Sonda GPS de 5 pulgadas con transductor SplitShot HD",
+      "diameterOrWeight": "Pantalla IPS 5\" / 450 g",
+      "capacityOrSpec": "CHIRP gran angular + DownScan Imaging + Genesis Live",
+      "priceRange": "290–350 € / $",
+      "keySpecs": [
+        "Pantalla IPS legible incluso con gafas de sol polarizadas",
+        "Sonda autoajustable que optimiza ganancia al cambiar de profundidad",
+        "Transductor SplitShot HD con cobertura amplia para mantener el jig dentro del cono",
+        "Ranura microSD para guardar mapas batimétricos Genesis Live"
+      ],
+      "pros": [
+        "La pantalla IPS no oscurece al mirarla de lado con gafas polarizadas",
+        "Cono amplio muy agradecido cuando hay algo de deriva o viento",
+        "Menús intuitivos y conector giratorio seguro"
+      ],
+      "cons": [
+        "Mayor consumo de batería que una pantalla de 4 pulgadas",
+        "Precio más alto que la gama Striker de acceso"
+      ],
+      "analysis": "El mayor enemigo al intentar ver tu vinilo en la sonda es que la deriva del barco saque el señuelo fuera del cono del transductor. La Lowrance Eagle 5 SplitShot destaca por su pantalla IPS de 5 pulgadas (muy cómoda al dividir pantalla entre 2D y Zoom) y un cono CHIRP optimizado que perdona ligeras desviaciones de la línea vertical. Además, permite activar el modo FishReveal o ajustar la velocidad de ping fácilmente para trabajar en aguas de 8 a 30 metros.",
+      "queryES": "Lowrance Eagle 5 SplitShot sonda",
+      "queryUS": "Lowrance Eagle 5 SplitShot fishfinder"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El principio físico: mantener el señuelo dentro del cono del transductor",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar ningún menú de tu sonda, debes entender dónde está mirando el transductor. Una sonda tradicional no ve delante ni a los lados del barco; proyecta un cono invertido directamente hacia el fondo. Si usas la frecuencia de 200 kHz, el cono suele tener una apertura de unos 20 grados, lo que significa que a 10 metros de profundidad el círculo iluminado en el fondo mide apenas 3,5 metros de diámetro.",
+        "Si el viento o la corriente desplazan tu kayak y el hilo entra inclinado en el agua en lugar de caer completamente vertical, el jig saldrá del cono y desaparecerá de la pantalla. Por eso, en pesca vertical conviene colocar el señuelo justo debajo del transductor (en el lateral donde esté montado) y usar un peso suficiente —por ejemplo 14–28 g en embalse o 60–120 g en mar— para mantener la línea perpendicular al agua."
+      ]
+    },
+    {
+      "heading": "Ajustes exactos de pantalla para ver tu jig o vinilo en tiempo real",
+      "level": 2,
+      "paragraphs": [
+        "Los ajustes automáticos de fábrica están pensados para navegar buscando estructuras, no para ver un señuelo estático en vertical. Para transformar tu sonda 2D en una pantalla de pesca vertical en tiempo real, aplica esta configuración específica:"
+      ],
+      "table": {
+        "headers": [
+          "Parámetro de la sonda",
+          "Ajuste recomendado",
+          "Por qué funciona"
+        ],
+        "rows": [
+          [
+            "Frecuencia",
+            "200 kHz o High CHIRP",
+            "Mayor resolución vertical y separación clara entre jig y peces"
+          ],
+          [
+            "Velocidad de desplazamiento (Scroll)",
+            "Máxima (Fast / Ultrascroll)",
+            "Refresca la imagen al instante; ves la caída sin retraso"
+          ],
+          [
+            "Sensibilidad (Ganancia)",
+            "Manual, entre 70 % y 85 %",
+            "Sube hasta ver un leve moteado; así detecta jigs pequeños"
+          ],
+          [
+            "Iconos de pez (Fish ID)",
+            "Desactivado (OFF)",
+            "Los iconos ocultan el trazo real de tu señuelo y del pez"
+          ],
+          [
+            "A-Scope (Barra lateral)",
+            "Activado (ON)",
+            "Muestra en tiempo real lo que ocurre justo bajo el cono sin historial"
+          ],
+          [
+            "Zoom de fondo",
+            "2x o 4x (últimos 3–5 m)",
+            "Amplía la zona donde los depredadores suben a inspeccionar"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Lectura del A-Scope",
+        "text": "La columna estrecha del lado derecho (A-Scope) es tu verdadero radar en directo. Todo lo que aparece en el resto de la pantalla ya es pasado reciente; el A-Scope te muestra al segundo si el pez está subiendo hacia tu vinilo."
+      }
+    },
+    {
+      "heading": "Cómo interpretar la línea del señuelo y la respuesta del depredador",
+      "level": 2,
+      "paragraphs": [
+        "Una vez ajustada la sonda, deja caer el jig hasta el fondo y súbelo unos 30 o 50 centímetros. En la pantalla verás aparecer una línea horizontal continua y fina a esa altura. Si das un pequeño toque con la puntera de la caña, la línea dibujará un diente de sierra idéntico al movimiento de tu mano: esa es la confirmación visual de que estás viendo tu propio señuelo.",
+        "Lo fascinante ocurre cuando un depredador entra en el cono. Al principio verás una línea más gruesa o un arco separándose del fondo o entrando lateralmente a la misma profundidad que tu jig. Si el pez sube rápido hacia tu línea y ambas trazas se funden en una sola banda gruesa roja o amarilla, prepárate porque está inspeccionando el señuelo a centímetros de distancia."
+      ],
+      "bullets": [
+        "Si el pez sube hasta tu jig y se detiene sin morder, dale un leve temblor sin desplazarlo más de 5 cm.",
+        "Si empieza a caer de nuevo hacia el fondo, sube el señuelo 1 metro de golpe para despertar su instinto de persecución.",
+        "Cuando veas que la línea del pez y la del jig se cruzan con fuerza, clava ante la mínima sensación de peso o aflojamiento de hilo."
+      ]
+    },
+    {
+      "heading": "Errores frecuentes que hacen desaparecer el señuelo de la pantalla",
+      "level": 2,
+      "paragraphs": [
+        "El primer fallo es usar una frecuencia demasiado baja (como 50 u 83 kHz) creyendo que un cono más ancho siempre ayuda. Aunque el cono de 83 kHz cubre más área y facilita mantener el jig dentro en días de deriva, pierde nitidez vertical cuando el pez está muy pegado al fondo o entre ramas. Lo ideal es pescar en 200 kHz cuando estás parado sobre el objetivo y cambiar a 83 kHz solo si el viento te saca el señuelo constantemente.",
+        "El segundo error es dejar activado el rechazo de ruido superficial o el filtro de interferencias al máximo. Un filtrado agresivo borra ecos débiles, y un vinilo de 10 cm con cabeza de 14 g genera un eco mucho más débil que el cuerpo de un lucio o un dentón."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede ver un señuelo pequeño en una sonda portátil tipo Deeper?",
+      "answer": "Sí, especialmente en la Deeper PRO+ 2 y CHIRP+ 2 usando el modo 'Pesca en hielo' o activando el flasher vertical en la app Fish Deeper, aunque debes mantener la sonda fija sobre el señuelo con el brazo articulado o anclada."
+    },
+    {
+      "question": "¿Por qué veo dos líneas cuando bajo mi jig?",
+      "answer": "Es habitual ver una línea fina más arriba que corresponde al esmerillón, al nudo de unión o a un plomo split shot, y una línea más marcada debajo que es el propio jig o la cabeza plomada."
+    },
+    {
+      "question": "¿Funciona esta técnica con DownScan o ClearVü?",
+      "answer": "Los haces de escaneo fotográfico (455/800 kHz) emiten un abanico muy fino longitudinalmente y no son ideales para ver un señuelo en estático. Para seguir tu jig en directo utiliza siempre la pantalla 2D tradicional / CHIRP."
+    },
+    {
+      "question": "¿Qué peso mínimo de plomo se ve bien a 15 metros de profundidad?",
+      "answer": "A 15 metros con una sonda bien ajustada en 200 kHz se distingue sin problemas una cabeza plomada de 10 a 14 gramos o un jig metálico de 20 gramos. Por debajo de 7 gramos cuesta distinguirlo si hay corriente o algas en suspensión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sondas-detectores-peces-orilla-kayak-barco",
+    "garmin-striker-vivid-4cv-5cv-sonda-analisis",
+    "mejores-sondas-pesca-portatiles-lanzables-movil",
+    "mejores-sondas-pesca-gps-chirp-kayak-barco"
+  ]
+}

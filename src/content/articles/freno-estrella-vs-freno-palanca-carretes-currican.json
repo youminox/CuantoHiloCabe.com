@@ -1,0 +1,203 @@
+{
+  "id": 318,
+  "slug": "freno-estrella-vs-freno-palanca-carretes-currican",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-de-pesca",
+  "title": "Freno de estrella vs freno de palanca (lever drag) en curricán",
+  "metaDescription": "Diferencias prácticas de preset de freno (Strike / Full), capacidad de lance y facilidad de ajuste en combate desde embarcación.",
+  "primaryKeyword": "freno estrella vs freno palanca carrete currican",
+  "secondaryKeywords": [
+    "carrete spinning surfcasting",
+    "capacidad hilo bobina",
+    "freno agua salada",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Penn Squall II Level Wind",
+    "Shimano TLD 25"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Carretes multiplicadores (Star Drag vs Lever Drag)",
+    "diameterOrSize": "Tamaños 15–50 lb / 20–80 lb",
+    "capacityOrAction": "Control progresivo vs preset Strike/Full",
+    "environment": "Mar abierto y embarcación",
+    "modality": "Curricán, brumeo y pesca de fondo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El freno de estrella (star drag) ofrece un giro libre de bobina más limpio para lanzar señuelos y resulta más económico y sencillo de mantener, ideal para curricán ligero y pesca de fondo. El freno de palanca (lever drag) permite preconfigurar la presión exacta de clavada (Strike) y máxima (Full) con una sola mano, siendo el estándar en curricán de altura y grandes pelágicos.",
+  "products": [
+    {
+      "name": "Penn Squall II Level Wind",
+      "badge": "🏆 Referencia en Freno de Estrella",
+      "bestFor": "Curricán costero, pesca de fondo y principiantes en embarcación",
+      "gearType": "Carrete multiplicador con devanador y freno de estrella",
+      "diameterOrWeight": "Tallas 15 / 20 / 30 (480–590 g)",
+      "capacityOrSpec": "Freno HT-100 de carbono / Relación 4.9:1",
+      "priceRange": "110–145 € / $",
+      "keySpecs": [
+        "Discos de freno HT-100 en carbono suaves incluso tras horas de combate",
+        "Devanador automático (Level Wind) que reparte el hilo uniformemente",
+        "Marco y placas laterales de grafito ligero resistente a la corrosión",
+        "Acceso rápido al mantenimiento de engranajes mediante placa lateral"
+      ],
+      "pros": [
+        "Muy fácil de usar gracias al guía-hilos automático",
+        "Bobina con giro libre excelente para soltar plomos o lanzar cebos",
+        "Precio contenido y mecánica muy probada en agua salada"
+      ],
+      "cons": [
+        "No sabes exactamente cuántos kilos de freno llevas sin usar dinamómetro",
+        "El devanador puede ser un punto débil frente a carreras explosivas de grandes atunes"
+      ],
+      "analysis": "El Penn Squall II Level Wind ejemplifica por qué el freno de estrella sigue dominando el curricán costero ligero y la pesca a fondo desde embarcación. Su combinación de discos de carbono HT-100 y devanador automático evita que el pescador tenga que guiar el trenzado o el monofilamento con el pulgar durante la recogida. Para buscar bacoretas, bonitos, llampugas, lubinas al curri o pargos en piedra entre 15 y 30 libras, ofrece una suavidad sobresaliente y un mantenimiento muy sencillo al volver a puerto.",
+      "queryES": "Penn Squall II Level Wind carrete",
+      "queryUS": "Penn Squall II Level Wind reel"
+    },
+    {
+      "name": "Shimano TLD 25",
+      "badge": "🥇 Clásico de Curricán Lever Drag",
+      "bestFor": "Curricán de altura, atunes, marlines y grandes dorados",
+      "gearType": "Carrete multiplicador con freno de palanca (Lever Drag)",
+      "diameterOrWeight": "695 g / Talla 25",
+      "capacityOrSpec": "Capacidad 550 m de 0.45 mm / Freno máx. 10 kg (22 lb)",
+      "priceRange": "160–210 € / $",
+      "keySpecs": [
+        "Cuerpo monocasco de grafito ligero inmune a la corrosión marina",
+        "Palanca de freno con tope Strike programable mediante dial lateral",
+        "4 rodamientos A-RB sellados de acero inoxidable",
+        "Sin devanador para soportar carreras de alta velocidad sin averías"
+      ],
+      "pros": [
+        "Ajuste exacto y repetible del freno en segundos durante el combate",
+        "Fiabilidad legendaria en barcos de chárter de todo el mundo",
+        "Gran capacidad de línea para dejar trabajar piezas de porte"
+      ],
+      "cons": [
+        "Requiere guiar el hilo con el pulgar al recoger",
+        "No está diseñado para lanzar señuelos largos desde la borda"
+      ],
+      "analysis": "El Shimano TLD 25 es posiblemente el carrete de freno de palanca más popular de la historia para curricán medio y altura ligera. Su palanca permite calibrar antes de salir de puerto el punto Strike exacto —normalmente entre el 25 % y el 33 % de la resistencia de la línea— y volver a él a ciegas incluso de noche o en medio de una picada múltiple. Sin devanador que frene la salida en una arrancada violenta, aguanta décadas de uso marino con un simple endulzado tras cada jornada.",
+      "queryES": "Shimano TLD 25 carrete",
+      "queryUS": "Shimano TLD 25 lever drag reel"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona mecánicamente cada sistema de freno",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos carretes comparten una silueta cilíndrica similar, el modo en que comprimen los discos de freno es totalmente distinto. En un carrete de freno de estrella (star drag), una rueda dentada en forma de estrella situada junto a la manivela gira sobre un eje roscado y presiona un paquete de arandelas pequeñas situadas en el lateral del engranaje principal.",
+        "En un carrete de freno de palanca (lever drag), un disco de freno de gran diámetro —a menudo recubierto de carbono o titanio— va montado directamente sobre el lateral de la propia bobina. Al empujar la palanca hacia delante, una leva ejerce presión axial uniforme sobre ese disco gigante, disipando mucho mejor el calor durante carreras largas."
+      ],
+      "bullets": [
+        "Star Drag: discos múltiples pequeños junto a la manivela; ajuste por giros de estrella.",
+        "Lever Drag: disco único de gran superficie junto a la bobina; ajuste lineal por palanca.",
+        "Disipación térmica: el freno de palanca mantiene la presión estable tras 300 metros de carrera."
+      ]
+    },
+    {
+      "heading": "El concepto Strike y Full: por qué manda en pesca de altura",
+      "level": 2,
+      "paragraphs": [
+        "La gran ventaja táctica del freno de palanca es la memoria visual y táctil de su recorrido. Antes de calar las cañas, ajustas el dial lateral con la palanca en posición libre (Free) hasta lograr que en la muesca de Strike el freno suelte hilo exactamente al 25–30 % de la resistencia de tu línea (por ejemplo, 4,5 kg de freno para una línea de 30 lb).",
+        "Durante el combate, puedes bajar la palanca para aliviar presión si un pez da saltos cerca del barco, y volver a empujar hasta el tope de Strike con la certeza absoluta de que no vas a partir la línea. Si necesitas frenar al animal antes de que entre en un bajo de rocas o enredar otra caña, pulsas el botón de seguridad y llevas la palanca a Full."
+      ],
+      "callout": {
+        "label": "Regla de oro del Lever Drag",
+        "text": "Nunca gires el dial lateral de preajuste (Preset Knob) con la palanca en posición Strike o Full. Hazlo siempre con la palanca atrás del todo en posición Free; de lo contrario, dañarás la rosca y los rodamientos axiales del eje."
+      }
+    },
+    {
+      "heading": "Comparativa directa: Star Drag frente a Lever Drag",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre ambos sistemas depende menos de cuál es 'mejor' en abstracto y más de si vas a lanzar, pescar a fondo o arrastrar señuelos en embarcación."
+      ],
+      "table": {
+        "headers": [
+          "Característica",
+          "Freno de Estrella (Star Drag)",
+          "Freno de Palanca (Lever Drag)"
+        ],
+        "rows": [
+          [
+            "Capacidad de lance (Freespool)",
+            "Excelente (la bobina queda totalmente libre)",
+            "Limitada (roce residual del disco y mayor peso de bobina)"
+          ],
+          [
+            "Repetibilidad del freno",
+            "Baja (es fácil pasarse apretando la estrella)",
+            "Exacta (topes Free, Strike y Full calibrados)"
+          ],
+          [
+            "Disipación de calor en carreras largas",
+            "Media (discos más pequeños)",
+            "Muy alta (gran superficie de disco)"
+          ],
+          [
+            "Presión sobre rodamientos del eje",
+            "Nula al apretar el freno",
+            "Alta en frenos extremos (exige rodamientos robustos)"
+          ],
+          [
+            "Mantenimiento y precio",
+            "Más económico y sencillo",
+            "Más caro y algo más complejo de desmontar"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué el freno de estrella sigue siendo el rey al lanzar",
+      "level": 2,
+      "paragraphs": [
+        "Si practicas slow jigging, pesca a fondo con plomo o lanzas cebos vivos desde playa o embarcación con carretes convencionales, el freno de estrella mantiene una ventaja clara: cuando liberas el embrague, la bobina gira sobre sus rodamientos con fricción casi nula. En un freno de palanca, la bobina pesa más porque carga con el disco de freno y suele sufrir algo de roce lateral si fuerzas el preajuste al máximo.",
+        "Además, en combates rápidos de fondo donde necesitas clavar y bloquear en décimas de segundo, dar un cuarto de vuelta rápida a la estrella con los dedos resulta muy intuitivo."
+      ]
+    },
+    {
+      "heading": "Cuándo dar el salto al freno de palanca en tu barco",
+      "level": 2,
+      "paragraphs": [
+        "Para curricán costero ligero de hasta 15–20 libras (jureles, caballas, pequeños bonitos o lubinas), un buen carrete con freno de estrella y devanador como el Penn Squall II cumple sobradamente y facilita la vida a tripulantes novatos.",
+        "En cuanto empiezas a calar líneas de 30, 50 u 80 libras buscando túnidos, albacoras, dorados de porte o marlines, el freno de palanca pasa de ser un lujo a una necesidad técnica para controlar la tensión con precisión quirúrgica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede lanzar con un carrete de freno de palanca (lever drag)?",
+      "answer": "Se pueden hacer lances cortos bajo mano o soltar cebos a la deriva, pero no están diseñados para lances largos como un freno de estrella. El peso extra del disco en la bobina y la tolerancia del eje provocan menos velocidad de giro y mayor riesgo de enredos al lanzar."
+    },
+    {
+      "question": "¿Por qué muchos carretes de curricán con palanca no llevan devanador?",
+      "answer": "Porque en carreras de 40 o 50 km/h de un atún o pez vela, un guía-hilos móvil añade fricción, puede atrapar dedos o atascarse si el trenzado tira hacia un extremo de la bobina. Repartir el hilo con el pulgar es mucho más fiable en pesca pesada."
+    },
+    {
+      "question": "¿Cómo se calibra correctamente el punto Strike de un carrete lever drag?",
+      "answer": "Monta el carrete en la caña, pasa el hilo por las anillas, ata un dinamómetro o báscula al extremo y pide a alguien que tire con la caña a 45 grados. Con la palanca en Strike, ajusta el dial lateral (siempre volviendo a Free antes de girar el dial) hasta que el freno ceda al 25–30 % de la resistencia de tu línea."
+    },
+    {
+      "question": "¿Qué freno necesita menos mantenimiento tras pescar en el mar?",
+      "answer": "Ambos deben endulzarse con agua dulce suave (sin presión directa) tras cada salida, pero es vital guardar los carretes de palanca en posición Free (sin presión) para no aplastar las arandelas de carbono ni fatigar los muelles internos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carretes-spinning-calidad-precio",
+    "mejores-carretes-surfcasting-lance-largo",
+    "shimano-fx-sienna-carrete-analisis-capacidad",
+    "daiwa-ninja-lt-carrete-analisis-opiniones"
+  ]
+}

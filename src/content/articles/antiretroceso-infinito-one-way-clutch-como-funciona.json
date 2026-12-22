@@ -1,0 +1,187 @@
+{
+  "id": 264,
+  "slug": "antiretroceso-infinito-one-way-clutch-como-funciona",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-de-pesca",
+  "title": "Qué es el antirretroceso infinito y qué hacer si patina en frío",
+  "metaDescription": "Cómo trabaja el rodamiento unidireccional del rotor, por qué nunca debes echar grasa espesa en él y cómo recuperar su bloqueo instantáneo.",
+  "primaryKeyword": "antiretroceso infinito carrete pesca fallo",
+  "secondaryKeywords": [
+    "carrete spinning surfcasting",
+    "capacidad hilo bobina",
+    "freno agua salada",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Shimano Stradic FM",
+    "Daiwa Exceler LT"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Rodamiento unidireccional (One-Way Clutch)",
+    "diameterOrSize": "Carretes spinning y casting",
+    "capacityOrAction": "Bloqueo instantáneo sin juego axial",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning, jigging y surfcasting"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1318,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El antirretroceso infinito es un rodamiento de rodillos unidireccional (one-way clutch) montado bajo el rotor que bloquea al instante el giro inverso de la manivela al clavar un pez. Si patina con frío o humedad, casi siempre se debe a exceso de grasa espesa o salitre en los rodillos cilíndricos; la solución es desmontar el embrague, limpiarlo con alcohol isopropílico o limpiafrenos y aplicar únicamente una gota mínima de aceite muy fino.",
+  "products": [
+    {
+      "name": "Shimano Stradic FM",
+      "badge": "🏆 Mejor Sellado de Embrague en Mar",
+      "bestFor": "Spinning costero invernal y pescadores que exigen cero fallos en el clavado",
+      "gearType": "Carrete spinning con X-Protect y antirretroceso sellado",
+      "diameterOrWeight": "Tallas 2500 a C5000XG (225–290 g)",
+      "capacityOrSpec": "Freno 9–11 kg / Ratio 5.1:1 a 6.2:1",
+      "priceRange": "175–220 € / $",
+      "keySpecs": [
+        "Sellado laberíntico X-Protect sobre el embrague unidireccional",
+        "Elimina la palanca física de antirretroceso para evitar entrada de agua",
+        "Cuerpo Hagane rígido que mantiene alineado el piñón"
+      ],
+      "pros": [
+        "Bloqueo seco e inmediato incluso tras salpicaduras salinas",
+        "Sin juego muerto en la manivela al animar paseantes o jigs",
+        "Muy fiable en mañanas frías por debajo de 5 °C"
+      ],
+      "cons": [
+        "No permite recoger hacia atrás con la manivela (sin palanca)",
+        "Precio de gama media-alta"
+      ],
+      "analysis": "En el Shimano Stradic FM se aprecia por qué los fabricantes eliminaron la clásica palanquita inferior del antirretroceso en los carretes marinos modernos. Al sellar por completo la zona bajo el rotor con la estructura laberíntica X-Protect, el rodamiento unidireccional queda aislado del salitre y de la condensación invernal. El resultado es un clavado directo y sin holguras cuando animas un vinilo o un jig en días fríos de invierno.",
+      "queryES": "shimano stradic fm carrete spinning",
+      "queryUS": "shimano stradic fm spinning reel"
+    },
+    {
+      "name": "Daiwa Exceler LT",
+      "badge": "⚡ Mejor Calidad-Precio con Infinite Anti-Reverse",
+      "bestFor": "Spinning ligero y medio en embalse, río y costa moderada",
+      "gearType": "Carrete spinning con cuerpo Zaion V",
+      "diameterOrWeight": "Tallas 2000 a 5000 (185–245 g)",
+      "capacityOrSpec": "Freno ATD 5–12 kg / Infinite Anti-Reverse",
+      "priceRange": "75–105 € / $",
+      "keySpecs": [
+        "Sistema Infinite Anti-Reverse de bloqueo continuo",
+        "Cuerpo ligero en compuesto de carbono Zaion V",
+        "Rotor AirDrive de baja inercia"
+      ],
+      "pros": [
+        "Peso muy contenido para jornadas largas",
+        "Suavidad notable en recogida desde el primer día",
+        "Buen equilibrio para cañas de spinning de 2,10 a 2,70 m"
+      ],
+      "cons": [
+        "Menor protección frente a inmersión directa en agua salada que gamas selladas"
+      ],
+      "analysis": "El Daiwa Exceler LT demuestra que no hace falta gastar doscientos euros para disfrutar de un antirretroceso instantáneo preciso. Su embrague unidireccional responde sin holguras perceptibles en lances de black bass, trucha o lubina ligera. Eso sí, al no contar con sellado magnético MagSealed como sus hermanos mayores (Fuego o Caldia), conviene no lubricar en exceso el eje principal para evitar que la grasa migre hacia los rodillos del one-way clutch.",
+      "queryES": "daiwa exceler lt carrete spinning",
+      "queryUS": "daiwa exceler lt spinning reel"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona por dentro el rodamiento unidireccional (one-way clutch)",
+      "level": 2,
+      "paragraphs": [
+        "En los carretes antiguos, el bloqueo inverso dependía de un trinquete metálico con muelle que golpeaba unos dientes internos, produciendo ese característico clic-clic y un molesto retroceso de un cuarto de vuelta antes de frenar. El antirretroceso infinito sustituyó ese trinquete por un embrague de rodillos cilíndricos alojado alrededor del casquillo del piñón, justo debajo del rotor.",
+        "Dentro de una jaula de plástico o metal, varios rodillos de acero descansan junto a pequeños muelles planos sobre pistas en forma de cuña. Cuando giras la manivela hacia delante, los rodillos ruedan libres sin resistencia. En el instante en que un pez tira hacia atrás y el piñón intenta invertir el giro, los muelles empujan los rodillos hacia la parte estrecha de la cuña, acuñando el casquillo central al instante con cero milímetros de holgura."
+      ],
+      "bullets": [
+        "Permite clavar en seco sin que la manivela ceda hacia atrás.",
+        "Transmite toda la tensión directamente a los discos del freno de la bobina.",
+        "Mejora la sensibilidad al animar señuelos con toques cortos de puntera (twitching)."
+      ]
+    },
+    {
+      "heading": "Por qué patina el antirretroceso en invierno o tras un mantenimiento",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más temido en plena jornada es clavar una pieza o recoger un paseante y notar que la manivela gira loca hacia atrás, como si hubieras olvidado activar la palanca. Este problema ocurre casi siempre por dos motivos: temperaturas bajas combinadas con grasa espesa, o contaminación por agua y salitre.",
+        "Los muelles que empujan cada rodillo dentro del one-way clutch son diminutos y ejercen una fuerza muy sutil. Si al hacer el mantenimiento en casa aplicas grasa consistente en el eje o dentro del embrague, o si el aceite de fábrica se vuelve viscoso por debajo de 5 °C, los rodillos quedan pegados en su alojamiento abierto y no llegan a acuñar el casquillo cuando el rotor gira hacia atrás."
+      ],
+      "table": {
+        "headers": [
+          "Síntoma observado",
+          "Causa probable",
+          "Solución correcta",
+          "Qué evitar siempre"
+        ],
+        "rows": [
+          [
+            "Patina solo en mañanas frías",
+            "Grasa espesa o aceite denso endurecido",
+            "Limpiar con alcohol isopropílico y usar 1 gota de aceite fino",
+            "Calentar con mechero o echar 3-en-1 común"
+          ],
+          [
+            "Patina tras caída al agua salada",
+            "Sal cristalizada o corrosión en muelles",
+            "Desmontar jaula, lavar en agua dulce y desengrasar",
+            "Seguir pescando forzando el rotor"
+          ],
+          [
+            "Falla de forma intermitente",
+            "Casquillo interior sucio o desgastado",
+            "Pulir casquillo suavemente y revisar muelles",
+            "Echar grasa de litio dentro del rodamiento"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Guía paso a paso para limpiar y recuperar tu one-way clutch",
+      "level": 2,
+      "paragraphs": [
+        "Si tu carrete ha empezado a patinar, no necesitas cambiar de carrete ni sustituir el rodamiento salvo que los muelles estén partidos por óxido. Retira la bobina, desatornilla la tuerca central del rotor y levanta la tapa protectora del embrague. Verás un anillo con rodillos cilíndricos alrededor de un casquillo metálico pulido.",
+        "Extrae el casquillo y limpia tanto esa pieza como el interior de la jaula con alcohol isopropílico o un spray limpiafrenos que no deje residuos, moviendo suavemente los rodillos con un bastoncillo sin sacarlos de sus guías. Una vez completamente seco, aplica una cantidad minúscula (media gota en un palillo) de aceite sintético muy fluido específico para rodamientos de carrete y vuelve a montar."
+      ],
+      "callout": {
+        "label": "Consejo práctico de mantenimiento",
+        "text": "Nunca eches grasa de engranajes ni lubricantes multiusos tipo WD-40 clásico dentro del antirretroceso infinito; el primero bloquea los muelles en frío y el segundo disuelve la lubricación de los rodamientos sellados cercanos."
+      }
+    },
+    {
+      "heading": "El futuro sin palanca: por qué desaparece el interruptor inferior",
+      "level": 2,
+      "paragraphs": [
+        "Muchos pescadores se sorprenden al comprar un carrete moderno de spinning marino y descubrir que ya no trae la palanca trasera para desactivar el antirretroceso. Lejos de ser un recorte de costes, responde a la estanqueidad: esa pequeña varilla que atravesaba la carcasa era el punto de entrada favorito del agua salada y la arena hacia el one-way clutch.",
+        "Al suprimir la palanca y sellar la parte inferior del rotor, el embrague queda mucho más protegido frente a salpicaduras y lluvia, alargando años su funcionamiento sin patinazos. La única desventaja es para quienes pescaban a boloñesa o inglesa cediendo hilo hacia atrás con la manivela en lugar de confiar en el freno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no debe llevar grasa el rodamiento del antirretroceso?",
+      "answer": "Porque la grasa espesa frena el movimiento de los diminutos rodillos y muelles internos, especialmente cuando baja la temperatura. Si los rodillos no avanzan libremente hacia la zona de acuñamiento, el rotor gira hacia atrás y el antirretroceso patina."
+    },
+    {
+      "question": "¿Se puede arreglar en la orilla si empieza a patinar pescando?",
+      "answer": "De forma temporal, sí: a veces basta con girar la manivela rápido hacia delante y atrás un par de veces o calentar ligeramente la zona del rotor con las manos si el fallo es por frío extremo. Sin embargo, al llegar a casa conviene limpiarlo y desengrasarlo a fondo."
+    },
+    {
+      "question": "¿Cuánto cuesta cambiar un rodamiento one-way clutch si está oxidado?",
+      "answer": "Como recambio original suele costar entre 10 y 25 euros según la marca y gama del carrete. Si los muelles se han partido por corrosión marina, es mejor sustituir el conjunto completo que intentar repararlos."
+    },
+    {
+      "question": "¿Los carretes de baitcasting también tienen antirretroceso infinito?",
+      "answer": "Sí, prácticamente todos los carretes de baitcasting modernos incorporan un rodamiento unidireccional en el eje de la manivela (junto al freno de estrella) para ofrecer clavado instantáneo sin retroceso al pescar con vinilos o jigs."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carretes-spinning-calidad-precio",
+    "mejores-carretes-surfcasting-lance-largo",
+    "shimano-fx-sienna-carrete-analisis-capacidad",
+    "daiwa-ninja-lt-carrete-analisis-opiniones"
+  ]
+}

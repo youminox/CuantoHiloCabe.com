@@ -1,0 +1,185 @@
+{
+  "id": 340,
+  "slug": "bateria-12v-carrete-electrico-autonomia-calculo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-de-pesca",
+  "title": "Qué batería 12V necesita un carrete eléctrico de pesca profunda",
+  "metaDescription": "Cálculo de amperios-hora (Ah) en litio LiFePO4 vs AGM para jornadas de 6–8 horas recogiendo plomos de 500 g a 200 metros de profundidad.",
+  "primaryKeyword": "que bateria necesita un carrete electrico de pesca",
+  "secondaryKeywords": [
+    "carrete spinning surfcasting",
+    "capacidad hilo bobina",
+    "freno agua salada",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Daiwa Tanacom 750",
+    "Daiwa Tanacom 1000"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Batería 12V (LiFePO4 vs AGM/Plomo)",
+    "diameterOrSize": "Capacidad 10 Ah a 20 Ah",
+    "capacityOrAction": "Corriente pico 15–30 A · 6–8 h de jornada",
+    "environment": "Mar abierto desde embarcación",
+    "modality": "Pesca gran fondo (150–400 m)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1263,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un carrete eléctrico de gran fondo como el Daiwa Tanacom 750 o 1000 necesita una batería de 12V capaz de entregar picos de 15 a 30 amperios sin caída de voltaje. Para una jornada completa de 6 a 8 horas subiendo plomos de 500 g desde 200 metros, basta una batería de litio LiFePO4 de 12 Ah a 15 Ah (apenas 1,5 kg), mientras que en plomo-AGM conviene subir a 18–22 Ah.",
+  "products": [
+    {
+      "name": "Daiwa Tanacom 750",
+      "badge": "⚡ Estándar Gran Fondo 12V",
+      "bestFor": "Pesca profunda entre 100 y 300 metros con plomos de 300–700 g",
+      "gearType": "Carrete eléctrico 12V DC",
+      "diameterOrWeight": "1.270 g · Velocidad máx. 130 m/min",
+      "capacityOrSpec": "PE #6 / 700 m · Freno máx. 22 kg · Consumo medio 5–12 A",
+      "priceRange": "480–580 € / $",
+      "keySpecs": [
+        "Motor 12V DC con consumo nominal de 4–6 A y pico máximo de 25 A",
+        "Pantalla LCD retroiluminada con contador en metros",
+        "Función Jigging programable y parada automática en superficie",
+        "Bobina de aluminio con 22 kg de freno máximo"
+      ],
+      "pros": [
+        "Consumo eléctrico muy contenido comparado con modelos antiguos",
+        "Compacto y manejable para pescar desde embarcación pequeña o neumática"
+      ],
+      "cons": [
+        "Las pinzas de serie se sulfatan si no se aclaran tras cada salida"
+      ],
+      "analysis": "El Daiwa Tanacom 750 es el referente para iniciar en gran fondo por su equilibrio entre capacidad (700 metros de trenzado PE #6) y eficiencia energética. En subidas normales con un plomo de 500 gramos desde 200 metros consume entre 5 y 8 amperios de media, subiendo a picos de 18–25 A solo cuando hay que arrancar un mero, un besugo grande o un congrio pesado del fondo. Si se conecta a una batería vieja o con voltaje bajo (por debajo de 10,8 V), la electrónica del carrete corta la potencia o muestra errores en pantalla para proteger el motor.",
+      "queryES": "Daiwa Tanacom 750 carrete electrico",
+      "queryUS": "Daiwa Tanacom 750 Electric Reel"
+    },
+    {
+      "name": "Daiwa Tanacom 1000",
+      "badge": "⚓ Máxima Capacidad y Torque",
+      "bestFor": "Fondos de 250–500 metros y plomos de 700–1.000 g",
+      "gearType": "Carrete eléctrico 12V DC alta potencia",
+      "diameterOrWeight": "1.500 g · Velocidad máx. 130 m/min",
+      "capacityOrSpec": "PE #8 / 800 m · Freno máx. 22 kg · Consumo pico 30 A",
+      "priceRange": "540–650 € / $",
+      "keySpecs": [
+        "Bobina de gran capacidad para 800 m de PE #8 o 1.000 m de PE #6",
+        "Potencia de tracción máxima de 64 kg momentáneos",
+        "Cable de alimentación reforzado con pinzas protegidas"
+      ],
+      "pros": [
+        "Sube aparejos pesados de varios anzuelos sin fatigarse",
+        "Reserva de hilo suficiente para derivas fuertes a 350+ metros"
+      ],
+      "cons": [
+        "Exige baterías con BMS que soporten picos de descarga de al menos 30 A"
+      ],
+      "analysis": "Cuando pasas de los 250 metros de profundidad o pescas con chambeles de varios anzuelos y plomos de 800 gramos a 1 kilo, el Daiwa Tanacom 1000 aporta el tambor extra necesario. Su mayor demanda de corriente en los primeros metros de subida exige elegir baterías LiFePO4 con un BMS (sistema de gestión) dimensionado para descargas continuas de 20–30 A, evitando baterías baratas de alarma o patinete que cortan por sobrecarga.",
+      "queryES": "Daiwa Tanacom 1000 carrete electrico",
+      "queryUS": "Daiwa Tanacom 1000 Electric Reel"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo calcular los amperios-hora (Ah) que gastas en una jornada",
+      "level": 2,
+      "paragraphs": [
+        "Para dimensionar la batería sin quedarte tirado a media mañana ni cargar con un bloque de plomo innecesario, basta hacer una cuenta sencilla. Subir un plomo de 500 gramos desde 200 metros a una velocidad media de 100 m/min dura exactamente 2 minutos (0,033 horas). Si durante esa subida el carrete consume una media de 8 amperios, cada recogida completa gasta apenas 0,26 Ah (8 A × 0,033 h).",
+        "En una jornada intensa de 6 a 8 horas en barco, realizando unas 25 a 30 subidas completas entre cambios de cebo y capturas, el consumo real total ronda los 7 a 9 Ah por carrete. Sin embargo, nunca debes comprar una batería justa de 8 Ah: las baterías de plomo-AGM solo permiten aprovechar el 50 % de su capacidad útil sin dañarse, y además necesitas un margen de seguridad para corrientes fuertes o capturas grandes."
+      ]
+    },
+    {
+      "heading": "Litio LiFePO4 vs AGM/Plomo: tabla comparativa real",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia práctica en el barco entre una batería tradicional de plomo-AGM y una moderna de fosfato de hierro y litio (LiFePO4) va mucho más allá del peso."
+      ],
+      "table": {
+        "headers": [
+          "Parámetro",
+          "Litio LiFePO4 (12V 12–15 Ah)",
+          "Plomo / AGM (12V 18–20 Ah)"
+        ],
+        "rows": [
+          [
+            "Capacidad útil real",
+            "85–95 % (~11 a 14 Ah reales)",
+            "50 % (~9 a 10 Ah reales sin dañar placas)"
+          ],
+          [
+            "Peso aproximado",
+            "1,4 – 1,8 kg",
+            "5,5 – 6,5 kg"
+          ],
+          [
+            "Voltaje bajo carga",
+            "Mantiene 12,8–13,1 V estables hasta el final",
+            "Cae rápido a 11,5 V (el carrete pierde velocidad)"
+          ],
+          [
+            "Ciclos de vida útil",
+            "2.000 – 4.000 ciclos",
+            "300 – 500 ciclos"
+          ],
+          [
+            "Precio aproximado",
+            "55 – 95 € / $",
+            "35 – 55 € / $"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué no sirve cualquier batería de litio barata (cuidado con el BMS)",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo muy habitual al comprar baterías de 12V en Amazon es fijarse solo en los amperios-hora (Ah) e ignorar la corriente máxima de descarga continua que admite su placa electrónica interna (BMS). Muchas baterías económicas de 12V 10 Ah diseñadas para luces LED o cámaras tienen un BMS limitado a 10 A de salida.",
+        "Cuando un carrete como el Tanacom 750 o 1000 arranca con un plomo de 700 gramos o un pez grande clavado a 250 metros, pide un pico instantáneo de 20 a 30 amperios. Si el BMS de la batería está limitado a 10 A, cortará la corriente de golpe y apagará la pantalla del carrete en mitad del combate. Asegúrate siempre de que la batería especifique una descarga continua mínima de 20 A a 30 A."
+      ],
+      "callout": {
+        "label": "Conexión directa vs batería portátil",
+        "text": "Evita conectar el carrete eléctrico directamente a la batería de arranque del motor fueraborda si estás fondeado con el motor parado. Usar una batería portátil LiFePO4 dedicada dentro de una caja estanca protege tu electrónica y garantiza que el barco siempre arranque al volver a puerto."
+      }
+    },
+    {
+      "heading": "Consejos de cableado y protección frente al ambiente marino",
+      "level": 2,
+      "paragraphs": [
+        "Los carretes eléctricos sufren caídas de tensión notables cuando las pinzas de cocodrilo están oxidadas o cuando se alarga el cable con secciones finas. Limpia los bornes con un spray dieléctrico o grasa de silicona tras cada salida y revisa que los clips muerdan metal limpio.",
+        "Si pescas con dos carretes eléctricos simultáneos desde el mismo banco portátil, opta por una batería LiFePO4 de 20 a 30 Ah con descarga de 40–50 A para evitar que ambos motores coincidiendo a la vez disparen la protección térmica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas horas dura una batería de 12V 12Ah LiFePO4 con un carrete eléctrico?",
+      "answer": "En pesca de gran fondo a 150–250 metros con plomos de 400–600 g, una batería LiFePO4 de 12 Ah con descarga de 20–30 A cubre cómodamente una jornada completa de 6 a 8 horas (unas 25–35 subidas)."
+    },
+    {
+      "question": "¿Puedo usar una batería de 14,8V de litio (4S NCM) en un Daiwa Tanacom o Shimano BeastMaster?",
+      "answer": "Muchos carretes eléctricos aceptan hasta 15–16V, pero el fabricante recomienda 12V nominales (rango 12V–14,4V de una LiFePO4 4S). Superar los 16V en carga completa puede dañar la placa electrónica del carrete y anular la garantía."
+    },
+    {
+      "question": "¿Por qué se apaga la pantalla del carrete eléctrico justo cuando clavo un pez grande?",
+      "answer": "Es el síntoma clásico de caída de voltaje o corte del BMS: la batería no puede entregar los 20–25 amperios de pico que pide el motor al arrancar con peso, o bien las pinzas están sulfatadas y hacen mal contacto."
+    },
+    {
+      "question": "¿Conviene guardar la batería LiFePO4 cargada al 100 % durante meses?",
+      "answer": "En baterías LiFePO4 es mejor almacenarlas en un lugar fresco y seco alrededor del 50–70 % de carga si no vas a pescar en varios meses, y recargarla al 100 % la noche anterior a la salida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carretes-spinning-calidad-precio",
+    "mejores-carretes-surfcasting-lance-largo",
+    "shimano-fx-sienna-carrete-analisis-capacidad",
+    "daiwa-ninja-lt-carrete-analisis-opiniones"
+  ]
+}

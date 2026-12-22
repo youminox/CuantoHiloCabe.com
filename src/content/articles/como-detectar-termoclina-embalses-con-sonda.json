@@ -1,0 +1,200 @@
+{
+  "id": 150,
+  "slug": "como-detectar-termoclina-embalses-con-sonda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "detectores-de-peces-y-sondas",
+  "title": "Cómo detectar la termoclina en embalses con tu sonda de pesca",
+  "metaDescription": "Por qué en verano los peces se concentran justo encima de la banda térmica de cambio de oxígeno y cómo ajustar la sensibilidad para hacerla visible.",
+  "primaryKeyword": "como ver la termoclina en sonda de pesca",
+  "secondaryKeywords": [
+    "sonda pesca gps chirp",
+    "detector peces orilla kayak",
+    "transductor batimetria",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Striker Vivid 5cv",
+    "Humminbird Helix 5 CHIRP"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Sonda 2D / CHIRP (Frecuencia 200 kHz)",
+    "diameterOrSize": "Banda horizontal continua (5–14 m)",
+    "capacityOrAction": "Ajuste manual de ganancia (+10% a +20%)",
+    "environment": "Embalses, lagos y pantanos profundos",
+    "modality": "Verano e inicio de otoño (estratificación)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1468,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ver la termoclina en tu sonda debes pasar el sonar tradicional 2D o CHIRP a modo manual y subir la sensibilidad (ganancia) entre un 10 % y un 20 % por encima del ajuste automático hasta que aparezca un ligero punteado en pantalla. La termoclina se mostrará como una banda horizontal difusa de ruido y partículas suspendidas, normalmente entre los 5 y 14 metros de profundidad en verano.",
+  "products": [
+    {
+      "name": "Garmin Striker Vivid 5cv",
+      "badge": "🏆 Lectura Clara en 2D",
+      "bestFor": "Ajustar rápidamente la ganancia manual y localizar bandas térmicas en pantanos",
+      "gearType": "Sonda GPS CHIRP 5 pulgadas",
+      "diameterOrWeight": "5\" WVGA / Paletas alto contraste",
+      "capacityOrSpec": "CHIRP 77/200 kHz + ClearVü",
+      "priceRange": "290–360 € / $",
+      "keySpecs": [
+        "Control directo de ganancia en porcentaje con un par de pulsaciones",
+        "7 paletas de colores que facilitan separar ruido de ecos de peces",
+        "Transductor GT20-TM muy sensible a cambios de densidad en el agua",
+        "Registro Quickdraw para cruzar profundidad de termoclina con cortados"
+      ],
+      "pros": [
+        "Permite alternar entre ganancia automática y manual al instante",
+        "Buena separación entre el punteado térmico y el pez pasto",
+        "Fácil de montar en kayak o pato de embalse"
+      ],
+      "cons": [
+        "La vista ClearVü apenas muestra la termoclina; hay que mirarla en 2D",
+        "Sin ranura para mapas comerciales"
+      ],
+      "analysis": "El Garmin Striker Vivid 5cv destaca cuando se trata de ajustar manualmente el sonar para leer cambios de densidad en la columna de agua. Sus paletas de alto contraste permiten asignar colores suaves al retorno débil de la termoclina mientras el alburno y los depredadores brillan en tonos cálidos intensos. Con el transductor GT20 en modo High CHIRP o 200 kHz, basta subir la ganancia del automático al 70–78 % para revelar con claridad la franja exacta donde cae el oxígeno.",
+      "queryES": "garmin striker vivid 5cv sonda gt20",
+      "queryUS": "garmin striker vivid 5cv gt20 transducer"
+    },
+    {
+      "name": "Humminbird Helix 5 CHIRP",
+      "badge": "🎯 Precisión en Vertical",
+      "bestFor": "Pescadores que ajustan rechazo de ruido y sensibilidad para suspender señuelos sobre la termoclina",
+      "gearType": "Sonda GPS Dual Spectrum CHIRP",
+      "diameterOrWeight": "5\" TFT / 800x480 px",
+      "capacityOrSpec": "Dual Spectrum CHIRP + AutoChart Live",
+      "priceRange": "360–450 € / $",
+      "keySpecs": [
+        "Ajuste fino de sensibilidad de 1 a 20 y control de superficie",
+        "Modo Dual Spectrum capaz de aislar peces suspendidos justo sobre la banda",
+        "Compatible con tarjetas LakeMaster y AutoChart Live",
+        "Excelente respuesta en tiempo real sin retardo de imagen"
+      ],
+      "pros": [
+        "Distingue con mucha nitidez un jig suspendido sobre la termoclina",
+        "Ajustes independientes para filtrar ruido superficial sin borrar la banda térmica",
+        "Muy fiable en embalses de gran profundidad"
+      ],
+      "cons": [
+        "Curva de aprendizaje algo mayor en los menús de configuración",
+        "Precio ligeramente superior a otros equipos de 5 pulgadas"
+      ],
+      "analysis": "En embalses profundos donde la lucioperca, el lucio o el black bass se quedan suspendidos a media agua sobre la termoclina, el Humminbird Helix 5 CHIRP ofrece una ventaja clara. Su control granular de sensibilidad y filtrado permite dejar visible esa fina nube horizontal que marca la frontera térmica sin ensuciar toda la pantalla. Así puedes calcular exactamente a cuántos metros de profundidad debes contar para detener un crankbait o bajar un vinilo en vertical.",
+      "queryES": "humminbird helix 5 chirp gps sonda",
+      "queryUS": "humminbird helix 5 chirp gps g3"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es la termoclina y por qué condiciona toda la pesca de verano",
+      "level": 2,
+      "paragraphs": [
+        "Entre finales de primavera y principios de otoño, el sol calienta las capas superficiales de los embalses y lagos profundos. Como el agua caliente es menos densa que el agua fría, el embalse deja de mezclarse y se divide en tres estratos bien diferenciados: el epilimnio superior (cálido y muy oxigenado), el metalimnio o termoclina (una franja estrecha donde la temperatura cae bruscamente) y el hipolimnio inferior (frío, oscuro y con niveles críticos de oxígeno disuelto).",
+        "Por debajo de la termoclina, la descomposición orgánica consume el oxígeno disponible y no hay corrientes que lo renueven hasta que llega el frío otoñal. Por ese motivo, tanto los bancos de alburno y pez pasto como los grandes depredadores evitan bajar al fondo profundo durante julio, agosto y septiembre, concentrándose justo encima de la línea térmica como si hubiera un suelo invisible."
+      ],
+      "bullets": [
+        "Epilimnio: agua cálida y rica en oxígeno; mucha actividad al amanecer y anochecer.",
+        "Termoclina: cambio brusco de 3 a 6 °C en pocos metros; retiene plancton y partículas en suspensión.",
+        "Hipolimnio: agua fría pero pobre en oxígeno; zonas casi desiertas de peces activos en pleno verano."
+      ]
+    },
+    {
+      "heading": "Cómo ajustar tu sonda paso a paso para hacerla visible",
+      "level": 2,
+      "paragraphs": [
+        "Si dejas tu sonda en modo automático, el procesador interpreta la termoclina como ruido molesto y la filtra para mostrarte una pantalla limpia. Para detectarla en pocos segundos, abre la vista de sonar tradicional 2D o CHIRP (no uses DownScan ni SideScan como pantalla principal para esto, ya que suelen atenuar las capas térmicas) y selecciona frecuencia de 200 kHz o High CHIRP.",
+        "Desactiva el ajuste automático de ganancia y sube manualmente la sensibilidad poco a poco hasta que veas un ligero granulado o nieve en toda la columna de agua. Reduce también el rechazo de ruido superficial (Surface Clutter) a nivel bajo o desactivado. En ese momento aparecerá una franja horizontal continua, más densa y algo ondulada, cruzando la pantalla de lado a lado a una profundidad constante."
+      ],
+      "callout": {
+        "label": "Truco rápido de comprobación",
+        "text": "Si ves una línea horizontal que cambia de profundidad cuando pasas por encima de una punta de roca o una vaguada, no es la termoclina: probablemente es ruido eléctrico del motor o una falsa reflexión. La termoclina real se mantiene prácticamente al mismo nivel de profundidad en todo el embalse."
+      }
+    },
+    {
+      "heading": "Parámetros recomendados según el tipo de pantalla y frecuencia",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante gestiona de forma distinta el filtrado de ruido y la potencia de emisión. Ajustar la sonda con criterio evita confundir una banda de plancton con la verdadera frontera térmica o perder la visión de los arcos de peces."
+      ],
+      "table": {
+        "headers": [
+          "Parámetro de sonda",
+          "Ajuste habitual en automático",
+          "Ajuste para ver termoclina",
+          "Efecto en pantalla"
+        ],
+        "rows": [
+          [
+            "Modo de sonar",
+            "Auto CHIRP / DownScan",
+            "Sonar 2D tradicional / 200 kHz",
+            "Mayor sensibilidad a cambios de densidad térmica"
+          ],
+          [
+            "Ganancia / Sensibilidad",
+            "50 % – 60 % (Auto)",
+            "70 % – 82 % (Manual)",
+            "Aparece leve punteado y la banda horizontal"
+          ],
+          [
+            "Filtro de ruido (Noise Reject)",
+            "Medio o Alto",
+            "Bajo o Desactivado",
+            "Deja pasar ecos débiles de microburbujas y plancton"
+          ],
+          [
+            "Velocidad de desplazamiento",
+            "Normal / 1x",
+            "Rápida / 2x o 4x",
+            "Dibuja con más claridad las ondas de la franja"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo pescar cuando ya has localizado la profundidad exacta",
+      "level": 2,
+      "paragraphs": [
+        "Supongamos que tu sonda marca la termoclina a 9 metros de profundidad. Eso significa que buscar luciopercas o black bass arrastrando un vinilo por el fondo a 18 metros será perder el tiempo. Tienes dos escenarios productivos que debes explorar de inmediato con ayuda del plotter y la batimetría.",
+        "El primer escenario son las orillas, puntas de piedra y cortados donde el fondo sube y corta esa cota de los 9 metros: allí la termoclina choca contra la estructura sólida creando autopistas de caza con agua oxigenada y cobertura. El segundo escenario es pescar en aguas abiertas justo entre 1 y 2 metros por encima de la banda térmica usando crankbaits de profundidad, swimbaits plomados o jigs suspendidos en vertical."
+      ],
+      "bullets": [
+        "Marca un waypoint cada vez que veas bolas de pez pasto pegadas a la parte superior de la termoclina.",
+        "Si hay viento fuerte constante durante varios días, la termoclina puede inclinarse y profundizar ligeramente en la orilla que recibe el oleaje.",
+        "En otoño, cuando el agua superficial se enfría, la termoclina desaparece y se produce el 'volteo' del embalse, devolviendo oxígeno a todo el fondo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no veo la termoclina en la vista DownScan o ClearVü?",
+      "answer": "Las frecuencias altas de escaneo fotográfico (455 u 800 kHz) están diseñadas para rebotar en objetos sólidos como madera, roca y peces, filtrando los cambios suaves de densidad del agua. Para ver la termoclina con claridad debes usar siempre el sonar 2D tradicional en 200 kHz o CHIRP."
+    },
+    {
+      "question": "¿A qué profundidad suele formarse la termoclina en embalses de España y LatAm?",
+      "answer": "En la mayoría de embalses profundos de clima templado se sitúa entre los 6 y los 12 metros en pleno verano, pudiendo bajar hasta los 14–16 metros a finales de agosto si el viento mezcla las capas superiores. En presas someras de menos de 5 metros rara vez llega a estabilizarse."
+    },
+    {
+      "question": "¿Debo dejar la sensibilidad alta todo el día después de encontrarla?",
+      "answer": "No es necesario. Una vez que confirmes que la termoclina está, por ejemplo, a 8.5 metros, puedes volver al modo automático o bajar un poco la ganancia para tener una lectura más limpia de los arcos y de tus señuelos, recordando siempre trabajar por encima de esa cota."
+    },
+    {
+      "question": "¿Una sonda portátil lanzable como Deeper también puede detectar la termoclina?",
+      "answer": "Sí. Si activas el modo de visualización avanzado (sonar estrecho o detallado en 290 kHz / 240 kHz) y subes la sensibilidad manualmente desde la aplicación del móvil mientras la recoges despacio en zonas profundas, suele mostrar la franja horizontal de la termoclina."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sondas-detectores-peces-orilla-kayak-barco",
+    "garmin-striker-vivid-4cv-5cv-sonda-analisis",
+    "mejores-sondas-pesca-portatiles-lanzables-movil",
+    "mejores-sondas-pesca-gps-chirp-kayak-barco"
+  ]
+}

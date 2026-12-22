@@ -1,0 +1,200 @@
+{
+  "id": 292,
+  "slug": "diametro-real-vs-diametro-declarado-hilos-trenzados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hilos-y-lineas-de-pesca",
+  "title": "Diámetro real vs declarado en hilos trenzados: por qué no cuadran",
+  "metaDescription": "Explicamos por qué el mercado americano mide en libras y el europeo en mm a menudo subestimados, y cómo afecta eso a los metros que caben en tu carrete.",
+  "primaryKeyword": "diametro real vs declarado hilos trenzados",
+  "secondaryKeywords": [
+    "capacidad bobina carrete",
+    "hilo trenzado pe mm",
+    "fluorocarbono bajo linea",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Shimano Kairiki 8",
+    "Sufix 832 Advanced Superline"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Hilo Trenzado (PE / mm / lb)",
+    "diameterOrSize": "0,10–0,30 mm (PE #0.6–#3.0)",
+    "capacityOrAction": "Equivalencia real en bobina",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning, Jigging y Casting"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1279,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El diámetro declarado en muchos hilos trenzados no coincide con el grosor real porque el trenzado no es un cilindro sólido sino un tejido de 4 u 8 fibras que se aplasta al medirlo con micrómetro. Además, muchas marcas europeas subestiman los milímetros para resultar más atractivas comercialmente, mientras que el estándar japonés PE mide el peso de fibra por longitud (denier), ofreciendo una referencia mucho más fiable para calcular cuántos metros caben en tu carrete.",
+  "products": [
+    {
+      "name": "Shimano Kairiki 8",
+      "badge": "🏆 Referencia en Calibrado PE",
+      "bestFor": "Spinning técnico y eging donde el diámetro real determina el lance",
+      "gearType": "Trenzado 8 Hebras",
+      "diameterOrWeight": "0,10–0,23 mm (PE #0.6–#2.0)",
+      "capacityOrSpec": "Bobinas de 150 m y 300 m",
+      "priceRange": "22–34 € / $25–$38",
+      "keySpecs": [
+        "Trenzado VT Construction Method de perfil muy compacto y redondo",
+        "Marcado claro en milímetros y numeración japonesa PE",
+        "Baja absorción de agua y mínima fricción en anillas",
+        "Disponible en verde mantis, gris acero y naranja alta visibilidad"
+      ],
+      "pros": [
+        "Diámetro real mucho más cercano al declarado que en marcas genéricas",
+        "Silencioso en anillas y excelente salida en lances con señuelos ligeros",
+        "Predecible al calcular la capacidad exacta de bobinas Shallow"
+      ],
+      "cons": [
+        "Exige nudos bien lubricados como el FG para no deslizar",
+        "Pierde algo de tinte superficial tras las primeras jornadas"
+      ],
+      "analysis": "El Shimano Kairiki 8 ilustra bien la ventaja de fabricar siguiendo estándares japoneses estrictos. Gracias a su trenzado denso bajo tensión (VT Construction), las ocho fibras de polietileno quedan muy apretadas, reduciendo los huecos de aire y el aplastamiento en la bobina. En la práctica, un Kairiki 8 de 0,13 mm (PE #0.8) ocupa casi exactamente el espacio previsto en la tabla de tu carrete, permitiéndote cargar 150 metros sin que te sobre hilo ni te falte relleno.",
+      "queryES": "Shimano Kairiki 8 trenzado",
+      "queryUS": "Shimano Kairiki 8 braided line"
+    },
+    {
+      "name": "Sufix 832 Advanced Superline",
+      "badge": "💪 Mejor Resistencia Real",
+      "bestFor": "Pesca entre obstáculos con referencia americana en libras",
+      "gearType": "Trenzado 8 Hebras (7 Dyneema + 1 Gore)",
+      "diameterOrWeight": "0,13–0,33 mm (10–50 lb)",
+      "capacityOrSpec": "Bobinas de 135 m / 250 m / 300 yd",
+      "priceRange": "24–36 € / $22–$34",
+      "keySpecs": [
+        "7 fibras de Dyneema combinadas con 1 fibra de PTFE Gore",
+        "Alta resistencia a la abrasión y perfil redondo estable",
+        "Mínima absorción de agua por el filamento Gore",
+        "Referencia de resistencia real muy honesta en libras"
+      ],
+      "pros": [
+        "Aguanta el roce con piedras y vegetación mejor que un 8x blando",
+        "Se hunde ligeramente más rápido que trenzados puros de PE",
+        "Resistencia real a la rotura frecuentemente superior a la etiqueta"
+      ],
+      "cons": [
+        "Su grosor real es algo mayor que el de un PE japonés equivalente en libras",
+        "Rigidez inicial algo superior hasta que se doma en las primeras salidas"
+      ],
+      "analysis": "El Sufix 832 es el ejemplo perfecto de la diferencia entre el etiquetado americano y el europeo. En Estados Unidos se vende por su resistencia real en libras (por ejemplo, 20 lb = 9,1 kg) y se compara con el diámetro equivalente de un monofilamento (20 lb braid ≈ 6 lb mono, unos 0,23 mm reales). En Europa, algunas tablas lo etiquetan como 0,15 mm o 0,18 mm, pero al bobinarlo en un carrete 3000 comprobarás que ocupa el volumen de un 0,22–0,24 mm real.",
+      "queryES": "Sufix 832 trenzado 250m",
+      "queryUS": "Sufix 832 Advanced Superline braid"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué es físicamente imposible medir un trenzado como un monofilamento",
+      "level": 2,
+      "paragraphs": [
+        "Un monofilamento de nylon o fluorocarbono es un hilo macizo de sección circular constante: si lo mides con un micrómetro digital, obtienes su diámetro exacto. Un hilo trenzado, en cambio, está formado por 4, 8 o 12 microfilamentos de polietileno entrelazados entre sí como una cuerda de escalada en miniatura.",
+        "Al presionar un trenzado con las mordazas de un micrómetro, las fibras se aplastan y se abren lateralmente. Por ese motivo, medirlo por compresión directa arroja lecturas falsas, obligando a usar métodos ópticos sin contacto o a medir el volumen que ocupa al enrollarse bajo tensión en una bobina."
+      ],
+      "bullets": [
+        "Trenzados de 4 hebras: sección más cuadrada y rugosa, suelen abultar más en bobina.",
+        "Trenzados de 8 y 12 hebras: perfil más redondo y compacto a igualdad de carga.",
+        "Revestimientos cerosos o de teflón: añaden micras extra cuando el hilo es nuevo."
+      ]
+    },
+    {
+      "heading": "Mercado americano (libras) vs mercado europeo (mm) vs sistema japonés (PE)",
+      "level": 2,
+      "paragraphs": [
+        "Aquí nace la mayor confusión para el pescador que compra en Amazon. En Estados Unidos y Latinoamérica la normativa prioriza la resistencia real a la rotura: si una bobina marca '20 lb', suele aguantar entre 22 y 28 libras reales antes de partir, pero su grosor físico puede rondar los 0,23–0,26 mm reales aunque la caja sugiera 'equivalente a 6 lb mono'.",
+        "En Europa, muchos distribuidores priorizan comercializar el diámetro más fino posible con la máxima carga en kilos: es habitual ver bobinas marcadas como '0,14 mm – 14 kg', una cifra físicamente imposible para el polietileno actual si el diámetro real fuera 0,14 mm (su grosor real suele superar los 0,20 mm). Por eso, el sistema japonés PE (#0.6, #1.0, #1.5, #2.0) es el más honesto: mide la masa lineal de fibra por cada 9.000 metros, independientemente de lo apretado que esté el tejido."
+      ],
+      "callout": {
+        "label": "Cómo evitar quedarte corto al llenar tu carrete",
+        "text": "Si compras un trenzado europeo barato que promete 0,14 mm y 15 kilos de resistencia, calcula la capacidad de tu bobina como si fuera un monofilamento de 0,20–0,22 mm. De lo contrario, el carrete se llenará antes de tiempo y tendrás que cortar metros."
+      }
+    },
+    {
+      "heading": "Tabla de equivalencia real aproximada: PE japonés vs mm reales vs capacidad",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla te ayuda a traducir las numeraciones de los principales mercados para saber cuánto hilo cabrá realmente en una bobina estándar talla 3000 o 4000."
+      ],
+      "table": {
+        "headers": [
+          "Talla PE Japón",
+          "Diámetro real aprox.",
+          "Resistencia real media",
+          "Capacidad aprox. en carrete 3000"
+        ],
+        "rows": [
+          [
+            "PE #0.6",
+            "0,128–0,14 mm",
+            "4,5–5,5 kg (10–12 lb)",
+            "~230 m"
+          ],
+          [
+            "PE #0.8",
+            "0,148–0,16 mm",
+            "6,0–7,5 kg (14–16 lb)",
+            "~190 m"
+          ],
+          [
+            "PE #1.0",
+            "0,165–0,18 mm",
+            "7,5–9,0 kg (16–20 lb)",
+            "~165 m"
+          ],
+          [
+            "PE #1.5",
+            "0,205–0,22 mm",
+            "10,0–12,5 kg (22–28 lb)",
+            "~135 m"
+          ],
+          [
+            "PE #2.0",
+            "0,235–0,25 mm",
+            "13,0–16,0 kg (30–35 lb)",
+            "~110 m"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo afecta el diámetro real a la distancia de lance y la deriva",
+      "level": 2,
+      "paragraphs": [
+        "Un trenzado cuyo diámetro real es un 25 % más grueso de lo que dice la caja no solo reduce los metros disponibles en tu carrete: también ofrece un 25 % más de resistencia al viento lateral y a la corriente marina. En días de levante o poniente en playa, o pescando a jigging a 50 metros, esa diferencia obliga a subir el peso del señuelo o del plomo para mantener el contacto con el fondo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué un trenzado de 0,16 mm ocupa más espacio en el carrete que un nylon de 0,16 mm?",
+      "answer": "Primero porque su diámetro real suele estar entre 0,19 y 0,22 mm al no estar tan compactado como un monofilamento extruido; y segundo porque su perfil ligeramente ovalado o trenzado deja microespacios entre espiras al enrollarse."
+    },
+    {
+      "question": "¿Es fiable fiarse del número PE japonés?",
+      "answer": "Sí, es la referencia más consistente de la industria. Aunque puede haber ligeras variaciones entre un 4 hebras y un 8 hebras de la misma numeración PE, la cantidad de fibra de polietileno por metro es prácticamente idéntica."
+    },
+    {
+      "question": "¿Cómo sé si una marca está exagerando la resistencia de su trenzado?",
+      "answer": "Desconfía de cualquier trenzado que declare más de 10–11 kg reales por debajo de 0,16 mm. Las fibras comerciales de PE/Dyneema/Spectra tienen un límite físico muy similar entre fabricantes; si marca mucho más peso con menos grosor, el diámetro real está subestimado."
+    },
+    {
+      "question": "¿Qué hago si compro 150 m de trenzado y no me llenan la bobina?",
+      "answer": "Coloca primero una cama de monofilamento económico (backing) de 0,22–0,25 mm hasta rellenar el espacio sobrante, únelo al trenzado mediante nudo Uni-to-Uni o Albright y bobina los 150 m finales bien tensos hasta 1,5 mm del borde."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hilos-trenzados-pesca",
+    "mejores-fluorocarbonos-pesca-bajos-linea",
+    "powerpro-spectra-super-8-slick-v2-analisis",
+    "mejores-hilos-monofilamento-nylon-pesca"
+  ]
+}

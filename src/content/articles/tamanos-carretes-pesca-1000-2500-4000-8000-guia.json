@@ -1,0 +1,216 @@
+{
+  "id": 41,
+  "slug": "tamanos-carretes-pesca-1000-2500-4000-8000-guia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-de-pesca",
+  "title": "Tamaños de carretes de pesca (1000 a 14000): guía de equivalencias",
+  "metaDescription": "Entiende qué significa cada número de talla en Shimano, Daiwa LT, Penn y Okuma, su capacidad real de bobina y qué tamaño elegir para cada modalidad.",
+  "primaryKeyword": "tamanos carretes de pesca 1000 2500 4000 guia",
+  "secondaryKeywords": [
+    "carrete spinning surfcasting",
+    "capacidad hilo bobina",
+    "freno agua salada",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Shimano Sedona FJ",
+    "Daiwa Ninja LT"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Carretes de bobina fija",
+    "diameterOrSize": "Tallas 1000 a 14000",
+    "capacityOrAction": "Ultraligero, spinning, jigging y surfcasting",
+    "environment": "Agua dulce y mar",
+    "modality": "Todas las modalidades"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1437,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El número de talla de un carrete (1000, 2500, 4000, 8000, 14000) indica su tamaño de cuerpo y capacidad de almacenamiento de hilo: a mayor cifra, bobina más grande, freno más potente y más peso. Desde 2017, Shimano y Daiwa LT usan prácticamente la misma escala entre 1000 y 6000, mientras que Penn suele tallar más grande.",
+  "products": [
+    {
+      "name": "Shimano Sedona FJ",
+      "badge": "🏆 Referencia en escala Shimano",
+      "bestFor": "Spinning en todas sus tallas (1000 a C5000)",
+      "gearType": "Carrete de spinning con engranajes Hagane",
+      "diameterOrWeight": "215 g (1000) a 310 g (C5000)",
+      "capacityOrSpec": "Tallas 1000, 2500, C3000, 4000 y C5000",
+      "priceRange": "55–80 € / $",
+      "keySpecs": [
+        "Escala estándar moderna de Shimano de 1000 a 5000",
+        "Tecnología SilentDrive para reducir holguras",
+        "Bobina AR-C de aluminio forjado en frío",
+        "Freno frontal progresivo de 3 a 11 kg según talla"
+      ],
+      "pros": [
+        "Permite elegir exactamente la talla adecuada para cada caña",
+        "Excelente suavidad mecánica en toda la gama",
+        "Muy fiable tanto en río como en costa ligera"
+      ],
+      "cons": [
+        "No incluye bobina extra de repuesto",
+        "Carece de sellado completo para pesca vadeando en mar"
+      ],
+      "analysis": "El Shimano Sedona FJ permite ver con claridad cómo escalan las tallas reales dentro de una misma familia. Un 1000 pesa 215 g con freno de 3 kg para trucha o rockfishing; el 2500 sube a 240 g y 9 kg de freno para bass o spinning medio; y el 4000 alcanza los 280 g con 11 kg de freno para costa o grandes depredadores. Conocer esta progresión evita comprar un carrete descompensado para tu caña.",
+      "queryES": "Shimano Sedona FJ carrete",
+      "queryUS": "Shimano Sedona FJ spinning reel"
+    },
+    {
+      "name": "Daiwa Ninja LT",
+      "badge": "⚡ Mejor ejemplo de tallaje Light & Tough",
+      "bestFor": "Spinning ligero, medio y feeder",
+      "gearType": "Carrete de spinning LT (1000 a 6000)",
+      "diameterOrWeight": "205 g (1000) a 370 g (6000)",
+      "capacityOrSpec": "Disponible en versiones S (Shallow), D (Deep) y XH",
+      "priceRange": "55–80 € / $",
+      "keySpecs": [
+        "Nomenclatura unificada con el estándar del mercado",
+        "Rotor Air Rotor ligero de baja inercia",
+        "Freno ATD de entrega progresiva",
+        "Sufijos claros para profundidad de bobina y ratio"
+      ],
+      "pros": [
+        "Más ligero que las generaciones Daiwa antiguas",
+        "Fácil de emparejar con cañas de 1,80 m a 3,00 m",
+        "Bobina Long Cast ABS que reduce rozamientos"
+      ],
+      "cons": [
+        "El sufijo 'D' (Deep) requiere bastante relleno si usas PE fino",
+        "No diseñado para jigging pesado continuo"
+      ],
+      "analysis": "Con la llegada de la arquitectura LT (Light & Tough), Daiwa abandonó su antigua escala —en la que un Daiwa 2500 antiguo equivalía casi a un Shimano 3000-4000— y se alineó con la numeración universal actual. Hoy un Daiwa Ninja LT 2500 o 4000 tiene un tamaño externo muy similar al de un Shimano equivalente, facilitando muchísimo comparar pesos, capacidades y equilibrio con cualquier caña del mercado.",
+      "queryES": "Daiwa Ninja LT carrete",
+      "queryUS": "Daiwa Ninja LT spinning reel"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué significa cada número de talla en un carrete de pesca",
+      "level": 2,
+      "paragraphs": [
+        "La numeración de los carretes de bobina fija (1000, 2000, 2500, 3000, 4000, 5000, 6000, 8000, 10000 y 14000) nació históricamente en Japón para indicar cuántos metros de un monofilamento concreto cabían en la bobina (por ejemplo, 100 metros de línea japonesa #2 o #4). Aunque hoy cada fabricante introduce variaciones, el número sigue marcando tres cosas clave: el tamaño del chasis, el diámetro de la bobina y la potencia del freno.",
+        "De forma general, entre las tallas 1000 y 5000 nos movemos en el universo del spinning ligero, medio y costero. A partir del tamaño 6000 y 8000 entramos en carretes robustos para jigging, popping y pesca embarcada, mientras que los 10000 y 14000 dominan tanto la pesca pesada de atún y GT como el surfcasting de largo alcance con bobinas cónicas."
+      ],
+      "bullets": [
+        "Tallas 500 a 2000: pesca ultraligera (trucha, rockfishing, ajing, street fishing).",
+        "Tallas 2500 a 3000: spinning polivalente (black bass, lucio ligero, lubina en ría, eging).",
+        "Tallas 4000 a 5000: spinning marino de costa, grandes ríos, feeder pesado y shore jigging.",
+        "Tallas 6000 a 14000: jigging, popping, siluro y surfcasting (en versiones cónicas de largo lance)."
+      ]
+    },
+    {
+      "heading": "Tabla maestra de tamaños de carretes (1000 a 14000)",
+      "level": 2,
+      "paragraphs": [
+        "Esta guía rápida resume el peso orientativo, la capacidad de hilo y la modalidad recomendada para cada rango de talla en el estándar actual."
+      ],
+      "table": {
+        "headers": [
+          "Talla",
+          "Peso orientativo",
+          "Capacidad típica",
+          "Freno habitual",
+          "Modalidad y especies"
+        ],
+        "rows": [
+          [
+            "1000 – 2000",
+            "170 – 225 g",
+            "0,18 mm / 150-180 m",
+            "3 – 5 kg",
+            "Trucha, rockfishing, perca, ajing"
+          ],
+          [
+            "2500 – C3000",
+            "200 – 255 g",
+            "PE #1.0 / 200-300 m",
+            "8 – 10 kg",
+            "Black bass, lucio ligero, lubina, eging"
+          ],
+          [
+            "4000 – C5000",
+            "250 – 315 g",
+            "PE #1.5-#2.0 / 240-320 m",
+            "10 – 12 kg",
+            "Spinning mar, anjova, corvina, shore jigging"
+          ],
+          [
+            "6000 – 8000",
+            "420 – 650 g",
+            "PE #3.0-#4.0 / 300 m",
+            "12 – 20 kg",
+            "Jigging, pesca embarcada, siluro"
+          ],
+          [
+            "10000 – 14000",
+            "550 – 720 g",
+            "PE #5.0-#6.0 / 300 m o 0,20 mm / 300 m (surf)",
+            "15 – 25 kg",
+            "Popping atún/GT o surfcasting de lance largo"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Ojo con los sufijos C, S, D y PG/XG",
+        "text": "Una letra junto al número cambia el carrete por completo: 'C' (Compact) indica cuerpo de una talla inferior con bobina grande; 'S' (Shallow) es bobina poco profunda para trenzado fino; 'D' (Deep) es bobina profunda; y 'PG/HG/XG' indica la velocidad de recogida (lenta, rápida o extra rápida)."
+      }
+    },
+    {
+      "heading": "Equivalencias entre Shimano, Daiwa LT, Penn y Okuma",
+      "level": 2,
+      "paragraphs": [
+        "No todas las marcas miden igual, y comparar tallas a ciegas es la causa principal de comprar un carrete demasiado grande o pesado para tu caña. Antes de 2017, los carretes Daiwa (como los antiguos BG o Certate clásicos) eran notablemente más grandes que un Shimano del mismo número: un Daiwa BG 4000 actual sigue teniendo el tamaño y el peso de un Shimano 6000.",
+        "Con la serie LT (Light & Tough), Daiwa igualó su escala a la de Shimano entre 1000 y 6000. Por su parte, Penn (Battle, Slammer, Spinfisher) utiliza una escala más robusta: un Penn 2500 se acerca en volumen y peso a un Shimano 3000, y un Penn 4000 compite en tamaño con un 4500-5000 japonés. Okuma suele situarse a medio camino, muy cerca del estándar clásico de Shimano en gamas como Ceymar o Epixor."
+      ]
+    },
+    {
+      "heading": "Cómo elegir el tamaño correcto según tu caña",
+      "level": 2,
+      "paragraphs": [
+        "Para lograr un equipo equilibrado que no fatigue la muñeca tras cuatro horas lanzando, empareja la talla del carrete con la longitud y la acción de lanzamiento de la caña. Como regla práctica, el centro de gravedad del conjunto montado debe quedar justo por delante de tu mano al sujetar el portacarretes.",
+        "En cañas de 1,80 a 2,10 m (acción 1-10 g o 3-15 g) monta un 1000 o 2000. En cañas de 2,10 a 2,40 m (acción 7-28 g o 10-35 g) el 2500 o 3000 encaja como un guante. Para cañas costeras de 2,70 a 3,00 m (acción 15-50 g o 20-60 g) necesitas un 4000 o C5000 que equilibre la puntera y permita lanzar largo."
+      ]
+    },
+    {
+      "heading": "Diferencia entre carretes 10000-14000 de surfcasting y de jigging",
+      "level": 2,
+      "paragraphs": [
+        "Es fácil confundirse al ver dos carretes talla 14000 con precios similares pero formas distintas. Un 14000 de popping o jigging (como un Saragosa o Saltiga) tiene una bobina corta y muy profunda pensada para almacenar 300 metros de trenzado grueso PE #6.0 y aplicar 20 kg de freno.",
+        "En cambio, un 14000 de surfcasting (como un Ultegra XSE) monta una bobina alta y cónica (Long Cast) con oscilación lenta, diseñada para escupir monofilamentos finos de 0,16 a 0,25 mm a más de 150 metros desde la orilla de la playa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué tamaño de carrete es el más polivalente para empezar?",
+      "answer": "Si solo pudieras tener un carrete para agua dulce y algo de costa tranquila, un 2500 o C3000 es la talla más versátil. Te permite pescar black bass, trucha grande, lucio ligero y lubina en ría con trenzado PE #1.0 o #1.2."
+    },
+    {
+      "question": "¿Un Penn 4000 es igual que un Shimano 4000?",
+      "answer": "No exactamente. En modelos clásicos de Penn como Battle o Slammer, el chasis y la bobina de un 4000 suelen ser algo más grandes y pesados que los de un Shimano 4000 de spinning estándar, acercándose más a un 4500-5000 japonés."
+    },
+    {
+      "question": "¿Qué significa la 'C' delante del número en carretes Shimano y Daiwa?",
+      "answer": "Significa 'Compact Body'. Un C3000 tiene el cuerpo de un 2500 con bobina de 3000, y un C5000 tiene el cuerpo de un 4000 con bobina de 5000. Así ganas capacidad de hilo sin aumentar apenas el peso."
+    },
+    {
+      "question": "¿Por qué un carrete 14000 de surfcasting lleva hilo tan fino si es tan grande?",
+      "answer": "Porque en surfcasting el tamaño de la bobina busca un diámetro de salida muy ancho y cónico para reducir la fricción al lanzar lejos desde la playa, no almacenar cables gruesos. Por eso suelen incluir bobinas shallow o reductores para cargar 300 m de 0,18 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carretes-spinning-calidad-precio",
+    "mejores-carretes-surfcasting-lance-largo",
+    "shimano-fx-sienna-carrete-analisis-capacidad",
+    "daiwa-ninja-lt-carrete-analisis-opiniones"
+  ]
+}

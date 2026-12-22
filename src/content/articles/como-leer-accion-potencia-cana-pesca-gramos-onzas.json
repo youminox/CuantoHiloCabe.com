@@ -1,0 +1,228 @@
+{
+  "id": 47,
+  "slug": "como-leer-accion-potencia-cana-pesca-gramos-onzas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "canas-de-pesca",
+  "title": "Cómo leer la acción y potencia de una caña (UL, M, MH, gramos y oz)",
+  "metaDescription": "Aprende a diferenciar potencia (peso de lance en gramos/onzas) de acción (curva Extra Fast, Fast, Moderate) para clavar mejor y lanzar más lejos.",
+  "primaryKeyword": "como leer accion y potencia cana de pesca",
+  "secondaryKeywords": [
+    "cana pesca carbono",
+    "accion lance gramos",
+    "anillas trenzado",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Shimano Catana FX Spinning",
+    "Daiwa Ninja X Spinning"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Cañas de spinning, casting y surfcasting",
+    "diameterOrSize": "UL (1–7 g) a XH (50–120+ g)",
+    "capacityOrAction": "Extra Fast, Fast, Moderate, Slow",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning, rockfishing, bass y surfcasting"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "9 min de lectura",
+  "wordCount": 1700,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La potencia (UL, L, ML, M, MH, H, XH) indica el rango de peso de señuelo o plomo en gramos u onzas que la caña carga de forma óptima sin romperse ni quedar rígida. La acción (Extra Fast, Fast, Moderate, Slow) describe qué parte del blank se dobla bajo presión y con qué rapidez recupera su posición recta tras el lance o la clavada.",
+  "products": [
+    {
+      "name": "Shimano Catana FX Spinning",
+      "badge": "🏆 Referencia Polivalente",
+      "bestFor": "Pescadores que buscan leer bien el rango medio (M / MH) con presupuesto contenido",
+      "gearType": "Caña de spinning en carbono Geofibre",
+      "diameterOrWeight": "2,10 m a 2,70 m | 10–30 g o 14–40 g",
+      "capacityOrSpec": "Acción Moderate-Fast | Anillas Shimano Hardlite",
+      "priceRange": "45–65 € / $",
+      "keySpecs": [
+        "Blank de carbono completo con refuerzo Geofibre",
+        "Portacarretes ergonómico VSS con rosca inferior",
+        "Marcado claro de rango en gramos y onzas en el talón",
+        "Disponible en potencias L, ML, M, MH y H"
+      ],
+      "pros": [
+        "Curva progresiva muy noble que perdona errores al clavar con trenzado",
+        "Carga señuelos desde la mitad baja de su rango declarado sin esfuerzo",
+        "Relación calidad-precio sobresaliente para agua dulce y costa"
+      ],
+      "cons": [
+        "Algo menos rápida en punta que series superiores de carbono 30T",
+        "El acabado del mango EVA es sencillo frente a modelos de gama media-alta"
+      ],
+      "analysis": "La Shimano Catana FX es uno de los mejores ejemplos didácticos de cómo un fabricante europeo y americano calibra potencia y acción para pesca real. Su acción Moderate-Fast trabaja de maravilla cuando montamos trenzado PE #1.0 o PE #1.2 con bajo de fluorocarbono de 0,28 mm para lubina, robalo o black bass: en el lance, el primer tercio y parte del tramo medio se comprimen con suavidad para catapultar minnows de 14–22 g, y en combate absorbe cabezazos sin desclavar triples pequeños. Si eliges la versión 2,40 m en potencia M (10–30 g), tendrás una vara fiel a su serigrafía que no se queda blanda con paseantes de 20 g ni insensible con vinilos plomados de 12 g.",
+      "queryES": "Shimano Catana FX Spinning cana pesca",
+      "queryUS": "Shimano Catana FX Spinning rod"
+    },
+    {
+      "name": "Daiwa Ninja X Spinning",
+      "badge": "⚡ Mejor Sensibilidad Rápida",
+      "bestFor": "Pesca con vinilos y jigs ligeros donde prima la acción Fast",
+      "gearType": "Caña de spinning en carbono HVF",
+      "diameterOrWeight": "2,13 m a 2,70 m | 5–20 g o 15–50 g",
+      "capacityOrSpec": "Acción Fast | Anillas de óxido de titanio",
+      "priceRange": "55–75 € / $",
+      "keySpecs": [
+        "Blank de carbono HVF de bajo contenido en resina",
+        "Punta rápida con buena transmisión de picadas al talón",
+        "Mango partido de corcho de alta densidad",
+        "Amplia oferta de largos y potencias desde UL hasta XH"
+      ],
+      "pros": [
+        "Respuesta seca y rápida en la clavada con anzuelos simples de vinilo",
+        "Peso contenido que reduce la fatiga tras varias horas de lance",
+        "Muy buena reserva de potencia en el talón para peces peleones"
+      ],
+      "cons": [
+        "Requiere ajustar el freno si usas trenzado fino con señuelos de triples",
+        "Menos tolerante que una caña parabólica ante errores de lance bruscos"
+      ],
+      "analysis": "Frente a varas más parabólicas, la Daiwa Ninja X destaca por ofrecer una acción Fast auténtica a precio accesible. Gracias a su carbono HVF, el puntero flexa en el tercio superior y vuelve al centro casi al instante, eliminando vibraciones parásitas tras el lance. En medidas como 2,13 m 7–21 g (ML/M) resulta ideal para sentir el toque del jig en el fondo o detectar mordidas sutiles de trucha, perca o black bass en cobertura. Además, su talón conserva suficiente nervio para frenar una carrera antes de que el pez busque rocas o palos sumergidos.",
+      "queryES": "Daiwa Ninja X Spinning cana pesca",
+      "queryUS": "Daiwa Ninja X Spinning rod"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencia real entre potencia (Power) y acción (Action)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos pescadores confunden potencia y acción porque en Europa algunas marcas antiguas llamaban «acción» al peso de lance en gramos (por ejemplo, «acción 10–30 g»). Técnicamente, esos gramos u onzas definen la potencia o casting weight de la caña: cuánta fuerza necesita el blank para comprimirse y qué rango de señuelos o plomos puede propulsar sin perder eficiencia ni correr riesgo de rotura.",
+        "La acción, en cambio, es un concepto geométrico y de velocidad de recuperación. Indica en qué zona del blank se concentra la curvatura al aplicar carga (punta, tercio superior, mitad o todo el cuerpo) y cuánto tarda la puntera en dejar de oscilar después de lanzar. Puedes tener una caña muy potente (Heavy, 20–60 g) con acción lenta para grandes cucharillas, o una caña Ultralight (1–7 g) con acción Extra Fast para microvinilos en rockfishing."
+      ],
+      "bullets": [
+        "Potencia (Power): escala UL, L, ML, M, MH, H, XH vinculada al peso del señuelo en gramos o onzas y al rango recomendado de línea (lb o PE).",
+        "Acción (Action): escala Extra Fast, Fast, Moderate-Fast, Moderate y Slow vinculada al punto de flexión del carbono."
+      ]
+    },
+    {
+      "heading": "Tabla de potencias: equivalencia entre siglas, gramos, onzas y línea",
+      "level": 2,
+      "paragraphs": [
+        "Si compras cañas americanas (Shimano US, St. Croix, Fenwick, Ugly Stik) verás la potencia expresada en onzas (oz) y la resistencia de sedal recomendada en libras (lb). En modelos europeos y japoneses predominan los gramos (g) y el calibre PE para trenzado. La siguiente tabla resume las equivalencias estándar en spinning y casting."
+      ],
+      "table": {
+        "headers": [
+          "Sigla",
+          "Nombre",
+          "Lance en gramos",
+          "Lance en onzas",
+          "Línea / Trenzado típico"
+        ],
+        "rows": [
+          [
+            "UL",
+            "Ultralight",
+            "0,5 – 7 g",
+            "1/32 – 1/4 oz",
+            "2–6 lb | PE #0.2–#0.6"
+          ],
+          [
+            "L",
+            "Light",
+            "3 – 12 g",
+            "1/8 – 3/8 oz",
+            "4–8 lb | PE #0.4–#0.8"
+          ],
+          [
+            "ML",
+            "Medium Light",
+            "5 – 18 g",
+            "3/16 – 5/8 oz",
+            "6–12 lb | PE #0.6–#1.0"
+          ],
+          [
+            "M",
+            "Medium",
+            "7 – 28 g",
+            "1/4 – 1 oz",
+            "8–16 lb | PE #0.8–#1.5"
+          ],
+          [
+            "MH",
+            "Medium Heavy",
+            "14 – 42 g",
+            "1/2 – 1 1/2 oz",
+            "10–20 lb | PE #1.2–#2.0"
+          ],
+          [
+            "H",
+            "Heavy",
+            "20 – 65 g",
+            "3/4 – 2 1/4 oz",
+            "14–30 lb | PE #1.5–#3.0"
+          ],
+          [
+            "XH",
+            "Extra Heavy",
+            "40 – 120+ g",
+            "1 1/2 – 4+ oz",
+            "20–50 lb | PE #2.5–#5.0"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Tipos de acción según la curva del blank",
+      "level": 2,
+      "paragraphs": [
+        "La acción Extra Fast (XF) dobla únicamente el 20 % superior de la caña. Brilla cuando pescamos con anzuelo simple oculto en vinilos (montaje Texas o jighead), porque transmite un cachete instantáneo incluso a larga distancia y con algo de comba en el hilo. Su punto débil aparece con señuelos de dos o tres anzuelos triples y línea trenzada sin elasticidad: una clavada demasiado seca puede rasgar la boca de una lubina o una trucha.",
+        "La acción Fast (F) flexa aproximadamente el tercio superior y representa el estándar más versátil. La acción Moderate-Fast (MF) o Regular-Fast involucra hasta la mitad superior del blank, amortiguando carreras violentas y facilitando lances fluidos con crankbaits o minnows. Finalmente, las acciones Moderate (M) y Slow (S) describen una curva parabólica que llega casi hasta el mango, ideales para cucharillas giratorias, chatterbaits o pesca a fondo con cebo vivo."
+      ],
+      "callout": {
+        "label": "Consejo práctico de carga óptima",
+        "text": "El punto dulce de lance de casi cualquier caña se sitúa entre el 50 % y el 75 % de su rango máximo declarado. Si una vara marca 10–30 g, lanzará más lejos y con mayor precisión señuelos de 16 a 24 g; por debajo de 10 g no cargará el blank y por encima de 30 g perderá velocidad de recuperación en el puntero."
+      }
+    },
+    {
+      "heading": "Cómo interpretar el rango de línea (lb / PE) y el freno máximo",
+      "level": 2,
+      "paragraphs": [
+        "Además del peso de lance, muchas cañas imprimen en el blank un rango de línea como «8–17 lb» o «PE #0.8–#1.5» y, en modelos de jigging o eging, un «Max Drag». Ese dato no mide la fuerza de rotura del pez, sino la tensión de freno segura que soporta el carbono y el tren de anillas antes de sufrir fatiga estructural.",
+        "En España y Latinoamérica es frecuente montar un trenzado de 20 lb porque es fino (alrededor de 0,18–0,20 mm), pero usar ese hilo con el freno cerrado al máximo en una caña Light pensada para 8 lb acabará partiendo la puntera en un enganche o al intentar levantar un pez a pulso. La regla segura es ajustar el freno del carrete alrededor de un tercio de la resistencia mínima recomendada en el blank."
+      ]
+    },
+    {
+      "heading": "Qué combinación elegir según especie y escenario",
+      "level": 2,
+      "paragraphs": [
+        "Para rockfishing costero, trucha en río de montaña o perca con microjigs, una caña UL o L con acción Fast o Extra Fast permite lanzar cabezas de 2 a 5 g con precisión milimétrica. Si buscas lubina desde playa o espigón, robalo en estero o black bass desde orilla, una Medium o Medium-Heavy (10–30 g o 14–42 g) en acción Fast o Moderate-Fast cubre minnows, paseantes y vinilos sin quedar corta ante piezas de 3 a 5 kg.",
+        "En surfcasting el criterio cambia: las cañas de 4,20 m suelen marcar «100–200 g» o «100–250 g». Ahí un plomo de 120 g más el cebo carga bien el blank para lances por encima de la cabeza o OTG, mientras que en pesca de dorado, corvina grande o tararira en cobertura densa conviene subir a potencias Heavy con talón firme."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo lanzar un señuelo de 8 g con una caña de 10–30 g?",
+      "answer": "Sí puedes lanzarlo sin dañar la caña, pero perderás distancia y sensibilidad porque esos 8 g no bastan para doblar el blank durante la carga. Para optimizar el lance con señuelos ligeros conviene bajar a un trenzado fino (PE #0.8) o elegir una caña ML de 5–20 g."
+    },
+    {
+      "question": "¿Qué pasa si excedo los gramos máximos de potencia de la caña?",
+      "answer": "Lanzar de forma repetida por encima del límite superior fatiga las fibras de carbono, vuelve lento el puntero y multiplica el riesgo de rotura en el primer tramo al dar un latigazo brusco. Si necesitas usar un plomo o jig más pesado, suaviza el gesto de lance y evita cargas explosivas."
+    },
+    {
+      "question": "¿Es mejor una acción Fast o Moderate para empezar en spinning?",
+      "answer": "Una acción Moderate-Fast o Fast moderada en potencia Medium (10–30 g) es la más recomendable. Lanza bien señuelos duros y vinilos, perdona errores de sincronización al soltar el hilo y amortigua mejor las sacudidas del pez si usas línea trenzada."
+    },
+    {
+      "question": "¿Cómo convierto onzas a gramos rápidamente al mirar cañas americanas?",
+      "answer": "Una onza equivale aproximadamente a 28,35 gramos. Así, 1/4 oz son 7 g, 3/8 oz equivalen a 10,5 g, 1/2 oz son 14 g, 3/4 oz corresponden a 21 g y 1 oz son 28 g. La mayoría de marcas ya incluyen ambos valores en sus fichas técnicas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-canas-spinning-mar-agua-dulce",
+    "mejores-canas-surfcasting-hibridas-tubulares",
+    "ugly-stik-gx2-cana-pesca-analisis",
+    "mejores-combos-cana-carrete-pesca-amazon"
+  ]
+}

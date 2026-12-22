@@ -1,0 +1,220 @@
+{
+  "id": 58,
+  "slug": "tabla-numeracion-anzuelos-pesca-explicada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "anzuelos-y-terminales",
+  "title": "Tabla de numeración de anzuelos de pesca (#14 a #1 y 1/0 a 10/0)",
+  "metaDescription": "Entiende de una vez la escala inversa del #14 al #1 y la progresiva 1/0 a 10/0, equivalencias en milímetros y qué número usar según especie y cebo.",
+  "primaryKeyword": "tabla numeracion y tamanos de anzuelos de pesca",
+  "secondaryKeywords": [
+    "anzuelos pesca afilado",
+    "montaje texas carolina",
+    "numeracion anzuelos",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Gamakatsu Octopus Hook",
+    "Mustad UltraPoint"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Anzuelos simples, octopus, EWG y triples",
+    "diameterOrSize": "Escala #14 a #1 y 1/0 a 10/0",
+    "capacityOrAction": "Equivalencias en milímetros y apertura (gap)",
+    "environment": "Mar y agua dulce",
+    "modality": "Surfcasting, spinning, carpfishing y boya"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1458,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La numeración de anzuelos funciona en dos direcciones: del #14 al #1 es inversa, es decir, cuanto mayor es el número más pequeño es el anzuelo (un #12 es diminuto y un #1 es mediano). A partir del #1 comienza la escala progresiva con barra cero (1/0, 2/0, 3/0 hasta 10/0), donde cuanto mayor es el primer dígito más grande es el anzuelo.",
+  "products": [
+    {
+      "name": "Gamakatsu Octopus Hook",
+      "badge": "🏆 Referencia en afilado químico y polivalencia",
+      "bestFor": "Cubre desde #6 hasta 6/0 para cebo natural en mar, trucha y depredadores",
+      "gearType": "Anzuelo simple tipo Octopus con ojal torcido",
+      "diameterOrWeight": "Tallas #8 a 8/0",
+      "capacityOrSpec": "Acero al alto carbono | Punta afilada químicamente",
+      "priceRange": "5–8 € / $ (blíster)",
+      "keySpecs": [
+        "Ojal ligeramente doblado hacia atrás ideal para nudo Snell",
+        "Punta curva de clavada rápida y gran retención",
+        "Forjado de alambre medio-fuerte que no abre fácil",
+        "Disponible en acabados Black Nickel, Red y NS Black"
+      ],
+      "pros": [
+        "Afilado de fábrica sobresaliente que clava con poca presión",
+        "Sirve tanto con lombriz o gamba en tallas #4–#1 como con pez vivo en 2/0–5/0",
+        "Mantiene proporciones coherentes de apertura (gap) en toda la escala"
+      ],
+      "cons": [
+        "Precio por unidad superior a marcas básicas",
+        "En agua salada conviene enjuagar tras la jornada para evitar óxido en la punta"
+      ],
+      "analysis": "El Gamakatsu Octopus es uno de los mejores ejemplos para entender en la mano cómo salta la escala del #4 al #1 y de ahí al 1/0 o 3/0. Gracias a su diseño de tija corta y curva ancha, un número #2 de Gamakatsu ofrece mucha mejor apertura de boca que otros anzuelos de pata larga del mismo número. En tallas #6 y #4 es fantástico para sargos, doradas jóvenes o truchas con cebo natural; en #1 y 1/0 funciona de lujo con gusano americano o navaja en surfcasting; y en 3/0 o 4/0 aguanta combates serios con corvina o lubina al vivo.",
+      "queryES": "Gamakatsu Octopus Hook",
+      "queryUS": "Gamakatsu Octopus Hook"
+    },
+    {
+      "name": "Mustad UltraPoint Demon / Beak",
+      "badge": "💪 Durabilidad y resistencia en tallas grandes",
+      "bestFor": "Surfcasting pesado, spinning y pesca de grandes depredadores (1/0 a 7/0)",
+      "gearType": "Anzuelo forjado de alta resistencia",
+      "diameterOrWeight": "Tallas #4 a 10/0",
+      "capacityOrSpec": "Tecnología UltraPoint 4.3 | Tratamiento anticorrosión",
+      "priceRange": "5–9 € / $ (blíster)",
+      "keySpecs": [
+        "Punta microafilada resistente a doblarse en fondos duros",
+        "Temple Nor-Tempered que aporta hasta un 30 % más de fuerza",
+        "Amplia oferta en tallas 1/0 a 8/0 para cebos voluminosos",
+        "Acabado Black Nickel resistente al salitre"
+      ],
+      "pros": [
+        "No pierde la punta tan rápido si roza piedra o conchas",
+        "Excelente equilibrio entre grosor de alambre y capacidad de penetración",
+        "Muy fiable en tallas grandes donde otros anzuelos ceden"
+      ],
+      "cons": [
+        "Su numeración puede resultar ligeramente más ancha que modelos japoneses equivalentes",
+        "El alambre grueso exige buena clavada con líneas elásticas"
+      ],
+      "analysis": "Cuando pasas a la escala 1/0, 3/0 o 5/0 en mar, necesitas un anzuelo cuya estructura acompañe al aumento de tamaño sin abrirse bajo un freno exigente. La gama Mustad UltraPoint destaca por su temple de acero y por conservar la punta intacta tras varios lanzamientos en playas de grava o escolleras. Su escala es un estándar clásico muy extendido en tiendas de España y Latinoamérica, facilitando encontrar la talla exacta tanto para montar un buen filete de caballa en 4/0 como un cangrejo para dorada en 1/0.",
+      "queryES": "Mustad UltraPoint anzuelos",
+      "queryUS": "Mustad UltraPoint hooks"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué existen dos escalas opuestas: #14–#1 y 1/0–10/0",
+      "level": 2,
+      "paragraphs": [
+        "Cualquier pescador que empieza se confunde al ver que un anzuelo del número 10 es minúsculo mientras que un 2/0 es enorme. Esta aparente contradicción viene de la fabricación tradicional británica de agujas y anzuelos: el número original indicaba cuántas unidades cabían en una medida estándar de alambre o cuántas veces se estiraba el acero.",
+        "Así nació la escala inversa para tamaños pequeños y medianos: #20 es casi microscópico, #14 sirve para pesca fina a coup, y va creciendo hasta llegar al #1. Como no podía bajarse del uno sin números negativos, los fabricantes crearon la escala «cero» o aught: 1/0 (uno barra cero), 2/0, 3/0 y así sucesivamente hasta el 10/0 o más para pesca de altura."
+      ],
+      "bullets": [
+        "Escala inversa (#20 a #1): número más alto = anzuelo más pequeño (#12 < #6 < #2 < #1).",
+        "Escala progresiva (1/0 a 10/0): número más alto = anzuelo más grande (1/0 < 3/0 < 5/0).",
+        "El salto intermedio es #2 → #1 → 1/0 → 2/0.",
+        "No existe un estándar universal en milímetros: un #2 de pata larga mide más que un #2 de carpfishing o tipo octopus."
+      ]
+    },
+    {
+      "heading": "Tabla de equivalencias en milímetros y uso por especie",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cada fabricante y modelo (Aberdeen, Chinu, Octopus, EWG, Circle) varía ligeramente en longitud de pata y apertura de curva (gap), esta tabla ofrece las medidas orientativas en milímetros de largo total para orientarte al comprar online."
+      ],
+      "table": {
+        "headers": [
+          "Número",
+          "Largo aprox. (mm)",
+          "Apertura / Gap (mm)",
+          "Cebos y especies habituales"
+        ],
+        "rows": [
+          [
+            "#14 – #12",
+            "10 – 13 mm",
+            "4 – 5 mm",
+            "Asticot, micro-lombriz; boga, alburno, carpín, trucha pequeña"
+          ],
+          [
+            "#10 – #8",
+            "14 – 17 mm",
+            "5 – 7 mm",
+            "Lombriz fina, maíz, pan; sargo pequeño, trucha, barbo, carpa"
+          ],
+          [
+            "#6 – #4",
+            "19 – 23 mm",
+            "7 – 9 mm",
+            "Coreana, tita pequeña, maíz doble; dorada mediana, sargo, carpa"
+          ],
+          [
+            "#2 – #1",
+            "25 – 29 mm",
+            "10 – 12 mm",
+            "Tita, navaja, lombriz americana, vinilos 2–3\"; dorada, lubina, bass"
+          ],
+          [
+            "1/0 – 2/0",
+            "31 – 36 mm",
+            "13 – 15 mm",
+            "Cangrejo, choco, vinilos 3,5–4\" Texas; lubina, black bass, corvina"
+          ],
+          [
+            "3/0 – 4/0",
+            "38 – 45 mm",
+            "16 – 19 mm",
+            "Sardina, pez vivo, vinilos 4,5–5\" EWG; lucio, bass grande, palometón"
+          ],
+          [
+            "5/0 – 7/0",
+            "48 – 60 mm",
+            "20 – 26 mm",
+            "Caballa, calamar entero, swimbaits 6–7\"; corvina grande, siluro, anjova"
+          ],
+          [
+            "8/0 – 10/0",
+            "65 – 85 mm",
+            "28 – 36 mm",
+            "Bonito, llampuga, pez vivo grande; atún, tiburón, mero, curri pesado"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué dos anzuelos del mismo número pueden ser muy distintos",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más comunes al pedir anzuelos por internet es fijarse solo en el número sin mirar el tipo de anzuelo. Por ejemplo, un anzuelo Chinu japonés del número 2 equivale en apertura aproximada a un #4 europeo estándar. Del mismo modo, un anzuelo Aberdeen de pata muy larga del #2 parece enorme al lado de un Wide Gap o un Curve Shank del #2, aunque su apertura de muerte sea parecida.",
+        "Para elegir bien con vinilos de spinning (montajes Texas, Carolina o Weightless), lo que manda no es solo la talla escrita en la bolsa, sino el diámetro del cuerpo del vinilo: la curva del anzuelo offset EWG debe dejar al menos un tercio de espacio libre por debajo del vinilo para que, al morder el depredador, la goma colapse y libere la punta."
+      ],
+      "callout": {
+        "label": "Regla rápida para vinilos EWG (Offset)",
+        "text": "Vinilos de 3 pulgadas (7,5 cm) piden anzuelo 1/0 o 2/0; vinilos de 4 pulgadas (10 cm) encajan con 3/0; y vinilos de 5 pulgadas (12,5 cm) requieren 4/0 o 5/0 según el grosor del cuerpo."
+      }
+    },
+    {
+      "heading": "Cómo elegir entre anzuelo recto, torcido, ojal y paleta",
+      "level": 2,
+      "paragraphs": [
+        "Además de la talla, la forma influye en la clavada. Los anzuelos de paleta (sin agujero) se atan con nudo de empatillado y resultan más ligeros y discretos para surfcasting con gusano fino. Los de ojal permiten nudos rápidos tipo Palomar o Trilene y son la norma en depredadores y vinilos.",
+        "Por su parte, los anzuelos con la punta ligeramente girada lateralmente (torcidos o kirbed) aumentan las clavadas automáticas con cebos blandos, mientras que los circulares (Circle Hooks) están pensados para clavar en la comisura del labio sin que el pez se trague el anzuelo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué es más grande, un anzuelo del #2 o un 2/0?",
+      "answer": "El 2/0 es bastante más grande. La escala crece desde el #14 hacia el #1 y, a partir de ahí, sigue aumentando hacia el 1/0, 2/0, 3/0 y superiores. Un 2/0 ronda los 35 mm de largo frente a unos 25 mm de un #2."
+    },
+    {
+      "question": "¿Qué número de anzuelo se usa más para dorada y sargo en surfcasting?",
+      "answer": "Para sargo y dorada de talla media con lombriz o coreana, los números #4, #2 y #1 son los más polivalentes. Si montas cebos más voluminosos como tita grande, navaja entera o cangrejo, conviene subir a un 1/0 o 2/0."
+    },
+    {
+      "question": "¿Cuál es la equivalencia aproximada de anzuelos Chinu japoneses?",
+      "answer": "La numeración Chinu funciona al revés que la occidental (va del 0,5 al 10 creciendo). Como referencia rápida, un Chinu #2 equivale aproximadamente a un #6 o #4 europeo, un Chinu #4 a un #2 europeo y un Chinu #6 a un #1 o 1/0."
+    },
+    {
+      "question": "¿Qué tamaño de anzuelo triple llevan los minnows de 9 a 12 cm?",
+      "answer": "La mayoría de minnows de 90 a 100 mm montan anzuelos triples del número #6 o #4, mientras que los minnows de 110 a 140 mm suelen llevar triples del #4 o #2 según la anchura del cuerpo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anzuelos-pesca-simples-offset-triples",
+    "anzuelos-owner-st-36-st-46-cutting-point-analisis",
+    "mejores-anzuelos-offset-ewg-vinilos-texas",
+    "mejores-emerillones-grapas-rapidas-pesca"
+  ]
+}

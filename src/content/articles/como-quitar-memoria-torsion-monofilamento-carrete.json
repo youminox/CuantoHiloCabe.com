@@ -1,0 +1,192 @@
+{
+  "id": 262,
+  "slug": "como-quitar-memoria-torsion-monofilamento-carrete",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hilos-y-lineas-de-pesca",
+  "title": "Cómo quitar la memoria y torsión (line twist) al hilo de pesca",
+  "metaDescription": "Métodos prácticos en casa y en acción de pesca para desrizar monofilamento y fluorocarbono, revisar el rodamiento del guía-hilos y usar emerillones adecuados.",
+  "primaryKeyword": "como quitar memoria y torsion al hilo de pesca",
+  "secondaryKeywords": [
+    "capacidad bobina carrete",
+    "hilo trenzado pe mm",
+    "fluorocarbono bajo linea",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "SPRO Power Swivel",
+    "Berkley Trilene XL"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Monofilamento nylon y fluorocarbono",
+    "diameterOrSize": "0,16 mm a 0,40 mm",
+    "capacityOrAction": "Control de memoria y torsión axial",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning, surfcasting y boloñesa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1337,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar la memoria y torsión al hilo de pesca en casa, sumerge la bobina desmontada en agua tibia (40–45 °C) durante 10 minutos para relajar el polímero; en acción de pesca, suelta todo el tramo rizado sin señuelo ni plomo detrás de una embarcación o en corriente suave y recógelo pasando el hilo entre dos dedos húmedos con tensión constante. Además, verifica que el rodamiento del guía-hilos gire libremente y añade emerillones con rodamiento.",
+  "products": [
+    {
+      "name": "SPRO Power Swivel",
+      "badge": "🏆 Mejor Antitorsión para Señuelos",
+      "bestFor": "Cucharillas giratorias, jigs y bajos de surfcasting con corriente",
+      "gearType": "Emerillón de barril de alta resistencia",
+      "diameterOrWeight": "Tallas #10 a #4 (15–60 kg)",
+      "capacityOrSpec": "Acabado negro mate anticorrosión",
+      "priceRange": "5–9 € / $ (pack)",
+      "keySpecs": [
+        "Rotación fluida incluso bajo carga de recogida",
+        "Tamaño compacto que reduce la visibilidad",
+        "Alta resistencia a tracción en diámetros finos"
+      ],
+      "pros": [
+        "Evita que el giro del señuelo suba por la línea madre",
+        "Acabado oscuro discreto bajo el agua",
+        "Muy fiable frente a salinidad y óxido"
+      ],
+      "cons": [
+        "Con señuelos muy pesados conviene subir a modelos con rodamiento de bolas (ball bearing)"
+      ],
+      "analysis": "Un emerillón barato que se bloquea bajo tensión no sirve de nada frente al line twist. Los SPRO Power Swivel destacan por mantener un giro limpio cuando recoges una cucharilla giratoria en corriente o cuando un bajo de surfcasting rota en el rebalaje. Colocar uno en el punto de unión entre la línea madre y el bajo de fluorocarbono absorbe gran parte del par de torsión antes de que llegue al carrete de spinning.",
+      "queryES": "spro power swivel emerillon pesca",
+      "queryUS": "spro power swivel fishing"
+    },
+    {
+      "name": "Berkley Trilene XL",
+      "badge": "⚡ Monofilamento de Baja Memoria",
+      "bestFor": "Carretes de spinning ligero y medio en trucha, black bass y pesca a corcho",
+      "gearType": "Monofilamento de nylon extraflexible",
+      "diameterOrWeight": "0,18 mm a 0,35 mm (4–14 lb)",
+      "capacityOrSpec": "Bobina de 270–300 m",
+      "priceRange": "10–15 € / $",
+      "keySpecs": [
+        "Polímero suavizado para reducir bucles en bobinas pequeñas",
+        "Alta manejabilidad en nudos tipo Clinch y Palomar",
+        "Disponible en versión transparente y baja visibilidad"
+      ],
+      "pros": [
+        "Sale de la bobina casi sin efecto muelle",
+        "Excelente distancia de lance en diámetros del 0,20–0,25 mm",
+        "Muy dócil en temperaturas frías"
+      ],
+      "cons": [
+        "Mayor elasticidad que un fluorocarbono puro",
+        "Menor resistencia a la abrasión en roca viva"
+      ],
+      "analysis": "Cuando un hilo presenta memoria extrema desde el primer día, muchas veces el problema radica en haber elegido un nylon demasiado rígido para el diámetro de la bobina del carrete. Berkley Trilene XL es un clásico precisamente porque sacrifica algo de rigidez estructural a favor de una flexibilidad superior, adaptándose sin formar espirales a carretes 1000, 2500 o 3000 donde otros monofilamentos saltan de la garganta al abrir el pick-up.",
+      "queryES": "berkley trilene xl monofilamento pesca",
+      "queryUS": "berkley trilene xl monofilament line"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Memoria mecánica vs torsión (line twist): no son lo mismo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos problemas terminan en pelucas y enredos en la puntera, su origen técnico es distinto. La memoria es la tendencia del nylon o el fluorocarbono a conservar la forma circular de la bobina donde ha estado almacenado durante meses. Ocurre con más fuerza en diámetros gruesos (a partir de 0,30 mm), en carretes de tamaño pequeño (1000–2500) y cuando hace frío.",
+        "La torsión o line twist, en cambio, es el retorcimiento axial del propio hilo sobre su eje. Se produce al bobinar el carrete con el carrete de fábrica colocado de canto en la dirección incorrecta, al girar la manivela mientras un pez saca hilo del freno, o al recoger señuelos rotativos como cucharillas y vinilos mal montados sin un emerillón que gire libre."
+      ],
+      "bullets": [
+        "Memoria: el hilo sale en espirales abiertas y rígidas incluso sin haber pescado con él.",
+        "Torsión: el hilo se enrolla sobre sí mismo formando pequeños tirabuzones o 'rabos de cerdo' al destensarse."
+      ]
+    },
+    {
+      "heading": "Métodos rápidos en casa para eliminar la memoria",
+      "level": 2,
+      "paragraphs": [
+        "El truco más seguro y efectivo para relajar un monofilamento o fluorocarbono recién bobinado consiste en desmontar la bobina del carrete y sumergirla en un recipiente con agua tibia a unos 40–45 °C durante 10 o 15 minutos. El calor suave relaja las tensiones internas del polímero y hace que el hilo adopte el radio exacto de la bobina del carrete sin dañar su resistencia a la tracción.",
+        "Evita a toda costa usar agua hirviendo, secadores de pelo a máxima temperatura o dejar las bobinas al sol tras el cristal del coche: superar los 60 °C degrada las moléculas del nylon, vuelve quebradizo el fluorocarbono y puede derretir la grasa del disco de freno alojado dentro de la bobina."
+      ],
+      "table": {
+        "headers": [
+          "Situación",
+          "Causa principal",
+          "Solución recomendada",
+          "Tiempo estimado"
+        ],
+        "rows": [
+          [
+            "Hilo recién bobinado con bucles",
+            "Memoria del envase o mala orientación",
+            "Baño de bobina en agua tibia (40–45 °C)",
+            "10–15 min"
+          ],
+          [
+            "Torsión tras usar cucharilla",
+            "Señuelo giratorio sin emerillón",
+            "Soltar hilo en corriente sin peso y recoger tenso",
+            "3–5 min"
+          ],
+          [
+            "Torsión tras combate largo",
+            "Recoger mientras el freno cede hilo",
+            "Dejar de girar manivela con freno sonando + destorcedor",
+            "Inmediato"
+          ],
+          [
+            "Rizado constante en un lado",
+            "Rodamiento del guía-hilos gripado",
+            "Limpiar, desengrasar y lubricar con aceite fino",
+            "10 min"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo desrizar el hilo en plena jornada de pesca",
+      "level": 2,
+      "paragraphs": [
+        "Si el problema aparece en el río, pantano o playa, quita el señuelo o el plomo y suelta todo el tramo afectado dejando que la corriente del río, la deriva de la barca o una caminata por la orilla extiendan el hilo completamente libre sobre el agua o el césped limpio. Al no tener ningún peso en la punta, el hilo gira sobre sí mismo y libera toda la torsión acumulada.",
+        "A continuación, recoge despacio sujetando la línea entre el pulgar y el índice húmedos (con un paño mojado para no quemarte los dedos) aplicando una ligera tensión continua hasta que todo el tramo vuelva a quedar asentado de forma uniforme en la bobina."
+      ],
+      "callout": {
+        "label": "Consejo práctico de bobinado",
+        "text": "Al llenar un carrete de spinning desde una bobina nueva, coloca la bobina de fábrica plana en el suelo con la etiqueta hacia arriba; si tras 15 vueltas ves que el hilo se riza al acercar la puntera, dale la vuelta a la bobina de fábrica para igualar el sentido de salida."
+      }
+    },
+    {
+      "heading": "Mantenimiento del guía-hilos y hábitos preventivos",
+      "level": 2,
+      "paragraphs": [
+        "Muchas veces culpamos a la marca del hilo cuando el verdadero culpable es un rodamiento del guía-hilos (line roller) agarrotado por salitre o arena. Si esa pequeña polea no gira con suavidad al pasar la línea, aplana y retuerce el monofilamento en cada vuelta de manivela. Compruébalo pasando la esquina de una tarjeta o un hilo tenso sobre el rodillo: debe rotar sin fricción.",
+        "Por último, adquiere el hábito de cerrar el pick-up con la mano después de cada lance en lugar de hacerlo girando la manivela, y estira ligeramente el hilo hacia atrás antes de empezar a recoger. Ese gesto de dos segundos elimina el bucle flojo que suele quedar atrapado bajo la bobina y previene el 80 % de las pelucas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El agua caliente debilita el monofilamento o el fluorocarbono?",
+      "answer": "Solo si está demasiado caliente o hirviendo. El agua tibia a 40–45 °C (agradable al tacto de la mano) no daña el polímero y relaja la memoria mecánica de forma segura. Nunca uses agua por encima de 60 °C ni fuentes de calor directo como secadores."
+    },
+    {
+      "question": "¿Por qué se me tuerce el hilo al recoger un pez grande?",
+      "answer": "Porque giras la manivela mientras el freno está cediendo hilo. Cada vuelta de rotor en esas condiciones añade una torsión completa a la línea sin recoger ni un centímetro. Cuando el pez saque hilo, mantén la caña en alto y espera a que pare antes de bombear y recoger."
+    },
+    {
+      "question": "¿Sirven los acondicionadores de línea en spray para quitar la memoria?",
+      "answer": "Sí, productos como los sprays de silicona específicos lubrican la superficie del hilo, reducen la fricción con las anillas y suavizan parcialmente la memoria en tiempo frío. Sin embargo, no corrigen una torsión severa ya instalada, que requiere soltar y destensar la línea."
+    },
+    {
+      "question": "¿El hilo trenzado también sufre memoria y torsión?",
+      "answer": "El trenzado no tiene memoria mecánica porque sus fibras de polietileno no conservan la forma de la bobina. No obstante, sí puede sufrir torsión si pescas con cucharillas sin emerillón o con un guía-hilos bloqueado, provocando nudos de viento al lanzar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hilos-trenzados-pesca",
+    "mejores-fluorocarbonos-pesca-bajos-linea",
+    "powerpro-spectra-super-8-slick-v2-analisis",
+    "mejores-hilos-monofilamento-nylon-pesca"
+  ]
+}

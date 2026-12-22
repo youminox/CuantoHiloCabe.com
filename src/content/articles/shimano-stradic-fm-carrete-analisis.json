@@ -1,0 +1,290 @@
+{
+  "id": 113,
+  "slug": "shimano-stradic-fm-carrete-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "carretes-de-pesca",
+  "title": "Shimano Stradic FM: análisis de gama media-alta en spinning",
+  "metaDescription": "Evaluamos el referente Shimano Stradic FM: InfinityXross, InfinityDrive, Anti-Twist Fin contra pelucas de trenzado y tabla de capacidades en Amazon.",
+  "primaryKeyword": "shimano stradic fm analisis opiniones",
+  "secondaryKeywords": [
+    "carrete spinning surfcasting",
+    "capacidad hilo bobina",
+    "freno agua salada",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Shimano Stradic FM",
+    "Shimano Vanford FA",
+    "Daiwa BG MQ",
+    "Shimano Ultegra FC"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Carrete de spinning Hagane Body",
+    "diameterOrSize": "Tallas 1000 a C5000XG",
+    "capacityOrAction": "Freno 3–11 kg / 6+1 rodamientos",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning costero, embarcación ligera y río"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "10 min de lectura",
+  "wordCount": 1919,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Shimano Stradic FM (lanzado en 2023-2024) consolida su puesto como el carrete de spinning de referencia en gama media-alta gracias a la herencia directa del Stella: incorpora engranajes InfinityXross de mayor durabilidad, InfinityDrive para recoger sin esfuerzo bajo carga, discos de freno Duracross y la aleta Anti-Twist Fin que evita pelucas al lanzar trenzados finos.",
+  "comparisonTable": {
+    "caption": "Comparativa del Shimano Stradic FM frente a sus rivales directos de Shimano y Daiwa",
+    "headers": [
+      "Modelo",
+      "Cuerpo / Material",
+      "Peso (talla 3000/4000)",
+      "Freno máximo",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Shimano Stradic FM",
+        "Aluminio Hagane + CI4+",
+        "225 g (3000) / 275 g (4000)",
+        "9 kg (3000) / 11 kg (4000)",
+        "185–230 € / $"
+      ],
+      [
+        "Shimano Vanford FA",
+        "CI4+ ultraligero",
+        "180 g (3000) / 215 g (4000)",
+        "9 kg (3000) / 11 kg (4000)",
+        "220–265 € / $"
+      ],
+      [
+        "Daiwa BG MQ",
+        "Aluminio Monocoque (MQ)",
+        "265 g (3000) / 285 g (4000)",
+        "10 kg (3000) / 12 kg (4000)",
+        "175–220 € / $"
+      ],
+      [
+        "Shimano Ultegra FC",
+        "CI4+ (base media)",
+        "225 g (3000) / 270 g (4000)",
+        "9 kg (3000) / 11 kg (4000)",
+        "140–175 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shimano Stradic FM",
+      "badge": "🏆 Referente en Gama Media-Alta",
+      "bestFor": "Spinning marino de lubina, anjova, jigging ligero y agua dulce exigente",
+      "gearType": "Carrete de spinning con cuerpo Hagane",
+      "diameterOrWeight": "185 g (1000) a 290 g (C5000XG)",
+      "capacityOrSpec": "InfinityXross + InfinityDrive + Duracross",
+      "priceRange": "185–230 € / $",
+      "keySpecs": [
+        "Engranaje InfinityXross con dientes más anchos que reparten la carga",
+        "Sistema InfinityDrive que reduce la fricción del eje al recoger peces grandes",
+        "Aleta Anti-Twist Fin bajo el guiahílos contra nudos de viento",
+        "Sellado X-Protect contra salpicaduras de agua salada"
+      ],
+      "pros": [
+        "Rigidez estructural superior gracias al cuerpo de aluminio Hagane",
+        "Freno Duracross mucho más suave y duradero que el fieltro tradicional",
+        "Excelente bobinado cruzado sin pelucas con trenzados PE 0.8 a PE 2.0"
+      ],
+      "cons": [
+        "Algo más pesado que el Vanford FA si buscas equipos ultraligeros",
+        "Solo incluye una bobina de serie (sin bobina extra en la caja)"
+      ],
+      "analysis": "El Shimano Stradic FM actualiza al exitoso Stradic FL con tres tecnologías heredadas directamente de la serie Stella FK. La primera es InfinityXross, que ensancha la superficie de contacto de los dientes del piñón y la corona para multiplicar la vida útil de la mecánica cuando trabajamos con señuelos de gran resistencia como deep crankbaits o jigs rápidos. La segunda es InfinityDrive, que elimina el roce interno del eje principal para que puedas seguir girando la manivela con fluidez incluso con un palometón o una gran lubina tirando a contracorriente. Por último, la pequeña pestaña elástica Anti-Twist Fin situada junto al guiahílos mantiene la tensión justa del trenzado al cerrar el pick-up, reduciendo drásticamente los temidos bucles flojos en días de viento lateral.",
+      "queryES": "Shimano Stradic FM carrete",
+      "queryUS": "Shimano Stradic FM spinning reel"
+    },
+    {
+      "name": "Shimano Vanford FA",
+      "badge": "🪶 Mejor Ultraligero",
+      "bestFor": "Rockfishing, eging, trucha y spinning fino con cañas ligeras",
+      "gearType": "Carrete de spinning cuerpo CI4+",
+      "diameterOrWeight": "155 g (1000) a 215 g (4000)",
+      "capacityOrSpec": "Rotor MGL + InfinityXross",
+      "priceRange": "220–265 € / $",
+      "keySpecs": [
+        "Chasis de carbono CI4+ de peso mínimo",
+        "Rotor MagnumLite (MGL) de arranque casi instantáneo",
+        "Incluye también InfinityXross, Duracross y Anti-Twist Fin",
+        "Sensibilidad extrema para técnicas de paradas y toques"
+      ],
+      "pros": [
+        "45 a 60 gramos más ligero que el Stradic FM en talla equivalente",
+        "Inercia de arranque bajísima ideal para vinilos y jerkbaits",
+        "Misma tecnología interna moderna que el Stradic FM"
+      ],
+      "cons": [
+        "Chasis de carbono algo menos rígido ante combates brutos en roca",
+        "Precio entre 30 y 45 € superior al Stradic FM"
+      ],
+      "analysis": "El Shimano Vanford FA es el hermano ligero del Stradic FM. Comparten gran parte de las innovaciones internas (InfinityXross, freno Duracross y Anti-Twist Fin), pero el Vanford sustituye el cuerpo de aluminio Hagane por carbono CI4+ y monta un rotor MGL de baja inercia. Si pescas calamares (eging), rockfishing o black bass con cañas de menos de 100 gramos donde pasas seis horas dando toques de puntera, el Vanford equilibra mejor el conjunto. En cambio, para spinning marino con señuelos de 20 a 50 gramos y peces potentes, la rigidez metálica del Stradic FM transmite mayor aplomo.",
+      "queryES": "Shimano Vanford FA carrete",
+      "queryUS": "Shimano Vanford FA spinning reel"
+    },
+    {
+      "name": "Daiwa BG MQ",
+      "badge": "💪 Mejor Fuerza Bruta",
+      "bestFor": "Spinning pesado, pesca desde roca y embarcación con frenos altos",
+      "gearType": "Carrete Monocoque de aluminio",
+      "diameterOrWeight": "265 g (3000) a 430 g (6000)",
+      "capacityOrSpec": "Cuerpo Monocoque + Tough Digigear",
+      "priceRange": "175–220 € / $",
+      "keySpecs": [
+        "Chasis Monocoque de una pieza que aloja una corona más grande",
+        "Freno ATD de carbono de arranque progresivo",
+        "Tallas desde 2500 hasta 20000 para pesca pesada",
+        "Estética robusta en negro y dorado muy resistente"
+      ],
+      "pros": [
+        "Corona sobredimensionada con enorme par de recogida",
+        "Muy fiable para tallas 4000, 5000 y 6000 en mar abierto",
+        "Cuerpo metálico extremadamente sólido bajo tensión"
+      ],
+      "cons": [
+        "Más pesado y voluminoso que el Stradic FM en tallas 2500–3000",
+        "Sin sellado Magsealed en el eje (a diferencia de series superiores)"
+      ],
+      "analysis": "El Daiwa BG MQ es el rival directo del Stradic FM cuando el pescador prioriza fuerza mecánica pura sobre ligereza. Gracias a su diseño Monocoque sin tapa lateral atornillada, Daiwa introduce una corona Digigear más grande dentro del mismo tamaño de carcasa. En tallas 2500 y 3000 para spinning ligero o medio, el Shimano Stradic FM resulta más refinado, suave y ligero; pero si buscas una talla 5000 o 6000 para lanzar poppers medianos o hacer jigging costero, el BG MQ ofrece un extra de músculo muy apreciado.",
+      "queryES": "Daiwa BG MQ carrete",
+      "queryUS": "Daiwa BG MQ spinning reel"
+    },
+    {
+      "name": "Shimano Ultegra FC",
+      "badge": "💵 Alternativa Económica Shimano",
+      "bestFor": "Pescadores que buscan suavidad Shimano por debajo de 170 €",
+      "gearType": "Carrete de spinning cuerpo CI4+",
+      "diameterOrWeight": "225 g (3000) / 270 g (4000)",
+      "capacityOrSpec": "MicroModule II + SilentDrive + X-Protect",
+      "priceRange": "140–175 € / $",
+      "keySpecs": [
+        "Engranajes MicroModule II con buena suavidad inicial",
+        "Protección X-Protect heredada de gamas superiores",
+        "Bobina Long Stroke Spool para ganar distancia de lance",
+        "Precio unos 45 € inferior al Stradic FM"
+      ],
+      "pros": [
+        "Excelente suavidad de giro en su rango de precio",
+        "Buen sellado para salidas ocasionales al mar"
+      ],
+      "cons": [
+        "No incluye InfinityXross, InfinityDrive ni Anti-Twist Fin",
+        "Chasis de composite menos rígido que el aluminio del Stradic"
+      ],
+      "analysis": "El Shimano Ultegra FC es una gran opción si tu presupuesto tiene un techo estricto en torno a los 150 €. Comparte la estética limpia y el sellado X-Protect, pero carece de los refuerzos internos de la generación FM/FA. Si pescas muchos días al año en agua salada o manejas señuelos de paleta ancha que castigan la mecánica, invertir la diferencia en el Stradic FM se traduce en menos holguras a medio plazo.",
+      "queryES": "Shimano Ultegra FC carrete",
+      "queryUS": "Shimano Ultegra FC spinning reel"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tabla oficial de capacidades de hilo y ratios del Shimano Stradic FM",
+      "level": 2,
+      "paragraphs": [
+        "Elegir la talla correcta del Shimano Stradic FM evita desequilibrar la caña o quedarse corto de metros tras una carrera larga. Recuerda que las siglas determinan la velocidad y la profundidad de la bobina: 'C' indica cuerpo compacto (por ejemplo, el C3000 tiene el tamaño de cuerpo de un 2500 con bobina más profunda), 'HG' es High Gear (recogida rápida) y 'XG' es Extra High Gear (muy rápida, ideal para paseantes y recoger rápido sobre piedras).",
+        "En la siguiente tabla tienes las especificaciones reales de capacidad en milímetros/metros y trenzado PE, junto con la recogida por vuelta de manivela (TMV) y el freno máximo."
+      ],
+      "table": {
+        "headers": [
+          "Talla Stradic FM",
+          "Ratio / TMV",
+          "Peso / Freno máx.",
+          "Capacidad Nylon (mm-m)",
+          "Capacidad Trenzado PE"
+        ],
+        "rows": [
+          [
+            "2500 / 2500HG",
+            "5.1:1 (75 cm) / 5.8:1 (86 cm)",
+            "220 g / 9 kg",
+            "0,25 mm – 160 m",
+            "PE #1.0 – 320 m / #1.5 – 210 m"
+          ],
+          [
+            "C3000 / C3000XG",
+            "5.1:1 (75 cm) / 6.4:1 (94 cm)",
+            "225 g / 9 kg",
+            "0,25 mm – 210 m",
+            "PE #1.0 – 400 m / #1.5 – 270 m"
+          ],
+          [
+            "4000 / 4000XG",
+            "5.3:1 (87 cm) / 6.2:1 (101 cm)",
+            "275 g / 11 kg",
+            "0,30 mm – 180 m",
+            "PE #1.5 – 320 m / #2.0 – 240 m"
+          ],
+          [
+            "C5000XG",
+            "6.2:1 (101 cm)",
+            "290 g / 11 kg",
+            "0,35 mm – 175 m",
+            "PE #2.0 – 300 m / #3.0 – 200 m"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué aportan Anti-Twist Fin y el freno Duracross en jornada real",
+      "level": 2,
+      "paragraphs": [
+        "Quien pesca a spinning ligero con trenzados finos (PE 0.6 a PE 1.2) sabe lo frustrante que resulta lanzar contra el viento, cerrar el pick-up manualmente y notar que una espira floja ha formado una peluca en los primeros metros de la bobina. La nueva aleta Anti-Twist Fin de polímero elástico colocada justo debajo del rodillo guiahílos presiona suavemente la línea para mantenerla guiada sin frenar el lance, reduciendo de forma notable estos enredos.",
+        "Por su parte, el freno Duracross sustituye las arandelas de fieltro convencionales por un tejido sintético reforzado que conserva la suavidad inicial en los primeros milímetros de salida (clave para no partir bajos finos de 0,24 mm), pero aguanta mucha más temperatura y desgaste que el fieltro tradicional cuando una anjova o un bonito sacan 40 metros de línea en segundos."
+      ],
+      "callout": {
+        "label": "Consejo de bobinado para el Stradic FM",
+        "text": "Si montas una bobina estándar de 150 m de trenzado PE 1.2 en un C3000 o 4000, añade primero una cama de nylon (backing) de 0,25–0,28 mm hasta dejar el trenzado a unos 1,5 mm del borde superior de la bobina AR-C. Aprovecharás al máximo la distancia de lance."
+      }
+    },
+    {
+      "heading": "Mantenimiento básico en agua salada",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el Shimano Stradic FM cuenta con sellado X-Protect en el embrague antirretroceso y el guiahílos para frenar la entrada de salitre, no es un carrete sumergible para pescar con la mecánica bajo el agua. Al terminar cada jornada de mar, cierra el freno por completo, aclara el exterior con un chorro suave de agua dulce (nunca a presión) y seca con un paño limpio.",
+        "Una vez seca la bobina, afloja ligeramente la estrella del freno para que los discos Duracross no queden comprimidos durante semanas en el armario, y aplica una gota de aceite específico en el rodamiento del guiahílos cada 10 o 15 salidas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué talla de Shimano Stradic FM elegir según tu caña",
+    "paragraphs": [
+      "Para cañas de spinning ligero de 2,10 a 2,40 m (acción 5–25 g) destinadas a black bass, trucha grande o lubina en ría, la talla 2500 o C3000XG ofrece el equilibrio perfecto con apenas 220–225 gramos. Si dudas entre ambas, la C3000 te da exactamente el mismo tamaño físico pero con algo más de capacidad de reserva en la bobina.",
+      "Para cañas de spinning costero de 2,70 a 3,00 m (acción 15–50 g o 20–60 g) buscando lubinas entre espuma, anjovas, barracudas o bonitos desde espigón, el Shimano Stradic FM 4000XG es el estándar indiscutible por sus 101 cm de recogida por vuelta y sus 11 kg de freno. Reserva el C5000XG para cañas algo más potentes o señuelos pesados donde quieras un pomo redondo de combate más cómodo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia real entre el Stradic FL antiguo y el nuevo Stradic FM?",
+      "answer": "El Stradic FM añade tres mejoras clave respecto al FL: engranajes InfinityXross más resistentes al desgaste, sistema InfinityDrive para recoger con menos esfuerzo bajo carga, discos de freno Duracross más duraderos y la aleta Anti-Twist Fin para evitar pelucas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Stradic FM 4000XG y el C5000XG?",
+      "answer": "Comparten exactamente el mismo cuerpo, el mismo freno de 11 kg y la misma recogida de 101 cm por vuelta (ratio 6.2:1). La diferencia es que el C5000XG monta una bobina ligeramente más profunda para trenzados PE 2.0–3.0 y un pomo redondo de combate en lugar de pomo en T."
+    },
+    {
+      "question": "¿El Shimano Stradic FM incluye bobina de repuesto?",
+      "answer": "No, como es habitual en la gama media-alta de Shimano, el carrete viene de serie con una sola bobina de aluminio forjado AR-C. Si necesitas una segunda bobina para alternar diámetros, debes adquirirla aparte como recambio original."
+    },
+    {
+      "question": "¿Qué talla recomiendan para spinning de lubina en mar abierto?",
+      "answer": "Para playas, escolleras y acantilados con cañas de 2,70 m a 3,00 m, la talla más polivalente es la 4000 (en versión estándar 5.3:1 para recogidas lentas con vinilo o XG 6.2:1 para manejar paseantes y minnows en zonas con corriente)."
+    }
+  ],
+  "relatedSlugs": [
+    "tamanos-carretes-pesca-1000-2500-4000-8000-guia",
+    "que-significan-letras-carretes-shimano-daiwa-c-s-hg-xg",
+    "como-regular-freno-carrete-pesca-porcentaje-linea",
+    "ratio-recogida-tmv-carrete-lento-vs-rapido"
+  ]
+}

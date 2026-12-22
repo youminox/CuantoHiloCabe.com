@@ -1,0 +1,192 @@
+{
+  "id": 108,
+  "slug": "que-bateria-12v-comprar-sonda-pesca-kayak-autonomia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "detectores-de-peces-y-sondas",
+  "title": "Qué batería 12V necesita una sonda de pesca en kayak (cálculo Ah)",
+  "metaDescription": "Calcula el consumo en amperios de pantallas de 4, 5 y 7 pulgadas y compara baterías compactas de litio 10 Ah frente a plomo AGM estancas.",
+  "primaryKeyword": "que bateria 12v necesita una sonda de pesca kayak",
+  "secondaryKeywords": [
+    "sonda pesca gps chirp",
+    "detector peces orilla kayak",
+    "transductor batimetria",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Nocqua Pro Power Kit 12V",
+    "Garmin Striker Vivid 4cv"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Baterías 12V (LiFePO4 / Li-Ion / AGM)",
+    "diameterOrSize": "7 Ah a 20 Ah",
+    "capacityOrAction": "Consumo típico 0,4 A – 1,5 A",
+    "environment": "Mar y agua dulce",
+    "modality": "Pesca en kayak y pato"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1357,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para una sonda de kayak de 4 o 5 pulgadas (consumo de 0,4 a 0,7 A) basta una batería de litio de 12V y 10 Ah, que ofrece entre 12 y 20 horas de autonomía real pesando menos de 700 gramos. Para pantallas de 7 a 9 pulgadas con Side Imaging (1,0 a 1,6 A), conviene subir a 15–20 Ah en litio LiFePO4 para cubrir jornadas completas con margen de seguridad.",
+  "products": [
+    {
+      "name": "Nocqua Pro Power Kit 12V",
+      "badge": "🏆 Referencia en Kayak",
+      "bestFor": "Sondas de 4 a 7 pulgadas en kayak sin añadir peso al casco",
+      "gearType": "Batería de litio 12V estanca",
+      "diameterOrWeight": "10 Ah / 635 gramos",
+      "capacityOrSpec": "Sellada IP68 + cargador y conectores incluidos",
+      "priceRange": "110–145 € / $",
+      "keySpecs": [
+        "Resistencia al agua certificada para salpicaduras y tambuchos húmedos",
+        "Peso inferior a 650 g frente a más de 2,5 kg en plomo AGM",
+        "Incluye conectores estancos y termorretráctiles para empalme limpio",
+        "Voltaje estable durante toda la curva de descarga"
+      ],
+      "pros": [
+        "Tamaño ultracompacto que cabe en cualquier tambucho o bolsillo estanco",
+        "Mantiene el voltaje por encima de 11,5 V hasta casi agotarse",
+        "Montaje rápido sin necesidad de comprar caja estanca aparte"
+      ],
+      "cons": [
+        "Precio superior al de una batería genérica de plomo",
+        "Capacidad justa de 10 Ah si usas una pantalla de 9 pulgadas todo el día"
+      ],
+      "analysis": "El kit Nocqua Pro Power de 10 Ah se ha convertido en el estándar de facto entre pescadores de kayak porque resuelve dos problemas de golpe: el peso y la estanqueidad. En un tambucho donde siempre entra algo de humedad o condensación salina, sus conectores sellados evitan la sulfatación prematura de los terminales faston clásicos. Con una sonda de 4 o 5 pulgadas, estos 10 Ah reales rinden fácilmente dos salidas completas de 6 a 8 horas sin notar bajadas de brillo en la pantalla.",
+      "queryES": "Nocqua Pro Power Kit 12V bateria",
+      "queryUS": "Nocqua Pro Power Kit 12V 10Ah"
+    },
+    {
+      "name": "Garmin Striker Vivid 4cv",
+      "badge": "⚡ Sonda Eficiente para 10 Ah",
+      "bestFor": "Kayaks compactos que buscan GPS, CHIRP y ClearVü con bajo consumo",
+      "gearType": "Sonda de 4 pulgadas con transductor GT20-TM",
+      "diameterOrWeight": "Pantalla 4,3 pulgadas / 300 gramos",
+      "capacityOrSpec": "Consumo típico 0,40 A (4,8 W a 12V)",
+      "priceRange": "185–220 € / $",
+      "keySpecs": [
+        "Consumo eléctrico muy bajo de apenas 0,4 amperios",
+        "Sonda tradicional CHIRP + escaneo vertical ClearVü",
+        "GPS de alta sensibilidad con mapas Quickdraw Contours",
+        "Excelente visibilidad bajo luz solar directa"
+      ],
+      "pros": [
+        "Más de 20 horas de autonomía con una batería de litio de 10 Ah",
+        "Ocupa muy poco espacio en la consola central del kayak",
+        "Soporte de montaje rápido fácil de desmontar al varar"
+      ],
+      "cons": [
+        "Pantalla justa para dividir la vista entre mapa y sonda simultáneamente",
+        "Sin ranura para tarjetas microSD ni cartas náuticas comerciales"
+      ],
+      "analysis": "La Garmin Striker Vivid 4cv ejemplifica por qué no siempre hace falta cargar con baterías pesadas en un kayak. Su consumo medio ronda los 0,40 amperios con brillo alto, lo que permite alimentarla durante todo un fin de semana de pesca con una sola batería compacta de 10 Ah. Ofrece lectura de fondo nítida en mar y embalse gracias al transductor GT20-TM y permite grabar tus propias líneas batimétricas sin disparar el gasto energético.",
+      "queryES": "Garmin Striker Vivid 4cv",
+      "queryUS": "Garmin Striker Vivid 4cv"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula exacta para calcular los amperios-hora (Ah) que necesitas",
+      "level": 2,
+      "paragraphs": [
+        "Elegir la batería adecuada para tu sonda de kayak no se hace a ojo: basta con consultar el consumo nominal en amperios (A) o vatios (W) en el manual técnico de la pantalla. Si el fabricante solo indica vatios (por ejemplo, 12 W), divide esa cifra entre 12 voltios para obtener el consumo en amperios (12 W / 12 V = 1,0 A). Multiplica esos amperios por las horas reales que dura tu jornada de pesca y añade un margen de seguridad.",
+        "Ese margen de seguridad cambia radicalmente según la química de la batería. En una batería de plomo AGM, nunca deberías descargar más del 50 % de su capacidad si no quieres acortar su vida útil; es decir, una AGM de 12 Ah solo te entrega unos 6 Ah aprovechables. En cambio, una batería de litio LiFePO4 o Li-Ion de calidad entrega entre el 85 % y el 95 % de sus amperios nominales manteniendo un voltaje estable."
+      ],
+      "bullets": [
+        "Fórmula Litio: (Consumo en A × Horas de pesca) × 1,15 = Ah mínimos recomendados.",
+        "Fórmula Plomo AGM: (Consumo en A × Horas de pesca) × 2,0 = Ah mínimos recomendados.",
+        "Recuerda que llevar el brillo de la pantalla al 100 % y activar el Wi-Fi interno aumenta el consumo hasta un 25 %."
+      ]
+    },
+    {
+      "heading": "Tabla de consumo por tamaño de pantalla y autonomía estimada",
+      "level": 2,
+      "paragraphs": [
+        "El tamaño de la pantalla y la potencia de los cristales piezoeléctricos del transductor (especialmente si incluye Side Imaging / SideVü) determinan cuánto dura la carga. En la siguiente tabla tienes la estimación realista con brillo al 80–90 %, suficiente para ver la pantalla al sol en el mar o en un pantano."
+      ],
+      "table": {
+        "headers": [
+          "Tamaño de pantalla",
+          "Consumo medio (12V)",
+          "Autonomía con Litio 10 Ah",
+          "Autonomía con Litio 15–20 Ah",
+          "Autonomía con Plomo AGM 12 Ah"
+        ],
+        "rows": [
+          [
+            "4 a 4,3 pulgadas (CHIRP básico)",
+            "0,40 – 0,55 A",
+            "16 – 22 horas",
+            "26 – 38 horas",
+            "10 – 13 horas (al 50 %)"
+          ],
+          [
+            "5 pulgadas (CHIRP + DownVü)",
+            "0,55 – 0,80 A",
+            "11 – 15 horas",
+            "18 – 26 horas",
+            "7 – 9 horas (al 50 %)"
+          ],
+          [
+            "7 pulgadas (CHIRP + Side Imaging)",
+            "0,90 – 1,35 A",
+            "6,5 – 9 horas",
+            "11 – 18 horas",
+            "4 – 5,5 horas (al 50 %)"
+          ],
+          [
+            "9 pulgadas (Multifunción / Live)",
+            "1,40 – 2,10 A",
+            "4 – 6 horas (justo)",
+            "7 – 12 horas",
+            "No recomendada por peso"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Litio (LiFePO4 / Li-Ion) frente a Plomo AGM en kayak",
+      "level": 2,
+      "paragraphs": [
+        "Durante años, la opción habitual en kayak fue la clásica batería de alarma de plomo sellado AGM de 12V y 7 Ah o 12 Ah por su bajo precio (entre 20 y 35 €). Sin embargo, una AGM de 12 Ah pesa alrededor de 3,5 kg, requiere una caja estanca adicional para proteger sus bornes del salitre y sufre caídas de voltaje conforme se descarga, lo que provoca que la sonda se apague de golpe cuando el motor de arranque o el brillo demandan pico de corriente.",
+        "Las baterías de litio, especialmente las de fosfato de hierro y litio (LiFePO4) y los packs sellados de Li-Ion como Nocqua o Dakota Lithium, pesan entre 600 g y 1,4 kg para capacidades de 10 a 12 Ah, soportan más de 1.500–2.000 ciclos de carga en LiFePO4 y mantienen el voltaje estable por encima de 12,8 V durante casi toda la jornada. En un kayak donde cada kilo extra penaliza el porteo hasta la orilla y el trimado del casco, el salto al litio se amortiza en comodidad desde el primer día."
+      ],
+      "callout": {
+        "label": "Seguridad eléctrica: instala siempre un fusible",
+        "text": "Coloca el portafusibles aéreo que incluye el cable de alimentación de tu sonda (normalmente de 3 A o 5 A) en el polo positivo lo más cerca posible de la batería. Evitarás daños irreversibles en la placa de la sonda ante un cortocircuito por agua salada."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un powerbank USB normal con un cable adaptador a 12V?",
+      "answer": "No es recomendable para sondas medianas o grandes. Muchos powerbanks estándar cortan la salida o generan ruido eléctrico que provoca rayas e interferencias en la pantalla de la sonda, además de no ser estancos ante salpicaduras."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una batería Li-Ion y una LiFePO4 para sonda?",
+      "answer": "La Li-Ion (como Nocqua) es ligeramente más ligera y compacta a igualdad de amperios, mientras que la LiFePO4 es térmicamente más estable, soporta muchos más ciclos de carga (más de 2.000) y entrega un voltaje muy cercano a 13,2 V constante."
+    },
+    {
+      "question": "¿Dónde conviene colocar la batería dentro del kayak?",
+      "answer": "Lo ideal es sujetarla dentro de una bolsa estanca o caja hermética fijada en el tambucho delantero o bajo el asiento, evitando que golpee el casco con las olas y manteniendo los conectores elevados respecto al fondo donde pueda acumularse agua."
+    },
+    {
+      "question": "¿Puedo cargar la batería de litio con un cargador de coche de plomo?",
+      "answer": "No. Las baterías de litio requieren un cargador específico con perfil de corte para Li-Ion o LiFePO4 (12,6 V o 14,6 V según química) y nunca deben recibir fases de desulfatación de cargadores antiguos de plomo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sondas-detectores-peces-orilla-kayak-barco",
+    "garmin-striker-vivid-4cv-5cv-sonda-analisis",
+    "mejores-sondas-pesca-portatiles-lanzables-movil",
+    "mejores-sondas-pesca-gps-chirp-kayak-barco"
+  ]
+}

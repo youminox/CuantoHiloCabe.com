@@ -1,0 +1,236 @@
+{
+  "id": 308,
+  "slug": "que-grosor-hilo-usar-segun-peso-especie-pez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hilos-y-lineas-de-pesca",
+  "title": "Qué grosor de hilo usar según especie (trucha, lubina, bass, carpa)",
+  "metaDescription": "Tabla de referencia para España y Latinoamérica con calibres recomendados en mm, PE y libras para 12 especies populares de agua dulce y mar.",
+  "primaryKeyword": "que grosor de hilo usar segun peso del pez",
+  "secondaryKeywords": [
+    "capacidad bobina carrete",
+    "hilo trenzado pe mm",
+    "fluorocarbono bajo linea",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Daiwa J-Braid Grand X8",
+    "Seaguar Red Label"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Trenzado PE, Nylon y Fluorocarbono",
+    "diameterOrSize": "0,10 mm a 0,45 mm (PE #0.4 a #4.0)",
+    "capacityOrAction": "Resistencias de 4 lb a 50 lb",
+    "environment": "Mar y agua dulce",
+    "modality": "Todas las modalidades"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1463,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El grosor de hilo adecuado no depende solo del peso del pez, sino de la cobertura del escenario y del freno del carrete: para trucha basta un 0,14–0,18 mm (PE #0.4–#0.6), para lubina y black bass se emplea trenzado PE #0.8–#1.5 (0,14–0,20 mm) con bajo de fluorocarbono de 0,24–0,35 mm, y para carpa o dorado grande se sube a monofilamento de 0,30–0,40 mm.",
+  "products": [
+    {
+      "name": "Daiwa J-Braid Grand X8",
+      "badge": "🧵 Trenzado Polivalente Recomendado",
+      "bestFor": "Spinning de lubina, trucha, black bass, robalo y jigging ligero",
+      "gearType": "Hilo trenzado de 8 hebras (Izanas)",
+      "diameterOrWeight": "0,10 mm a 0,28 mm (PE #0.6 a #3.0)",
+      "capacityOrSpec": "Bobinas de 135 m, 150 m y 300 m | Resistencia 6 a 30 kg",
+      "priceRange": "18–29 € / $",
+      "keySpecs": [
+        "Trenzado compacto de 8 hebras con perfil muy redondo",
+        "Menor rozamiento en anillas para ganar metros en el lance",
+        "Alta resistencia a la abrasión frente al J-Braid X8 estándar",
+        "Colores disponibles: gris claro, verde oscuro y chartreuse"
+      ],
+      "pros": [
+        "Diámetros muy finos que permiten usar carretes 2500/3000 con gran capacidad",
+        "Silencioso al pasar por anillas Fuji o de óxido de titanio"
+      ],
+      "cons": [
+        "Siempre necesita bajo de fluorocarbono en aguas claras o fondos rocosos",
+        "Los diámetros más finos (0,10 mm) exigen nudos cuidados como el FG o Doble Uni"
+      ],
+      "analysis": "El Daiwa J-Braid Grand X8 es uno de los trenzados más equilibrados para adaptar tu carrete a distintas especies sin arruinarte. Gracias a su fibra Izanas de 8 hebras más compacta, un 0,16 mm (PE #1.0) ofrece una resistencia real sobrada para trabajar lubinas de 3 kg o basses en embalse mientras mantiene una salida de bobina muy fluida. Combinado con un carrete bien calibrado, te permite pescar fino sin sacrificar seguridad.",
+      "queryES": "Daiwa J-Braid Grand X8 hilo trenzado",
+      "queryUS": "Daiwa J-Braid Grand X8 braided line"
+    },
+    {
+      "name": "Seaguar Red Label",
+      "badge": "💎 Mejor Fluorocarbono para Líder",
+      "bestFor": "Bajos de línea invisibles frente a aguas claras, rocas y dientes pequeños",
+      "gearType": "Fluorocarbono 100 % PVDF",
+      "diameterOrWeight": "0,20 mm a 0,40 mm (6 lb a 20 lb)",
+      "capacityOrSpec": "Bobinas de 183 m (200 yd) | Índice refracción 1,42",
+      "priceRange": "14–22 € / $",
+      "keySpecs": [
+        "100 % fluorocarbono con índice de refracción cercano al agua",
+        "Buena resistencia a la abrasión en piedras, conchas y troncos",
+        "Se hunde más rápido que el nylon tradicional",
+        "Gran relación metros-precio para renovar bajos con frecuencia"
+      ],
+      "pros": [
+        "Excelente resistencia al nudo Palomar o clinch mejorado",
+        "Bobina de 200 yardas que dura toda la temporada como líder"
+      ],
+      "cons": [
+        "Algo más rígido que los fluorocarbonos japoneses de gama alta como Seaguar FXR",
+        "No recomendado como línea principal en carretes spinning muy pequeños"
+      ],
+      "analysis": "El Seaguar Red Label es la elección más práctica para confeccionar bajos de línea (líderes) adaptados a cada especie. Al venderse en bobinas de 183 metros por un precio contenido, puedes llevar en la mochila calibres de 0,24 mm (8 lb) para trucha o bass en aguas limpias y 0,33–0,37 mm (15–17 lb) para lubina en escollera, renovando el metro final sin escatimar en cuanto notes rozaduras.",
+      "queryES": "Seaguar Red Label fluorocarbono",
+      "queryUS": "Seaguar Red Label fluorocarbon"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El error de elegir el hilo solo por el peso del pez",
+      "level": 2,
+      "paragraphs": [
+        "Una pregunta habitual entre quienes empiezan a llenar su carrete es: 'Si quiero sacar un pez de 4 kilos, ¿necesito un hilo que aguante más de 4 kilos?'. La respuesta técnica es no. Gracias a la flotabilidad del agua, la flexión de la caña y el embrague del freno del carrete, un pez de 4 kg rara vez ejerce más de 1,5 kg de tracción continua sobre la línea en aguas abiertas.",
+        "El motivo real por el que subimos de diámetro no es el peso bruto del pez, sino tres factores externos: la presencia de obstáculos (rocas, mejillones, ramas sumergidas), el peso del plomo o señuelo que lanzamos (un plomo de 120 g en surfcasting parte un 0,18 mm sin puente) y la dentición o violencia de la arrancada de especies como el dorado, el lucio o el palometón."
+      ]
+    },
+    {
+      "heading": "Tabla maestra de grosores por especie (España y Latinoamérica)",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla reúne los calibres estándar recomendados para 12 especies populares de río, embalse y costa. Cuando pesques con trenzado, recuerda que el diámetro real del multifilamento es menor que el de un monofilamento de la misma resistencia, por lo que siempre debes valorar la pareja completa: línea madre + bajo de fluorocarbono o acero."
+      ],
+      "table": {
+        "headers": [
+          "Especie y peso habitual",
+          "Línea madre (Trenzado PE / Nylon)",
+          "Bajo de línea (Fluorocarbono)",
+          "Talla de carrete"
+        ],
+        "rows": [
+          [
+            "Trucha común / arcoíris (0,3–2 kg)",
+            "Nylon 0,14–0,18 mm o PE #0.4–#0.6",
+            "0,14–0,20 mm (4–6 lb)",
+            "1000 – 2000"
+          ],
+          [
+            "Black Bass en aguas claras (0,8–3 kg)",
+            "PE #0.8–#1.2 (0,14–0,18 mm)",
+            "0,24–0,30 mm (8–12 lb)",
+            "2500"
+          ],
+          [
+            "Black Bass entre cobertura (1–4 kg)",
+            "PE #1.5–#2.5 o Fluoro 0,33 mm",
+            "0,33–0,40 mm (14–20 lb)",
+            "2500 / Baitcast"
+          ],
+          [
+            "Lubina / Robalo en costa (1–5 kg)",
+            "PE #1.0–#1.5 (0,16–0,20 mm)",
+            "0,28–0,35 mm (12–16 lb)",
+            "3000 – 4000"
+          ],
+          [
+            "Lucio / Tararira (2–10 kg)",
+            "PE #2.0–#3.0 (0,23–0,28 mm)",
+            "Fluoro 0,70–0,90 mm o acero 30 lb",
+            "3000 – 4000 / Baitcast"
+          ],
+          [
+            "Carpa (3–15 kg)",
+            "Nylon 0,30–0,35 mm",
+            "Trenzados revestidos 15–25 lb",
+            "5000 – 8000"
+          ],
+          [
+            "Dorada / Sargo surfcasting (0,8–4 kg)",
+            "Nylon 0,18–0,23 mm + cola rata",
+            "0,26–0,33 mm (10–15 lb)",
+            "6000 – 10000"
+          ],
+          [
+            "Calamar / Sepia eging (0,3–1,5 kg)",
+            "PE #0.6–#0.8 (0,12–0,14 mm)",
+            "0,22–0,26 mm (7–10 lb)",
+            "2500S"
+          ],
+          [
+            "Dorado de río (3–12 kg)",
+            "PE #2.5–#3.5 (0,26–0,31 mm)",
+            "Acero 30–40 lb (25–30 cm)",
+            "4000 – 5000"
+          ],
+          [
+            "Corvina costera (2–10 kg)",
+            "Nylon 0,35–0,40 mm o PE #2.0",
+            "0,45–0,55 mm (25–35 lb)",
+            "5000 – 8000"
+          ],
+          [
+            "Tucunaré / Peacock Bass (2–7 kg)",
+            "PE #2.5–#4.0 (30–50 lb)",
+            "0,45–0,60 mm (25–40 lb)",
+            "Baitcast / 3000–4000"
+          ],
+          [
+            "Siluro / Surubí grande (15–50+ kg)",
+            "Trenzado 0,40–0,60 mm (65–100 lb)",
+            "Monofilamento 0,90–1,20 mm",
+            "8000 – 14000"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "La regla del 25-33 %: cómo casar el hilo con el freno del carrete",
+      "level": 2,
+      "paragraphs": [
+        "Para pescar con seguridad sin pasarte de grosor, ajusta el freno de combate de tu carrete entre el 25 % y el 33 % de la resistencia nominal de la línea más débil de tu montaje (normalmente el nudo del bajo de línea). Por ejemplo, si montas un bajo de fluorocarbono de 12 lb (unos 5,4 kg), el freno debe ceder hilo cuando tires con una fuerza de 1,4 a 1,8 kg.",
+        "De este modo, aunque te entre un ejemplar que doble el peso esperado, el carrete cederá línea suavemente antes de que el nudo alcance su punto de rotura. Recuerda también que la capacidad de tu bobina varía radicalmente según el diámetro: en una bobina 3000 donde caben 150 m de 0,25 mm, cabrán casi 235 m de 0,20 mm."
+      ],
+      "callout": {
+        "label": "Consejo de calibración rápida",
+        "text": "Usa una báscula digital de mano enganchada al bajo de línea con la caña ligeramente flexionada a 45 grados para comprobar el freno real. La mayoría de pescadores cierra el freno demasiado fuerte, provocando roturas en la clavada cuando usan hilos finos."
+      }
+    },
+    {
+      "heading": "Cuándo bajar el diámetro y cuándo subir por seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Bajar de diámetro —pasar, por ejemplo, de un 0,28 mm a un 0,22 mm en el bajo de fluorocarbono— multiplica las picadas en días de agua cristalina, sol alto y peces muy presionados, además de permitir lances más largos con señuelos ligeros. Es la táctica ganadora en embalses de black bass, ríos trucheros y playas en calma.",
+        "Por el contrario, debes subir sin dudarlo un par de tallas si pescas entre escolleras con mejillones, troncos sumergidos o corales, o si buscas peces con placas abrasivas o dientes afilados. En esos escenarios, perder un pez trofeo y dejarle un señuelo clavado por haber ahorrado 0,05 mm de grosor es el peor negocio posible."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor guiarme por los milímetros o por las libras/PE en un hilo?",
+      "answer": "En monofilamento y fluorocarbono, el diámetro en milímetros (mm) es el dato más fiable para calcular cuánto hilo cabe en tu carrete. En trenzados, el estándar japonés PE (#0.8, #1.0, #1.5) es mucho más preciso que los milímetros impresos por marcas occidentales."
+    },
+    {
+      "question": "¿Qué grosor de bajo de fluorocarbono usar con trenzado de 0,16 mm?",
+      "answer": "Un trenzado real de 0,16 mm (PE #1.0, unas 16–20 lb) combina de forma equilibrada con un bajo de fluorocarbono de entre 0,26 mm y 0,33 mm (10 a 15 lb), asegurando que el nudo de unión sea compacto y pase bien por las anillas."
+    },
+    {
+      "question": "¿Puedo pescar trucha con trenzado fino o es mejor nylon?",
+      "answer": "Puedes usar trenzado ultrafino PE #0.4 o #0.6 si pescas con vinilos o minnows, siempre añadiendo un bajo de fluorocarbono de al menos 1,5 metros. Sin embargo, para cucharillas en ríos de corriente rápida, el nylon de 0,16 mm amortigua mejor los cabezazos y evita que se desclaven."
+    },
+    {
+      "question": "¿Cada cuánto tiempo debo cambiar el hilo de mi carrete?",
+      "answer": "El monofilamento conviene renovarlo cada 6 a 12 meses si pescas con frecuencia, ya que el sol y la sal lo vuelven quebradizo. Un buen trenzado de 8 hebras puede durar entre 2 y 3 temporadas dándole la vuelta en la bobina a mitad de vida útil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hilos-trenzados-pesca",
+    "mejores-fluorocarbonos-pesca-bajos-linea",
+    "powerpro-spectra-super-8-slick-v2-analisis",
+    "mejores-hilos-monofilamento-nylon-pesca"
+  ]
+}

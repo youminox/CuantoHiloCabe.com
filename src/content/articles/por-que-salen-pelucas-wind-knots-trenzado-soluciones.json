@@ -1,0 +1,207 @@
+{
+  "id": 210,
+  "slug": "por-que-salen-pelucas-wind-knots-trenzado-soluciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hilos-y-lineas-de-pesca",
+  "title": "Por qué salen pelucas (wind knots) con trenzado y 7 soluciones",
+  "metaDescription": "Corrige las 7 causas reales de los enredos al lanzar trenzado en spinning: cierre manual del pick-up, tensión al inicio de recogida y arandelas del eje.",
+  "primaryKeyword": "por que salen pelucas nudos de viento trenzado",
+  "secondaryKeywords": [
+    "capacidad bobina carrete",
+    "hilo trenzado pe mm",
+    "fluorocarbono bajo linea",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "PowerPro Super 8 Slick V2",
+    "Shimano Stradic FM"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Línea trenzada PE en carrete spinning",
+    "diameterOrSize": "0,08 mm a 0,20 mm (PE #0.4 a #1.5)",
+    "capacityOrAction": "Bobinado cónico / cilíndrico y control de lance",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning ligero, eging y rockfishing"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1325,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pelucas o wind knots con trenzado aparecen cuando una espira floja queda atrapada sobre la bobina y arrastra varias vueltas juntas en el siguiente lance. Las causas principales son cerrar el pick-up con la manivela en lugar de con la mano, llenar la bobina por encima del borde, recoger señuelos ligeros sin tensión inicial y un perfil de bobinado mal ajustado con las arandelas del eje.",
+  "products": [
+    {
+      "name": "PowerPro Super 8 Slick V2",
+      "badge": "🧵 Trenzado Baja Torsión",
+      "bestFor": "Reducir enredos en spinning costero y lanzados largos con viento",
+      "gearType": "Trenzado PE de 8 hebras con tecnología EBT",
+      "diameterOrWeight": "0,13 mm a 0,28 mm (8 kg a 20 kg)",
+      "capacityOrSpec": "Bobinas de 135 m y 275 m",
+      "priceRange": "24–38 € / $",
+      "keySpecs": [
+        "Tejido denso de 8 fibras Spectra con cuerpo semicompacto",
+        "Menor tendencia a aplanarse y morder espiras inferiores",
+        "Alta resistencia a la abrasión respecto a otros 8 hebras",
+        "Salida fluida y silenciosa por anillas"
+      ],
+      "pros": [
+        "Su punto justo de cuerpo evita que el viento forme bucles sueltos",
+        "Excelente durabilidad sin deshilacharse rápido",
+        "Muy fiable en carretes 2500 a 4000"
+      ],
+      "cons": [
+        "Precio superior a marcas económicas chinas",
+        "El diámetro real es ligeramente superior al de un PE japonés puro"
+      ],
+      "analysis": "Muchos pescadores sufren pelucas porque eligen trenzados excesivamente blandos y finos para su nivel de control. El PowerPro Super 8 Slick V2 mantiene un equilibrio técnico muy agradecido: es lo bastante suave para ganar metros en el lance, pero conserva suficiente cuerpo estructural para no colapsar sobre sí mismo cuando lanzas contra una racha de viento lateral.",
+      "queryES": "PowerPro Super 8 Slick V2 trenzado",
+      "queryUS": "PowerPro Super 8 Slick V2 Braided Line"
+    },
+    {
+      "name": "Shimano Stradic FM",
+      "badge": "⚙️ Referencia en Bobinado",
+      "bestFor": "Spinning técnico sin enredos con hilos finos",
+      "gearType": "Carrete de spinning con guía-hilos anti-torsión",
+      "diameterOrWeight": "220 g (tamaño 2500) a 275 g (4000)",
+      "capacityOrSpec": "Sistema Aero Wrap II + aleta antienredo",
+      "priceRange": "175–220 € / $",
+      "keySpecs": [
+        "Aleta flexible bajo el guiahilos que mantiene la línea tensa",
+        "Oscilación precisa para espiras uniformes sin huecos",
+        "Incluye arandelas de ajuste de perfil en la caja",
+        "Freno progresivo de carbono o fieltro según talla"
+      ],
+      "pros": [
+        "Prácticamente elimina las espiras sueltas en la base del carrete",
+        "Excelente gestión de trenzados finos PE #0.6 a #1.2",
+        "Guiahilos suave que minimiza la torsión de la línea"
+      ],
+      "cons": [
+        "Inversión media-alta para iniciarse",
+        "Requiere mantenimiento del guiahilos tras uso intensivo en mar"
+      ],
+      "analysis": "El Shimano Stradic FM incorpora mejoras mecánicas pensadas precisamente para evitar nudos de viento: su guiahilos con aleta antienredo guía la línea al cerrar el pick-up sin dejar bucles colgando alrededor de la falda de la bobina. Si vienes de un carrete básico con oscilación irregular, el cambio en la limpieza de cada salida de hilo es inmediato.",
+      "queryES": "Shimano Stradic FM carrete spinning",
+      "queryUS": "Shimano Stradic FM Spinning Reel"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es exactamente un wind knot y por qué ocurre en spinning",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un enredo en baitcasting provocado por un exceso de revoluciones de la bobina, en un carrete de spinning la peluca se forma porque una o varias espiras de trenzado quedan montadas sin tensión sobre la parte superior del carrete.",
+        "En el siguiente lance, el señuelo tira de la línea a gran velocidad y esa espira floja se engancha con las vueltas adyacentes, arrastrando un manojo de hilo que sale por la primera anilla y se aprieta en segundos formando un nudo imposible."
+      ]
+    },
+    {
+      "heading": "Las 7 causas reales y sus soluciones prácticas",
+      "level": 2,
+      "paragraphs": [
+        "Casi nunca es culpa exclusiva del hilo; en el 90 % de los casos, los nudos de viento responden a un hábito de lance o a un desajuste sencillo del carrete que puedes corregir en cinco minutos en la orilla."
+      ],
+      "table": {
+        "headers": [
+          "Causa del enredo",
+          "Síntoma habitual",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "1. Cerrar el pick-up con la manivela",
+            "Espira suelta montada fuera de la bobina",
+            "Cierra siempre el asa con la mano tras el lance"
+          ],
+          [
+            "2. Sobrellenado de la bobina",
+            "Salen 3 o 4 vueltas juntas nada más soltar el dedo",
+            "Deja 1,5–2 mm libres hasta el borde del labio"
+          ],
+          [
+            "3. Recoger sin tensar al inicio",
+            "Bucles flojos tras lanzar vinilos o paseantes",
+            "Da un ligero tirón hacia arriba antes de girar"
+          ],
+          [
+            "4. Perfil de bobinado cónico inverso",
+            "Acumulación excesiva en la parte alta o baja",
+            "Añade o quita una arandela del eje principal"
+          ],
+          [
+            "5. Guiahilos gripado o sucio",
+            "El trenzado gira retorcido sobre sí mismo",
+            "Limpia y lubrica el rodamiento del guiahilos"
+          ],
+          [
+            "6. Señuelo demasiado ligero",
+            "El hilo sale con poca tensión y se amontona",
+            "Ajusta el gramaje al rango óptimo de la caña"
+          ],
+          [
+            "7. Cucharillas sin emerillón",
+            "Línea rizada que salta en espiras al destensar",
+            "Monta un quitavueltas rolling de calidad"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo ajustar las arandelas del eje de tu carrete",
+      "level": 2,
+      "paragraphs": [
+        "Si observas la bobina llena y ves que el trenzado forma un cono más ancho arriba que abajo (cono inverso), las espiras superiores tenderán a resbalar hacia fuera en cuanto abras el pick-up. Por el contrario, si se acumula demasiado abajo, el rozamiento frena el lance.",
+        "Desenrosca el tapón de freno, retira la bobina y fíjate en las pequeñas arandelas de plástico o fibra que hay sobre el eje metálico. Para subir la bobina y corregir acumulación en la parte superior, añade una arandela fina; para bajarla y corregir exceso en la base, retira una arandela hasta lograr un perfil cilíndrico o ligeramente cónico hacia la punta."
+      ],
+      "callout": {
+        "label": "Truco de limpieza en el agua cuando sale una peluca",
+        "text": "Si notas el enredo nada más lanzar, NO des tirones secos. Sujeta el carrete con calma, busca el bucle principal que aprisiona el nudo y tira suavemente hacia los lados en sentido contrario a las agujas del reloj; la mayoría de las pelucas frescas salen enteras sin cortar."
+      }
+    },
+    {
+      "heading": "El hábito clave tras cada lance: frenado con el dedo y cierre manual",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el señuelo está a medio metro de tocar el agua, acerca ligeramente el dedo índice al borde de la bobina para frenar la salida de hilo. Esto endereza la línea en el aire, elimina la panza provocada por el viento y evita que el carrete siga soltando vueltas por inercia.",
+        "Justo cuando el señuelo cae al agua, cierra el pick-up con tu mano izquierda, verifica visualmente que el hilo descansa dentro de la ranura del guiahilos y levanta ligeramente la puntera de la caña para tensar la línea antes de dar la primera vuelta de manivela."
+      ]
+    },
+    {
+      "heading": "Cómo destorcer un trenzado que ya tiene memoria o torsión",
+      "level": 2,
+      "paragraphs": [
+        "Tras pescar con cucharillas giratorias, hélices o recogidas continuas sin quitavueltas, el trenzado acumula torsión. Si dispones de una playa despejada o una pradera de césped, quita el señuelo, abre el pick-up, camina soltando unos 60–80 metros de hilo sin nada atado y recógelo pasando el trenzado entre los dedos ligeramente humedecidos. En una sola pasada la línea recupera su caída natural."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué me salen pelucas solo cuando lanzo señuelos ligeros?",
+      "answer": "Los señuelos ligeros no generan suficiente tensión para estirar el trenzado al salir de la bobina ni al iniciar la recogida. Como resultado, las primeras vueltas se enrollan flojas y forman un bucle que se engancha en el siguiente lance."
+    },
+    {
+      "question": "¿Cuánto debo llenar la bobina de trenzado para evitar enredos?",
+      "answer": "Debes detener el bobinado dejando entre 1,5 y 2 milímetros libres hasta el borde del labio de la bobina. Llenar el carrete hasta el ras aumenta la distancia apenas un par de metros, pero multiplica drásticamente la salida en bloque de varias espiras."
+    },
+    {
+      "question": "¿Influye el grosor del bajo de fluorocarbono en los nudos de viento?",
+      "answer": "Sí. Si el nudo de unión (FG o Albright) es demasiado voluminoso o entra hasta dentro de la bobina durante el lance, puede enganchar las espiras de trenzado al salir. Deja siempre el nudo fuera de la puntera o usa un bajo de 80–100 cm que no entre en las anillas."
+    },
+    {
+      "question": "¿Salen más pelucas con trenzado de 4 hebras o de 8 hebras?",
+      "answer": "Los trenzados muy finos y blandos de 8 hebras tienden a formar más bucles con viento lateral si se recogen flojos, mientras que un 4 hebras tiene algo más de rigidez. Sin embargo, el cierre manual del pick-up y el tensado inicial evitan el problema en ambos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hilos-trenzados-pesca",
+    "mejores-fluorocarbonos-pesca-bajos-linea",
+    "powerpro-spectra-super-8-slick-v2-analisis",
+    "mejores-hilos-monofilamento-nylon-pesca"
+  ]
+}

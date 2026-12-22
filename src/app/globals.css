@@ -1,0 +1,269 @@
+@import "tailwindcss";
+
+:root {
+  --ocean-deep: #071b2c;
+  --ocean-mid: #0b253c;
+  --ocean-teal: #0088b8;
+  --ocean-teal-dark: #00668c;
+  --coral-fluor: #e05328;
+  --coral-deep: #b83d19;
+  --chartreuse: #b8e635;
+  --sand: #f6f5f0;
+  --line: #dbe4ea;
+  --ink: #0f1d28;
+  --muted: #4b5e6d;
+  --display: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --body: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+  --wrap: 1200px;
+}
+
+@theme inline {
+  --font-display: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 84px;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    font-family: var(--body);
+    color: var(--ink);
+    background: var(--sand);
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--display);
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+  }
+  .wrap {
+    width: 100%;
+    max-width: var(--wrap);
+    margin: 0 auto;
+    padding-left: clamp(16px, 4.5vw, 32px);
+    padding-right: clamp(16px, 4.5vw, 32px);
+  }
+  :focus-visible {
+    outline: 3px solid var(--ocean-teal);
+    outline-offset: 2px;
+  }
+}
+
+/* Smooth scroll Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Scroll reveal & SplitHeading (60fps GPU transform/opacity) */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+[data-reveal].is-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Hero aurora & nautical grid */
+.hero-nautical {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(55% 60% at 85% 22%, rgba(0, 136, 184, 0.36) 0%, transparent 62%),
+    radial-gradient(50% 60% at 12% 78%, rgba(224, 83, 40, 0.22) 0%, transparent 60%),
+    linear-gradient(155deg, #041320 0%, #071b2c 52%, #0c2b44 100%);
+}
+.hero-aurora {
+  position: absolute;
+  inset: -25%;
+  z-index: -2;
+  background:
+    radial-gradient(32% 30% at 72% 38%, rgba(0, 136, 184, 0.28), transparent 70%),
+    radial-gradient(28% 34% at 32% 66%, rgba(184, 230, 53, 0.14), transparent 70%),
+    radial-gradient(26% 26% at 62% 76%, rgba(224, 83, 40, 0.18), transparent 70%);
+  animation: aurora-spin 30s linear infinite;
+  will-change: transform;
+  pointer-events: none;
+}
+@keyframes aurora-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.hero-grid {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at 55% 45%, #000 30%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse at 55% 45%, #000 30%, transparent 75%);
+  pointer-events: none;
+}
+
+/* Eyebrow badge */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--display);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ocean-teal-dark);
+}
+.eyebrow::before {
+  content: "";
+  width: 18px;
+  height: 3px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--coral-fluor), var(--ocean-teal));
+  transform: skewX(-24deg);
+}
+
+/* Radial spotlight hover cards (prunex1.com effect) */
+.spot {
+  position: relative;
+  overflow: hidden;
+}
+.spot::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  background: radial-gradient(
+    280px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(0, 136, 184, 0.11),
+    transparent 70%
+  );
+}
+.spot:hover::before {
+  opacity: 1;
+}
+
+/* Magnetic buttons & shine sweep */
+[data-magnetic] {
+  transition: transform 0.22s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.18s ease, background 0.18s ease;
+}
+.shine {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.shine::after {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, 0.36) 48%, transparent 66%);
+  transform: translateX(-125%);
+  animation: shine-sweep 3.8s ease-in-out infinite;
+  z-index: -1;
+  pointer-events: none;
+}
+@keyframes shine-sweep {
+  0%,
+  58% {
+    transform: translateX(-125%);
+  }
+  88%,
+  100% {
+    transform: translateX(125%);
+  }
+}
+
+/* Dual bidirectional marquee 60fps */
+.marquee {
+  display: flex;
+  overflow: hidden;
+  user-select: none;
+  gap: 2.5rem;
+}
+.marquee-track {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  min-width: 100%;
+  animation: marquee-scroll 34s linear infinite;
+  will-change: transform;
+}
+.marquee.reverse .marquee-track {
+  animation-direction: reverse;
+  animation-duration: 40s;
+}
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-100% - 2.5rem));
+  }
+}
+
+/* Clean prose tables */
+.spec-table-wrap {
+  overflow-x: auto;
+  border-radius: 1rem;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+.spec-table th {
+  background: var(--ocean-deep);
+  color: #fff;
+  text-align: left;
+  font-family: var(--display);
+  font-weight: 700;
+  padding: 0.85rem 1rem;
+  white-space: nowrap;
+}
+.spec-table td {
+  padding: 0.8rem 1rem;
+  border-top: 1px solid #e6edf2;
+  color: #1f3342;
+  vertical-align: top;
+}
+.spec-table tr:nth-child(even) td {
+  background: #f9fbfc;
+}

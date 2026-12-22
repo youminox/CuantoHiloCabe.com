@@ -1,0 +1,204 @@
+{
+  "id": 202,
+  "slug": "como-pescar-slow-jigging-tecnica-ritmo-caida",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "senuelos-de-pesca",
+  "title": "Técnica de Slow Jigging explicada: caídas en hoja y picadas",
+  "metaDescription": "Diferencias frente al speed jigging clásico, uso de medias vueltas y cuartos de vuelta de manivela, y por qué los assist hooks dobles evitan fallos.",
+  "primaryKeyword": "como pescar a slow jigging tecnica",
+  "secondaryKeywords": [
+    "senuelos pesca mar rio",
+    "minnows vinilos eging",
+    "pesca depredadores",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Mustad Slow Jigging Assist",
+    "Daiwa J-Braid X8 Multicolor"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Slow Pitch Jigging (línea multicolor)",
+    "diameterOrSize": "PE #1.0 – #2.5 (0,16–0,25 mm)",
+    "capacityOrAction": "Jigs asimétricos 80 g – 250 g",
+    "environment": "Mar abierto (embarcación y kayak)",
+    "modality": "Slow Jigging / Slow Pitch"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1521,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El slow jigging consiste en levantar un jig asimétrico con golpes suaves y breves de manivela (1/4, 1/2 o 1 vuelta) aprovechando el retroceso elástico de la caña para voltear el señuelo en horizontal. La picada suele producirse en la caída en hoja muerta, por lo que es clave mantener contacto ligero con el trenzado y montar assist hooks dobles arriba y abajo.",
+  "products": [
+    {
+      "name": "Mustad Slow Jigging Double Assist Hooks",
+      "badge": "🏆 Anzuelos de Referencia para Slow Pitch",
+      "bestFor": "Armar jigs asimétricos de 80 a 250 g reduciendo picadas fallidas en caída",
+      "gearType": "Assist hooks dobles con trenzado de Kevlar/PE",
+      "diameterOrWeight": "Tallas #1/0, #2/0 y #3/0",
+      "capacityOrSpec": "Punta afilada químicamente + cuerda corta anti-enredos",
+      "priceRange": "7–12 € / $",
+      "keySpecs": [
+        "Anzuelos ligeros de penetración rápida sin necesidad de clavada violenta",
+        "Longitud de assist ajustada para no enredarse con el jig al voltear",
+        "Anilla sólida soldada para montaje limpio en split ring",
+        "Acabado resistente a la corrosión marina"
+      ],
+      "pros": [
+        "Clavan con el propio peso del pez al succionar el jig en caída",
+        "Muy ligeros, no frenan el planeo horizontal del señuelo",
+        "Disponibles en varias tallas para adaptar al ancho del jig"
+      ],
+      "cons": [
+        "No son aptos para forzar grandes atunes con frenos bloqueados",
+        "Conviene revisar la cuerda tras capturas con dentadura cortante"
+      ],
+      "analysis": "En el slow jigging el pez rara vez muerde el jig en una carrera ascendente: suele embocarlo o golpearlo mientras planea lateralmente en la caída. Los Mustad Slow Jigging Assist utilizan un alambre equilibrado y una punta de penetración muy fina para clavarse casi solos cuando el depredador aspira el señuelo y se da la vuelta. Su cuerda corta evita que el anzuelo abrace el cuerpo del jig durante el volteo.",
+      "queryES": "Mustad Slow Jigging Assist Hook",
+      "queryUS": "Mustad Slow Jigging Assist Hooks"
+    },
+    {
+      "name": "Daiwa J-Braid X8 Multicolor",
+      "badge": "🎯 Control Exacto de Profundidad",
+      "bestFor": "Medir en todo momento a qué profundidad trabaja el jig y detectar picadas en caída",
+      "gearType": "Trenzado 8 hebras cambio de color cada 10 m",
+      "diameterOrWeight": "0,18 mm – 0,22 mm (PE #1.5 – #2.0)",
+      "capacityOrSpec": "Bobinas 300 m / Cambio color cada 10 m (marcas cada 1 m)",
+      "priceRange": "24–38 € / $",
+      "keySpecs": [
+        "5 colores distintos cada 10 metros para lectura visual instantánea",
+        "Perfil muy redondo y liso que reduce el desvío por corriente",
+        "Baja elongación para transmitir el movimiento del jig a 60–120 m",
+        "Alta resistencia lineal frente a diámetro contenido"
+      ],
+      "pros": [
+        "Permite clavar el jig justo en la capa de agua donde marca la sonda",
+        "Ayuda a detectar frenazos sutiles del hilo cuando un pez ataca bajando",
+        "Excelente relación calidad-precio en bobinas de 300 m"
+      ],
+      "cons": [
+        "Pierde algo de intensidad de color tras muchas jornadas de uso",
+        "Exige un nudo FG bien apretado con el bajo de fluorocarbono"
+      ],
+      "analysis": "Pescar a slow jigging sin línea multicolor es trabajar a ciegas cuando las marcas de la sonda están suspendidas a media agua. El Daiwa J-Braid X8 Multicolor cambia de tono cada diez metros e incluye pequeñas marcas blancas cada metro y cinco metros, permitiendo repetir la pasada exacta sobre una piedra o una nube de pez pasto sin perder tiempo contando vueltas.",
+      "queryES": "Daiwa J-Braid X8 Multicolor 300m",
+      "queryUS": "Daiwa J-Braid X8 Multicolor 300m"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Slow Jigging vs Speed Jigging: por qué cambia todo",
+      "level": 2,
+      "paragraphs": [
+        "El jigging tradicional (speed jigging) exige cañas potentes, frenos altos y tirones enérgicos y continuos para imprimir velocidad a jigs alargados que imitan presas huyendo. Es muy efectivo con peces pelágicos activos como serviolas o atunes, pero resulta exigente físicamente y suele fallar cuando los depredadores de fondo están apáticos.",
+        "El slow jigging invierte el planteamiento: utiliza cañas finas y muy parabólicas (de acción lenta y recuperación elástica) combinadas con jigs anchos y asimétricos. La propia flexión del blank impulsa el jig hacia arriba con un movimiento mínimo de la mano, colocándolo de lado para que caiga planeando como un pez herido o moribundo, presa fácil para dentones, meros, pargos, samas y cabrachos."
+      ],
+      "table": {
+        "headers": [
+          "Parámetro técnico",
+          "Speed Jigging clásico",
+          "Slow Pitch Jigging"
+        ],
+        "rows": [
+          [
+            "Ritmo de recogida",
+            "Rápido, continuo y explosivo",
+            "Lento, pausado (1/4, 1/2 o 1 vuelta)"
+          ],
+          [
+            "Forma del jig",
+            "Alargado, estrecho, centro o cola plomada",
+            "Ancho, plano/asimétrico, centro equilibrado"
+          ],
+          [
+            "Momento de la picada",
+            "Durante la subida rápida",
+            "En la pausa superior o durante la caída en hoja"
+          ],
+          [
+            "Acción de la caña",
+            "Corta, rígida y potente",
+            "Muy elástica y parabólica (no para pelear a pulso)"
+          ],
+          [
+            "Línea recomendada",
+            "Trenzado PE #3 – #6",
+            "Trenzado fino PE #1.0 – #2.5 multicolor"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El ritmo de manivela: 1/4, 1/2 y 1 vuelta completa",
+      "level": 2,
+      "paragraphs": [
+        "La base del slow pitch está en coordinar la mano de la manivela con el rebote natural de la caña. Al girar la manivela media vuelta o un cuarto de vuelta mientras bajas ligeramente la puntera o la mantienes paralela al agua, la caña se carga bajo el peso del jig y, al detener el giro, el blank recupera su forma catapultando el señuelo un metro hacia arriba.",
+        "Justo en ese instante, si dejas de recoger y mantienes la puntera apuntando hacia el agua, la línea pierde tensión un segundo y el jig se tumba horizontalmente antes de iniciar su caída oscilante (leaf fall). Alternar tres o cuatro medias vueltas rápidas con pausas largas de dos a cuatro segundos te permite explorar desde el primer metro del fondo hasta diez metros por encima."
+      ],
+      "bullets": [
+        "1/4 de vuelta (Quarter Pitch): ideal cerca del fondo para tentar especies pegadas a la piedra como mero, gallo o cabracho.",
+        "1/2 vuelta (Half Pitch): el ritmo estándar más versátil para dentón, pargo y sama en fondos de 30 a 90 metros.",
+        "1 vuelta completa (Full Pitch) + caída larga (Long Fall): eleva la caña acompañando el giro y deja caer el jig con el carrete casi libre para provocar ataques de peces suspendidos."
+      ]
+    },
+    {
+      "heading": "Por qué son imprescindibles los assist hooks dobles",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un jig asimétrico cae planeando horizontalmente, los depredadores no lo persiguen desde atrás: lo interceptan por el flanco o por el centro del cuerpo. Si solo montas un anzuelo arriba, perderás muchas picadas cuando el pez ataque la parte trasera o inferior del señuelo.",
+        "Montar una pareja de assist hooks arriba y otra abajo (cuatro puntas en total) envuelve ambos extremos del jig y multiplica el porcentaje de clavada. Además, los assist de slow jigging deben tener la cuerda lo bastante corta como para que los anzuelos de arriba y los de abajo nunca lleguen a tocarse ni enredarse en el centro del jig."
+      ],
+      "callout": {
+        "label": "Cómo clavar y pelear sin romper una caña de slow",
+        "text": "Las cañas de slow jigging son muy finas y no están pensadas para bombear el pez levantando la puntera en ángulo agudo. Cuando sientas la picada, clava bajando la puntera hacia el agua y recogiendo firme con el carrete; trabaja la captura con la caña casi horizontal y deja que el freno haga el trabajo."
+      }
+    },
+    {
+      "heading": "Elección del peso del jig y diámetro del trenzado",
+      "level": 2,
+      "paragraphs": [
+        "Para que el jig planee y no caiga como una piedra en vertical, necesita la menor resistencia posible al agua en la línea. Usar un trenzado demasiado grueso (PE #3 o #4) crea una panza enorme con la corriente, impidiendo sentir el volteo del señuelo y obligándote a subir el peso del jig innecesariamente.",
+        "Una regla práctica fiable en aguas sin deriva extrema es usar unos 2 gramos de jig por cada metro de profundidad, ajustando al alza si hay viento o corriente: 80–120 g para 30–50 metros con PE #1.2–#1.5, y 150–250 g para 60–110 metros con PE #1.5–#2.0. Remata siempre con un bajo de fluorocarbono de 3 a 5 metros (0,35–0,50 mm) unido mediante nudo FG."
+      ]
+    },
+    {
+      "heading": "Cómo leer las picadas en la caída en hoja",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de otras técnicas donde sientes un tirón seco en la mano, muchas picadas de slow jigging se manifiestan como una anomalía sutil: la línea deja de salir del carrete antes de tocar fondo, notas una vibración extraña o, al iniciar el siguiente cuarto de vuelta, el jig parece haberse quedado enganchado en algo pesado que de pronto empieza a moverse.",
+        "Mantén siempre un dedo rozando suavemente el trenzado o el borde de la bobina durante el Long Fall para detectar cualquier frenazo instantáneo y clavar al momento recogiendo dos vueltas rápidas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede practicar slow jigging desde kayak?",
+      "answer": "Sí, es una de las técnicas más productivas desde kayak porque requiere menos esfuerzo físico que el speed jigging, permite pescar con jigs de 60 a 150 g y trabaja muy bien en vertical mientras derivas suavemente sobre piedras."
+    },
+    {
+      "question": "¿Qué carrete necesito para slow jigging?",
+      "answer": "Se suele preferir un carrete de bobina giratoria (overhead/jigging) con manivela larga y buena recogida por vuelta (85–100 cm), aunque también puedes empezar con un carrete de spinning tamaño 4000–5000 de freno suave y bobina cargada de PE #1.5."
+    },
+    {
+      "question": "¿Es obligatorio usar assist hooks abajo en el jig?",
+      "answer": "No es obligatorio en fondos muy enrocables donde quieras evitar enganches, pero en fondos limpios o mixtos llevar assist dobles arriba y abajo duplica las clavadas porque muchos peces muerden el jig por la mitad."
+    },
+    {
+      "question": "¿Qué longitud debe tener el bajo de fluorocarbono en slow jigging?",
+      "answer": "Lo habitual es montar entre 3 y 5 metros de fluorocarbono de 0,35 a 0,50 mm según el tamaño de las presas y lo abrasivo del fondo rocoso, unido al trenzado con un nudo FG fino para que pase bien por las anillas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-senuelos-spinning-mar-lubina",
+    "mejores-jibioneras-eging-calamar-sepia",
+    "rapala-original-floating-x-rap-analisis",
+    "mejores-senuelos-black-bass-lucio-agua-dulce"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": 338,
+  "slug": "carrete-contador-hilo-currican-como-calibrarlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-de-pesca",
+  "title": "Cómo usar y calibrar un carrete con contador de línea (Line Counter)",
+  "metaDescription": "Por qué el contador mide vueltas de bobina y necesita llenado exacto al ras para repetir pasadas precisas en curricán y pesca vertical.",
+  "primaryKeyword": "como calibrar carrete contador de hilo",
+  "secondaryKeywords": [
+    "carrete spinning surfcasting",
+    "capacidad hilo bobina",
+    "freno agua salada",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Okuma Coldwater Line Counter",
+    "PowerPro Depth-Hunter"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Carrete multiplicador con contador mecánico",
+    "diameterOrSize": "Tallas 20 / 30 (metros o pies)",
+    "capacityOrAction": "Calibrado por llenado al 100 % de bobina",
+    "environment": "Mar y grandes embalses",
+    "modality": "Curricán costero, fondo y jigging vertical"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1312,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un carrete con contador de línea (Line Counter) no mide directamente los metros con un láser, sino que cuenta las vueltas mecánicas de la bobina asumiendo que está llena al ras con el diámetro estándar de fábrica. Para calibrarlo y lograr lecturas precisas en curricán o pesca vertical, debes llenar la bobina exactamente hasta 1,5 mm del borde usando cama de nylon si cargas trenzado fino y comprobar el error real midiendo 30 metros en tierra.",
+  "products": [
+    {
+      "name": "Okuma Coldwater Line Counter (CW-203D / CW-303D)",
+      "badge": "🧭 Referencia en Curricán",
+      "bestFor": "Curricán costero, fondo y pesca con profundizador",
+      "gearType": "Multiplicador con contador mecánico",
+      "diameterOrWeight": "428 g (CW-203D) · Ratio 5.1:1",
+      "capacityOrSpec": "0,35 mm / 270 m · Freno Carbonite 7 kg",
+      "priceRange": "115–145 € / $",
+      "keySpecs": [
+        "Contador mecánico preciso con visor antivaho Clear View",
+        "Engranajes principales y piñón de latón sobredimensionados",
+        "Sistema de freno Carbonite suave para picadas en marcha",
+        "Carraca acústica potente y cuerpo resistente a corrosión"
+      ],
+      "pros": [
+        "Contador mecánico fiable sin pilas que fallen en el mar",
+        "Excelente relación potencia-precio para bonitos, dentones y lucios al curri"
+      ],
+      "cons": [
+        "La mayoría de versiones miden en pies (ft), lo que requiere multiplicar por 0,30 para metros"
+      ],
+      "analysis": "El Okuma Coldwater Line Counter es uno de los multiplicadores con contador más populares en embarcación y kayak gracias a su mecánica sencilla y robusta. Su visor Clear View evita que se empañe por dentro con los cambios de temperatura al amanecer, y la carcasa de engranajes de latón aguanta sin problemas el arrastre continuo de señuelos de babero profundo o plomos guardián. Como todo contador mecánico, su precisión depende de llenar la bobina hasta el nivel óptimo indicado: si la dejas medio vacía, cada vuelta soltará menos línea y el contador marcará de más respecto a la distancia real.",
+      "queryES": "Okuma Coldwater Line Counter carrete",
+      "queryUS": "Okuma Coldwater Line Counter Reel"
+    },
+    {
+      "name": "PowerPro Depth-Hunter Multicolor",
+      "badge": "📏 Verificación Visual por Colores",
+      "bestFor": "Comprobar y calibrar la profundidad real cada 10 metros",
+      "gearType": "Trenzado 4/8 hebras multicolor calibrado",
+      "diameterOrWeight": "0,19 mm – 0,32 mm (PE #1.5 – #4.0)",
+      "capacityOrSpec": "Cambio de color cada 10 metros (5 colores cíclicos)",
+      "priceRange": "30–45 € / $",
+      "keySpecs": [
+        "Cinco colores distintos que cambian exactamente cada 10 m",
+        "Marcas negras intermedias cada 1 y 5 metros",
+        "Ideal para ajustar el contador mecánico o pescar sin visor"
+      ],
+      "pros": [
+        "Permite saber el factor de corrección exacto de tu carrete en el primer uso",
+        "Respaldo visual inmediato si el contador se desajusta tras cortar línea"
+      ],
+      "cons": [
+        "Pierde algo de intensidad de color tras muchas jornadas al sol"
+      ],
+      "analysis": "Combinar un carrete contador con un trenzado multicolor como el PowerPro Depth-Hunter es la forma más rápida de calibrar tu equipo en el agua. Como el hilo cambia de color cada 10 metros exactos, basta soltar cinco cambios de color (50 metros reales) y leer qué cifra marca el contador de tu carrete para conocer al instante su margen de precisión.",
+      "queryES": "PowerPro Depth Hunter trenzado multicolor",
+      "queryUS": "PowerPro Depth Hunter Metered Braid"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona por dentro un contador de línea mecánico",
+      "level": 2,
+      "paragraphs": [
+        "Muchos pescadores creen que el contador de un carrete de curricán mide los metros directamente mediante un rodillo por el que pasa el hilo. En realidad, la inmensa mayoría de carretes Line Counter —desde modelos económicos hasta gamas altas— funcionan con un tren de engranajes conectado al eje de la bobina: cuentan cuántas vueltas gira el tambor y traducen cada revolución a una distancia fija en pies o en metros.",
+        "Ahí reside la clave de su precisión o de su error: el fabricante calibra esos engranajes suponiendo que la bobina tiene el diámetro exterior lleno casi al ras (a unos 1,5 mm del borde). Si llenas la bobina solo hasta la mitad, el diámetro efectivo es mucho menor; cuando el contador marque 50 metros, en realidad habrás soltado apenas 32 o 35 metros."
+      ]
+    },
+    {
+      "heading": "Pasos exactos para calibrar tu carrete antes de salir al mar",
+      "level": 2,
+      "paragraphs": [
+        "Para que dos cañas de curricán lleven los señuelos exactamente a la misma distancia detrás del barco —o para repetir la profundidad donde viste pescado en la sonda—, sigue este procedimiento en casa o en el pantalán:",
+        "Primero, calcula cuánta cama de nylon necesitas si vas a pescar con trenzado fino: rellena el fondo con monofilamento de 0,35–0,40 mm y termina con los 150–200 metros de trenzado o línea principal hasta dejar la bobina llena a 1,5 mm del borde metálico. Segundo, pon el contador a cero pulsando el botón lateral con el señuelo o plomo en la puntera de la caña. Tercero, camina en línea recta en un campo o muelle midiendo 30 metros exactos con cinta métrica y anota qué marca el contador: esa será tu referencia real."
+      ],
+      "callout": {
+        "label": "Ojo con los carretes en pies (ft)",
+        "text": "Casi todos los carretes americanos (Okuma, Daiwa Accudepth, Shimano Tekota LC) muestran la cifra en pies, no en metros. Multiplica la lectura por 0,305 para pasar a metros reales (100 ft = 30,5 m)."
+      }
+    },
+    {
+      "heading": "Tabla de error típico según el nivel de llenado de la bobina",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla muestra cuánto se desvía la lectura de un contador mecánico cuando la bobina no está llena al diámetro nominal."
+      ],
+      "table": {
+        "headers": [
+          "Nivel de llenado de la bobina",
+          "Lectura en el contador",
+          "Distancia real aproximada",
+          "Efecto en pesca"
+        ],
+        "rows": [
+          [
+            "100 % (1,5 mm del borde)",
+            "50 m (164 ft)",
+            "48 – 50 m",
+            "Precisión óptima para repetir pasadas"
+          ],
+          [
+            "75 % (faltan 5–6 mm al borde)",
+            "50 m (164 ft)",
+            "41 – 43 m",
+            "El señuelo navega más arriba de lo esperado"
+          ],
+          [
+            "50 % (media bobina vacía)",
+            "50 m (164 ft)",
+            "33 – 36 m",
+            "Error superior al 30 % en curricán"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ventajas reales en curricán y pesca vertical",
+      "level": 2,
+      "paragraphs": [
+        "En curricán con varias cañas (dos largas atrás y dos cortas en bandas o tangones), el contador evita los temidos cruces al girar el barco: sabes con exactitud que las cañas exteriores van a 180 pies y las centrales a 110 pies. Además, cuando entra una picada de dentón, bonito o lucio, puedes anotar la cifra exacta a la que trabajaba el artificial para volver a colocarlo en la misma banda de profundidad.",
+        "En pesca vertical sobre piedras o pecios, poner el contador a cero en la superficie permite bajar el cebo o el vinilo hasta los 38 metros que marca la sonda y detenerlo justo dos metros por encima del fondo rocoso sin enganchar el plomo."
+      ]
+    },
+    {
+      "heading": "Mantenimiento del contador tras jornadas de salitre",
+      "level": 2,
+      "paragraphs": [
+        "El botón de puesta a cero y el pequeño eje del visor son zonas sensibles a la cristalización de sal. Al terminar la jornada, pulsa el botón varias veces mientras pasas un paño húmedo dulce por la carcasa y deja secar el carrete con la estrella de freno aflojada. Nunca sumerjas el carrete entero bajo el agua, ya que la humedad atrapada dentro del visor acabará empañando los números."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi carrete contador marca diferente cuando he perdido 30 metros de hilo?",
+      "answer": "Porque al perder hilo disminuye el diámetro total de la bobina llena y cada vuelta suelta menos centímetros. Si cortas un tramo largo por un enganche, conviene añadir cama de nylon debajo o recalcular tu referencia."
+    },
+    {
+      "question": "¿Cómo sé si mi carrete mide en pies o en metros?",
+      "answer": "Revisa el lateral de la caja o la base del visor: los modelos para mercado norteamericano indican 'ft' (pies, 1 pie = 30,48 cm), mientras que algunas versiones europeas o métricas llevan la letra 'M' junto al código del modelo."
+    },
+    {
+      "question": "¿Se puede usar un carrete con contador de hilo para lanzar desde la orilla?",
+      "answer": "No están pensados para lance largo desde orilla, ya que el mecanismo de devanado sincronizado y el engranaje del contador añaden fricción durante la salida libre de la bobina. Su uso natural es soltar línea desde embarcación o kayak."
+    },
+    {
+      "question": "¿Qué hago si el botón de reset a cero se queda atascado?",
+      "answer": "Suele deberse a sal seca o arena fina en el muelle del pulsador. Aplica unas gotas de agua dulce tibia alrededor del botón, presiónalo suavemente varias veces para disolver la sal y añade una gota mínima de aceite ligero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carretes-spinning-calidad-precio",
+    "mejores-carretes-surfcasting-lance-largo",
+    "shimano-fx-sienna-carrete-analisis-capacidad",
+    "daiwa-ninja-lt-carrete-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": 100,
+  "slug": "como-ajustar-bobinado-conico-arandelas-eje-carrete",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-de-pesca",
+  "title": "Cómo corregir el bobinado cónico añadiendo o quitando arandelas",
+  "metaDescription": "Si tu carrete acumula más hilo arriba o abajo de la bobina, aprende a diagnosticar el perfil y ajustar las arandelas de plástico del eje en 2 minutos.",
+  "primaryKeyword": "como ajustar bobinado conico arandelas carrete",
+  "secondaryKeywords": [
+    "carrete spinning surfcasting",
+    "capacidad hilo bobina",
+    "freno agua salada",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Shimano Sedona FJ",
+    "Daiwa Ninja LT"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Mantenimiento de bobinado spinning",
+    "diameterOrSize": "Arandelas de eje 0,2–0,5 mm",
+    "capacityOrAction": "Perfil cilíndrico vs cónico",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning, rockfishing y surfcasting"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1164,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para corregir un bobinado cónico debes observar dónde se acumula el exceso de hilo: si se amontona en la parte inferior de la bobina (forma de pirámide o cono normal), quita una arandela plástica del eje para bajar la bobina; si se acumula en la parte superior junto al labio (cono invertido), añade una arandela al eje para subir la bobina y lograr un perfil cilíndrico uniforme.",
+  "products": [
+    {
+      "name": "Shimano Sedona FJ",
+      "badge": "🏆 Carrete Fiable con Kit de Arandelas",
+      "bestFor": "Spinning polivalente con trenzado o monofilamento",
+      "gearType": "Carrete spinning con engranajes HAGANE",
+      "diameterOrWeight": "240 g (talla 2500)",
+      "capacityOrSpec": "Incluye arandelas de ajuste de perfil en caja",
+      "priceRange": "65–85 € / $",
+      "keySpecs": [
+        "Engranajes HAGANE y SilentDrive",
+        "Oscilación Varispeed II para reparto uniforme",
+        "Bobina AR-C de aluminio forjado",
+        "Incluye juego de arandelas de ajuste en el embalaje"
+      ],
+      "pros": [
+        "Reparto de línea muy limpio tras ajustar arandelas",
+        "Excelente suavidad en gama económica-media"
+      ],
+      "cons": [
+        "Sin sellado específico para agua salada intensa"
+      ],
+      "analysis": "El Shimano Sedona FJ incluye de serie las pequeñas arandelas plásticas transparentes en una bolsita dentro de la caja. Su sistema de oscilación Varispeed II ya reparte el hilo de forma muy homogénea, y si montas trenzados muy finos (PE #0.6 o #0.8) basta con ajustar una sola arandela bajo la bobina para dejar un perfil cilíndrico perfecto.",
+      "queryES": "Shimano Sedona FJ carrete spinning",
+      "queryUS": "Shimano Sedona FJ Spinning Reel"
+    },
+    {
+      "name": "Daiwa Ninja LT",
+      "badge": "💶 Mejor Relación Calidad-Precio",
+      "bestFor": "Iniciación y pesca ligera en río o mar tranquilo",
+      "gearType": "Carrete spinning LT con bobina ABS",
+      "diameterOrWeight": "240 g (talla 2500)",
+      "capacityOrSpec": "Bobina ABS Long Cast con ajuste por arandelas",
+      "priceRange": "55–75 € / $",
+      "keySpecs": [
+        "Concepto LT ligero y compacto",
+        "Bobina ABS de salida cónica controlada",
+        "Freno ATD progresivo de 10 kg",
+        "Eje compatible con ajuste estándar de arandelas"
+      ],
+      "pros": [
+        "Muy fácil de ajustar si bobinas con trenzado fino",
+        "Gran suavidad por debajo de 75 €"
+      ],
+      "cons": [
+        "La bolsita de arandelas extra no siempre viene en todas las versiones"
+      ],
+      "analysis": "En el Daiwa Ninja LT es habitual que, al pasar de nylon grueso a trenzado fino, aparezca una ligera acumulación en la base o en el borde superior. Añadir o retirar una arandela de 0,5 mm en su eje corrige el problema al instante y optimiza la salida de la bobina ABS.",
+      "queryES": "Daiwa Ninja LT carrete spinning",
+      "queryUS": "Daiwa Ninja LT Spinning Reel"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué aparece el bobinado cónico y qué problemas provoca",
+      "level": 2,
+      "paragraphs": [
+        "Cuando llenas un carrete de spinning por primera vez, es frecuente notar que el hilo no queda repartido como un cilindro recto, sino inclinado hacia arriba o hacia abajo. Esto ocurre por ligeras tolerancias de montaje en el eje o porque los trenzados finos se acomodan de forma distinta a un monofilamento estándar.",
+        "Un bobinado mal nivelado no es solo un defecto estético: si el hilo se amontona junto al labio superior de la bobina, las espiras inferiores quedan sueltas y al primer lance fuerte salen en bloque formando pelucas (nidos de pájaro). Si se acumula en la base, el rozamiento contra el borde superior frena el señuelo y te hace perder metros en cada lanzamiento."
+      ],
+      "bullets": [
+        "Mayor riesgo de pelucas y enredos al lanzar señuelos ligeros con viento.",
+        "Pérdida de distancia de lance por rozamiento irregular contra el labio.",
+        "Desgaste desigual del trenzado al trabajar bajo tensión."
+      ]
+    },
+    {
+      "heading": "Cómo diagnosticar el perfil de tu bobina en 10 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Llena la bobina con tensión constante hasta aproximadamente 1,5 mm del borde y obsérvala de perfil a contraluz. Identificarás uno de estos tres dibujos: perfil cilíndrico recto (ideal), cono normal con más hilo abajo (forma de pirámide) o cono invertido con más hilo arriba (forma de embudo).",
+        "La regla física es intuitiva una vez entiendes qué hace la arandela: las arandelas de plástico situadas en el eje debajo de la bobina elevan la bobina respecto al rotor. Si subes la bobina, el guía-hilos deposita más material en la parte baja; si bajas la bobina quitando una arandela, el guía-hilos deposita más arriba."
+      ],
+      "table": {
+        "headers": [
+          "Forma observada en la bobina",
+          "Diagnóstico",
+          "Acción en el eje",
+          "Resultado tras rebobinar"
+        ],
+        "rows": [
+          [
+            "Más hilo abajo, menos arriba",
+            "Cono normal (bobina demasiado alta)",
+            "Quitar 1 arandela del eje",
+            "La bobina baja y llena más arriba"
+          ],
+          [
+            "Más hilo arriba, menos abajo",
+            "Cono invertido (bobina demasiado baja)",
+            "Añadir 1 arandela al eje",
+            "La bobina sube y llena más abajo"
+          ],
+          [
+            "Pared recta y uniforme",
+            "Cilíndrico óptimo",
+            "No tocar arandelas",
+            "Salida limpia y máxima distancia"
+          ],
+          [
+            "Hueco en el centro (reloj de arena)",
+            "Tensión irregular o falta de recorrido",
+            "Revisar tensión de bobinado",
+            "Ajustar carga con presión firme"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Regla mnemotécnica infalible",
+        "text": "Hilo arriba = Arandela arriba (añadir). Hilo abajo = Arandela abajo (quitar). Guárdala en mente y nunca volverás a dudar en el momento de ajustar tu carrete."
+      }
+    },
+    {
+      "heading": "Paso a paso para añadir o quitar arandelas del eje",
+      "level": 2,
+      "paragraphs": [
+        "Desenrosca por completo el tapón del freno delantero y retira la bobina tirando suavemente hacia arriba. Verás el eje metálico central y, apoyadas sobre la rueda dentada de la carraca del freno, una o varias arandelas finas de plástico blanco o transparente (a veces acompañadas de una arandela metálica).",
+        "Si necesitas añadir una arandela porque el hilo se acumulaba arriba, coloca una de las arandelas de repuesto que venían en la caja de tu carrete justo encima de la existente. Si necesitas quitarla porque el hilo se acumulaba en la base, retira una sola arandela plástica (nunca quites la metálica si lleva carraca). Vuelve a montar la bobina, aprieta el freno y rebobina el hilo desde cero."
+      ]
+    },
+    {
+      "heading": "El caso especial del perfil ABS invertido en carretes Daiwa",
+      "level": 2,
+      "paragraphs": [
+        "Muchos carretes de Daiwa están diseñados de fábrica con un ligero cono invertido (apenas 0,5 mm más ancho arriba que abajo) bajo el concepto ABS (Anti-Backlash System). Esto ayuda a que el hilo salga sin chocar contra las espiras inferiores.",
+        "No confundas un ligero ángulo ABS intencionado con un fallo de bobinado. Solo debes intervenir añadiendo una arandela si ves un escalón pronunciado arriba que amenaza con desbordar el labio de la bobina o si sufres pelucas frecuentes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tengo que quitar el hilo de la bobina para que el ajuste funcione?",
+      "answer": "Sí. Aunque cambies las arandelas, el hilo ya bobinado conservará su forma cónica anterior. Debes sacar la línea a otro carrete o bobina vacía y volver a enrollarla con tensión constante para que adopte el nuevo perfil recto."
+    },
+    {
+      "question": "¿Qué hago si perdí las arandelas de repuesto que venían en la caja?",
+      "answer": "Puedes comprar kits universales de arandelas de ajuste de eje en tiendas de pesca o Amazon por pocos euros, o recortar con cuidado una arandela fina de plástico rígido (como un blíster) respetando el diámetro interior del eje."
+    },
+    {
+      "question": "¿Cuántas arandelas debo añadir o quitar de una vez?",
+      "answer": "Hazlo siempre de una en una (cada arandela suele medir entre 0,3 y 0,5 mm). Un cambio tan pequeño en la altura de la bobina produce una corrección muy visible en el reparto del hilo."
+    },
+    {
+      "question": "¿Se puede quitar la arandela metálica dentada de la carraca?",
+      "answer": "No. La pieza metálica en forma de estrella o engranaje es la que produce el sonido del freno cuando el pez saca hilo. Debes añadir o retirar únicamente las arandelas lisas de plástico o fibra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carretes-spinning-calidad-precio",
+    "mejores-carretes-surfcasting-lance-largo",
+    "shimano-fx-sienna-carrete-analisis-capacidad",
+    "daiwa-ninja-lt-carrete-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "id": 142,
+  "slug": "mantenimiento-guia-hilos-line-roller-ruido-carrete",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-de-pesca",
+  "title": "Cómo limpiar el guía-hilos (line roller) si tu carrete chilla",
+  "metaDescription": "El guía-hilos soporta toda la sal y arena del sedal: aprende a desmontarlo, limpiar el rodamiento o casquillo y eliminar ruidos y torsiones de línea.",
+  "primaryKeyword": "ruido guia hilos line roller carrete solucion",
+  "secondaryKeywords": [
+    "carrete spinning surfcasting",
+    "capacidad hilo bobina",
+    "freno agua salada",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Shimano Nasci FC",
+    "Penn Precision Reel Oil & Grease"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Mantenimiento de Carrete Spinning",
+    "diameterOrSize": "Guía-hilos / Line Roller",
+    "capacityOrAction": "Limpieza y lubricación preventiva",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning, Surfcasting y Eging"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1332,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando el guía-hilos (line roller) de un carrete chilla o rasca al recoger, la causa casi siempre es sal cristalizada, arena o grasa reseca bloqueando su rodamiento o casquillo. Para solucionarlo, desmonta el tornillo lateral del pick-up manteniendo el orden de las arandelas, limpia todas las piezas con alcohol isopropílico o desengrasante suave, aplica una gota de aceite sintético fino para carretes y vuelve a montar sin forzar el apriete.",
+  "products": [
+    {
+      "name": "Penn Precision Reel Oil & Grease",
+      "badge": "🏆 Kit Esencial de Mantenimiento",
+      "bestFor": "Lubricar rodamientos del guía-hilos, eje principal y engranajes",
+      "gearType": "Aceite sintético + Grasa marina",
+      "diameterOrWeight": "Envase combinado de aceite (59 ml) y grasa (56 g)",
+      "capacityOrSpec": "Fórmula anticorrosión para agua salada",
+      "priceRange": "14–20 € / $",
+      "keySpecs": [
+        "Aceite de baja viscosidad para rodamientos rápidos",
+        "Grasa resistente al lavado por agua salada",
+        "Aplicador de aguja de precisión",
+        "No daña juntas de goma ni plásticos"
+      ],
+      "pros": [
+        "Evita que el rodamiento del guía-hilos se gripe por salitre",
+        "El gotero fino permite aplicar exactamente una gota",
+        "Rinde para decenas de mantenimientos completos"
+      ],
+      "cons": [
+        "La grasa incluida es densa para usarla dentro del rodamiento del roller (usa solo el aceite ahí)"
+      ],
+      "analysis": "El kit Penn Precision Reel Oil & Grease separa claramente las dos necesidades de lubricación de un carrete: un aceite fluido de baja densidad para piezas de giro rápido como el rodamiento del guía-hilos y los rodamientos de la manivela, y una grasa marina adherente para coronas y tornillería. Usar aceite específico en lugar de aceites multiusos domésticos (tipo 3-en-1 o WD-40) es fundamental, ya que los sprays penetrantes disuelven la lubricación original y terminan dejando el rodamiento seco en pocas horas de pesca.",
+      "queryES": "Penn aceite grasa carrete pesca",
+      "queryUS": "Penn Precision Reel Oil and Grease"
+    },
+    {
+      "name": "Shimano Nasci FC",
+      "badge": "🛡️ Referencia Sellada en Calidad-Precio",
+      "bestFor": "Spinning en mar sin problemas prematuros de salitre",
+      "gearType": "Carrete spinning con Coreprotect",
+      "diameterOrWeight": "240 g (talla 2500)",
+      "capacityOrSpec": "PE #1.2 / 150 m | Freno 9 kg",
+      "priceRange": "85–110 € / $",
+      "keySpecs": [
+        "Sellado Coreprotect en cuerpo y guía-hilos",
+        "Engranajes Hagane forjados en frío",
+        "5+1 rodamientos blindados S A-RB",
+        "Tecnología SilentDrive"
+      ],
+      "pros": [
+        "El sellado Coreprotect frena la entrada de agua salada al line roller",
+        "Recogida muy silenciosa incluso tras meses en costa",
+        "Excelente bobinado para trenzados finos"
+      ],
+      "cons": [
+        "Su guía-hilos sellado requiere cuidado al desmontar para no perder las juntas"
+      ],
+      "analysis": "Si tu carrete actual sufre corrosión constante en el guía-hilos al pescar en el mar, el Shimano Nasci FC ejemplifica cómo un buen diseño preventivo alarga la vida útil del equipo. Incorpora el tratamiento hidrofóbico Coreprotect precisamente en el conjunto del line roller y en el embrague antirretroceso, formando una barrera que repele las gotas de agua salada que arrastra el trenzado al recoger.",
+      "queryES": "Shimano Nasci FC carrete spinning",
+      "queryUS": "Shimano Nasci FC spinning reel"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el guía-hilos es la pieza que más sufre del carrete",
+      "level": 2,
+      "paragraphs": [
+        "Cada centímetro de hilo trenzado, fluorocarbono o nylon que recuperas del agua pasa directamente sobre la garganta del guía-hilos (line roller) girando a miles de revoluciones por minuto bajo tensión. Además de soportar toda la carga de la picada o del señuelo, el sedal actúa como una cinta transportadora que arrastra cristales de sal, limo en suspensión, algas microscópicas y granos de arena directamente hacia el interior del rodamiento.",
+        "Cuando ese rodamiento —o el casquillo de teflón/bronce en gamas de entrada— se bloquea y deja de girar, el hilo empieza a deslizarse por fricción contra una superficie inmóvil. El resultado inmediato es un chirrido agudo o un zumbido metálico al recoger, acompañado de un rizado prematuro del monofilamento y del desgaste acelerado del trenzado."
+      ],
+      "bullets": [
+        "Chirrido agudo al recoger señuelos con resistencia: síntoma claro de rodamiento seco o gripado.",
+        "Ruido arenoso al girar el roller con la uña: presencia de salitre o sílice entre las pistas.",
+        "Pelucas repentinas o torsión excesiva del hilo: el guía-hilos está frenado y retuerce la línea."
+      ]
+    },
+    {
+      "heading": "Diagnóstico rápido según el síntoma del carrete",
+      "level": 2,
+      "paragraphs": [
+        "Antes de desmontar medio carrete buscando averías en el cuerpo principal, realiza una prueba de diez segundos: pasa la yema del dedo o un trozo de hilo tenso por el rodillo del guía-hilos para comprobar si gira libremente y sin saltos."
+      ],
+      "table": {
+        "headers": [
+          "Síntoma detectado",
+          "Causa probable",
+          "Solución recomendada"
+        ],
+        "rows": [
+          [
+            "Chirrido agudo solo al recoger con tensión",
+            "Rodamiento seco o grasa envejecida",
+            "Limpieza con alcohol y 1 gota de aceite sintético"
+          ],
+          [
+            "El rodillo está completamente bloqueado",
+            "Óxido interno por entrada de agua salada",
+            "Sustitución del rodamiento (medida estándar 4x7x2,5 mm)"
+          ],
+          [
+            "Torsión y bucles constantes en el sedal",
+            "Casquillo plástico sucio o desgastado",
+            "Limpiar o sustituir casquillo por rodamiento compatible"
+          ],
+          [
+            "Holgura lateral con sonido metálico",
+            "Arandela espaciadora mal colocada o perdida",
+            "Revisar esquema de despiece y reponer arandela"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Paso a paso para desmontar y limpiar el guía-hilos sin perder piezas",
+      "level": 2,
+      "paragraphs": [
+        "Prepara una superficie blanca y bien iluminada (una hoja de papel o un paño de microfibra) para trabajar. El conjunto del line roller suele contener arandelas de menos de medio milímetro de grosor que saltan con facilidad si trabajas sobre una mesa oscura.",
+        "Afloja con un destornillador de precisión adecuado el tornillo que une el brazo del pick-up con el arco. Al retirar el tornillo, extrae con suavidad el rodillo exterior, los casquillos plásticos y el rodamiento central, colocándolos en fila exactamente en el orden y orientación en que salieron. Lava todas las piezas metálicas y plásticas en un tapón con alcohol isopropílico usando un bastoncillo de algodón para disolver restos de sal y grasa vieja."
+      ],
+      "callout": {
+        "label": "Consejo práctico de bobinado/pesca",
+        "text": "Haz una foto con el móvil en cada paso del desmontaje antes de separar las arandelas. Muchos carretes Shimano y Daiwa llevan arandelas cónicas cuya orientación determina si el rodillo gira libre o queda frenado al apretar el tornillo."
+      }
+    },
+    {
+      "heading": "Lubricación correcta y errores que debes evitar",
+      "level": 2,
+      "paragraphs": [
+        "Una vez limpias y secas todas las piezas, comprueba el rodamiento insertándolo en la punta de un palillo de madera y haciéndolo girar. Si rasca o se frena, es momento de reemplazarlo por un rodamiento nuevo de acero inoxidable o híbrido cerámico. Si gira suave, aplica una sola gota de aceite sintético fino para carretes en el lateral del rodamiento.",
+        "Evita rellenar el rodillo con grasa espesa si pescas con señuelos ligeros o trenzados finos: la viscosidad excesiva de la grasa frena la rotación del roller cuando el señuelo ofrece poca resistencia, anulando su función. Reserva una película mínima de grasa marina únicamente para la rosca del tornillo de fijación, así evitarás que quede soldado por electrólisis tras varias salidas al mar."
+      ],
+      "bullets": [
+        "No uses nunca aflojatodo ni sprays multiusos: resecan el rodamiento y degradan los casquillos plásticos.",
+        "Si tu carrete monta casquillo de plástico de serie, puedes mejorarlo instalando un rodamiento de bolas de la misma medida.",
+        "Aprieta el tornillo del pick-up firme pero sin exceso, y confirma con el dedo que el rodillo gira libre."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo debo limpiar el guía-hilos si pesco en el mar?",
+      "answer": "Si pescas spinning o surfcasting desde costa, conviene realizar una limpieza rápida del guía-hilos cada 5 o 6 salidas, o inmediatamente después de una jornada con mucha marejada, espuma o arena en suspensión. En agua dulce basta con revisarlo una o dos veces por temporada."
+    },
+    {
+      "question": "¿Puedo echar aceite en spray tipo WD-40 directamente al guía-hilos?",
+      "answer": "No es recomendable. El WD-40 es un desplazador de humedad y disolvente ligero que limpia la grasa interna del rodamiento y se evapora rápido, dejando las bolas metálicas desprotegidas frente a la fricción y la corrosión salina al cabo de pocas horas."
+    },
+    {
+      "question": "¿Qué medida de rodamiento suelen llevar los guía-hilos de spinning?",
+      "answer": "Aunque varía según la marca y el tamaño del carrete, la medida más extendida en carretes de spinning de tamaños 2000 a 4000 es 4x7x2,5 mm (4 mm diámetro interior, 7 mm exterior y 2,5 mm de ancho). Conviene medirlo con un calibre digital antes de pedir repuestos."
+    },
+    {
+      "question": "¿Cómo sé si el ruido viene del guía-hilos y no de la corona interna?",
+      "answer": "Sujeta la bobina con una mano para impedir que gire y pasa un trozo de hilo tenso por el guía-hilos moviéndolo adelante y atrás. Si escuchas el chirrido mientras solo gira el rodillo, el problema está confirmado en el line roller y no en los engranajes internos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carretes-spinning-calidad-precio",
+    "mejores-carretes-surfcasting-lance-largo",
+    "shimano-fx-sienna-carrete-analisis-capacidad",
+    "daiwa-ninja-lt-carrete-analisis-opiniones"
+  ]
+}

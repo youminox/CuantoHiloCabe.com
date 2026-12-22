@@ -1,0 +1,284 @@
+{
+  "id": 107,
+  "slug": "deeper-pro-plus-2-sonda-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "detectores-de-peces-y-sondas",
+  "title": "Deeper PRO+ 2: análisis de alcance Wi-Fi, 3 haces y GPS",
+  "metaDescription": "Análisis técnico de Deeper PRO+ 2 para orilla, kayak y pato: alcance de 100 m, profundidad de 100 m, 3 frecuencias de haz y autonomía real de 9 horas.",
+  "primaryKeyword": "deeper pro plus 2 analisis opiniones",
+  "secondaryKeywords": [
+    "sonda pesca gps chirp",
+    "detector peces orilla kayak",
+    "transductor batimetria",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Deeper PRO+ 2",
+    "Deeper CHIRP+ 2",
+    "Garmin Striker Cast GPS",
+    "Deeper START"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Sonda lanzable inalámbrica",
+    "diameterOrSize": "65 mm / 90 g",
+    "capacityOrAction": "3 haces (100/240/675 kHz) + GPS",
+    "environment": "Mar y agua dulce",
+    "modality": "Orilla, kayak, pato y pesca en hielo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "10 min de lectura",
+  "wordCount": 1982,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Deeper PRO+ 2 es la sonda lanzable con mejor equilibrio entre precio y prestaciones para pescadores de orilla, pato y kayak. Incorpora GPS integrado para crear mapas batimétricos desde la costa, conexión Wi-Fi estable hasta 100 metros de alcance, lectura de hasta 100 metros de profundidad y 3 frecuencias de haz (ancho, medio y estrecho) con una autonomía real de hasta 9 horas por carga.",
+  "comparisonTable": {
+    "caption": "Comparativa de sondas lanzables: Deeper PRO+ 2 frente a sus rivales en Amazon",
+    "headers": [
+      "Modelo",
+      "Frecuencias / Tecnología",
+      "Alcance y profundidad",
+      "GPS y batimetría",
+      "Autonomía",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Deeper PRO+ 2",
+        "3 haces (100 / 240 / 675 kHz)",
+        "100 m / 100 m",
+        "Sí, GPS integrado",
+        "Hasta 9 horas",
+        "220–260 € / $"
+      ],
+      [
+        "Deeper CHIRP+ 2",
+        "CHIRP 3 haces (100 / 240 / 675 kHz)",
+        "120 m / 100 m",
+        "Sí, GPS + GNSS",
+        "Hasta 15 horas",
+        "320–360 € / $"
+      ],
+      [
+        "Garmin Striker Cast GPS",
+        "2 haces (260 / 455 kHz)",
+        "60 m / 45 m",
+        "Sí, Quickdraw Contours",
+        "Hasta 10 horas",
+        "160–195 € / $"
+      ],
+      [
+        "Deeper START",
+        "1 haz (120 kHz, 40°)",
+        "50 m / 50 m",
+        "No",
+        "Hasta 6 horas",
+        "110–135 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Deeper PRO+ 2",
+      "badge": "🏆 Mejor Calidad-Precio",
+      "bestFor": "Orilla, carpfishing, kayak y pato con presupuesto equilibrado",
+      "gearType": "Sonda esférica Wi-Fi con GPS",
+      "diameterOrWeight": "65 mm de diámetro / 90 gramos",
+      "capacityOrSpec": "3 haces (47°, 20°, 7°) + 15 escaneos/s",
+      "priceRange": "220–260 € / $",
+      "keySpecs": [
+        "Conexión Wi-Fi propia sin consumir datos móviles",
+        "Tres ángulos de haz: 47° (100 kHz), 20° (240 kHz) y 7° (675 kHz)",
+        "Separación de objetivos de hasta 1 cm en haz estrecho",
+        "Carga rápida: 80 % en 45 minutos y 100 % en 75 minutos"
+      ],
+      "pros": [
+        "Mapeo batimétrico en tiempo real desde la orilla mediante GPS interno",
+        "Excelente alcance Wi-Fi de hasta 100 metros en condiciones despejadas",
+        "Batería suficiente para una jornada completa de pesca (hasta 9 h)"
+      ],
+      "cons": [
+        "No utiliza modulación CHIRP real como la hermana mayor CHIRP+ 2",
+        "El peso de 90 g exige caña con acción mínima de 60-80 g para lanzar lejos"
+      ],
+      "analysis": "La Deeper PRO+ 2 representa el punto dulce de la gama lanzable de Deeper. Respecto a la primera generación PRO+, da un salto notable al añadir una tercera frecuencia de 675 kHz con un ángulo estrecho de 7°, lo que reduce la separación de objetivos a 1 cm y permite distinguir bancos de pez pasto o peces pegados al fondo con mucha más nitidez. Su conexión Wi-Fi directa con el móvil evita los cortes habituales del Bluetooth a partir de 30 metros, manteniendo la transmisión fluida incluso cuando lanzamos a 70 u 80 metros buscando escalones en un embalse. Gracias a su GPS integrado, no dependes del GPS del teléfono para trazar la posición del transductor: mientras recoges despacio la esfera desde la orilla, la aplicación Fish Deeper dibuja las curvas de nivel de profundidad para que guardes tus posturas para futuras salidas.",
+      "queryES": "Deeper PRO+ 2 sonda pesca",
+      "queryUS": "Deeper PRO+ 2 fish finder"
+    },
+    {
+      "name": "Deeper CHIRP+ 2",
+      "badge": "💎 Gama Alta CHIRP",
+      "bestFor": "Pescadores exigentes que buscan máxima definición y 15 h de batería",
+      "gearType": "Sonda lanzable CHIRP 3 haces",
+      "diameterOrWeight": "65 mm / 92 gramos",
+      "capacityOrSpec": "CHIRP + 120 m alcance + 15 h autonomía",
+      "priceRange": "320–360 € / $",
+      "keySpecs": [
+        "Tecnología CHIRP de barrido multifrecuencia continuo",
+        "Separación de blancos de 1 cm con menor ruido en superficie",
+        "Autonomía ampliada hasta 15 horas continuas",
+        "Incluye tapa nocturna translúcida de serie"
+      ],
+      "pros": [
+        "Lectura mucho más limpia cerca de algas, termoclinas y superficie",
+        "Alcance Wi-Fi ampliado hasta 120 metros",
+        "Batería para dos días de pesca sin pasar por el enchufe"
+      ],
+      "cons": [
+        "Diferencia de precio de unos 100 € frente a la PRO+ 2",
+        "Para localizar profundidades y escalones básicos, la PRO+ 2 ya cumple"
+      ],
+      "analysis": "La Deeper CHIRP+ 2 comparte chasis, peso y compatibilidad con brazos de kayak frente a la PRO+ 2, pero sustituye los pulsos simples por tecnología CHIRP. En la práctica, esto se traduce en menos interferencias en los primeros 50 cm bajo la superficie y una separación más limpia cuando varios depredadores cazan pegados a una bola de alburnos o bogas. También aumenta la autonomía hasta las 15 horas. Si pescas verticalmente desde pato o kayak y quieres interpretar arcos con precisión quirúrgica, merece la inversión; si tu prioridad es cartografiar fondos desde orilla y detectar actividad, la PRO+ 2 ofrece mejor retorno por euro invertido.",
+      "queryES": "Deeper CHIRP+ 2 sonda",
+      "queryUS": "Deeper CHIRP+ 2 fish finder"
+    },
+    {
+      "name": "Garmin Striker Cast GPS",
+      "badge": "💰 Alternativa Económica con GPS",
+      "bestFor": "Pesca a media distancia y usuarios del ecosistema Garmin",
+      "gearType": "Sonda lanzable con GPS",
+      "diameterOrWeight": "75 mm / 75 gramos",
+      "capacityOrSpec": "2 haces (260/455 kHz) + 60 m alcance",
+      "priceRange": "160–195 € / $",
+      "keySpecs": [
+        "Integración con mapas Garmin Quickdraw Contours",
+        "Dos frecuencias tradicionales (260 kHz y 455 kHz)",
+        "Encendido automático al entrar en contacto con el agua",
+        "Resistencia IPX7 y peso ligero de 75 g"
+      ],
+      "pros": [
+        "Más ligera para lanzar con cañas de spinning de acción media (20-60 g)",
+        "Precio más contenido que la Deeper PRO+ 2",
+        "Aplicación sencilla sin suscripciones obligatorias para ver mapas"
+      ],
+      "cons": [
+        "Alcance limitado a 60 metros frente a los 100 m de Deeper",
+        "Profundidad máxima de 45 metros y sin tercer haz de 100 kHz"
+      ],
+      "analysis": "La Garmin Striker Cast GPS es la rival directa más seria por debajo de los 200 €. Al pesar solo 75 gramos, se puede lanzar cómodamente con cañas de spinning de bass o lucios sin necesidad de montar un equipo de carpfishing o surfcasting. Sin embargo, su alcance de 60 metros y su techo de 45 metros de profundidad la dejan un peldaño por debajo de la Deeper PRO+ 2 cuando pescamos en grandes embalses, playas hondas o pantanos con lances largos. Es una gran opción de acceso, pero menos versátil a largo plazo.",
+      "queryES": "Garmin Striker Cast GPS",
+      "queryUS": "Garmin Striker Cast GPS"
+    },
+    {
+      "name": "Deeper START",
+      "badge": "🟢 Solo Iniciación",
+      "bestFor": "Pesca recreativa a corta distancia sin cartografía",
+      "gearType": "Sonda básica de 1 haz",
+      "diameterOrWeight": "60 mm / 65 gramos",
+      "capacityOrSpec": "120 kHz (40°) + 50 m alcance",
+      "priceRange": "110–135 € / $",
+      "keySpecs": [
+        "Un único haz de 40 grados a 120 kHz",
+        "Alcance y profundidad máxima de 50 metros",
+        "Carga mediante cable magnético propietario",
+        "Interfaz simplificada orientada a principiantes"
+      ],
+      "pros": [
+        "Muy ligera (65 g) para cañas estándar de spinning",
+        "Sencilla de leer para detectar profundidad y presencia básica de peces"
+      ],
+      "cons": [
+        "Sin GPS ni creación de mapas batimétricos",
+        "No muestra arcos reales ni permite ajustar la sensibilidad avanzada"
+      ],
+      "analysis": "La Deeper START está pensada para quien solo quiere saber cuántos metros de agua hay delante y si pasan peces por la zona sin interpretar gráficos complejos. Al carecer de GPS y ofrecer solo un haz de 40°, se queda corta muy rápido en cuanto el pescador quiere localizar un cortado exacto o guardar el perfil del fondo. Frente a ella, la Deeper PRO+ 2 juega en otra liga técnica.",
+      "queryES": "Deeper START sonda",
+      "queryUS": "Deeper START fish finder"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo usar los 3 haces de la Deeper PRO+ 2 según el escenario",
+      "level": 2,
+      "paragraphs": [
+        "Tener tres frecuencias en una sonda lanzable no es un simple reclamo comercial; saber cuándo cambiar entre ellas multiplica la calidad de la lectura. El haz ancho de 47° (100 kHz) barre una superficie amplia bajo la esfera, por lo que es el indicado para explorar rápidamente una orilla desconocida y localizar estructuras grandes, árboles sumergidos o bancos de pez pasto en pocos lances.",
+        "Una vez encontrada una zona prometedora, conviene pasar al haz medio de 20° (240 kHz) para definir el contorno real del escalón o del cambio de dureza del fondo. Finalmente, el haz estrecho de 7° (675 kHz) concentra la energía en un cono muy cerrado: es el que debes activar en pato o kayak en pesca vertical, o cuando buscas separar peces pegados al lecho con precisión de 1 cm."
+      ],
+      "table": {
+        "headers": [
+          "Frecuencia",
+          "Ángulo del cono",
+          "Cobertura aprox. a 10 m de fondo",
+          "Cuándo activarla"
+        ],
+        "rows": [
+          [
+            "100 kHz (Ancho)",
+            "47°",
+            "8,7 metros de diámetro",
+            "Búsqueda inicial rápida y localización de bancos"
+          ],
+          [
+            "240 kHz (Medio)",
+            "20°",
+            "3,5 metros de diámetro",
+            "Cartografía batimétrica equilibrada y spinning"
+          ],
+          [
+            "675 kHz (Estrecho)",
+            "7°",
+            "1,2 metros de diámetro",
+            "Pesca vertical, detalle de fondo y separación 1 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Alcance Wi-Fi real, caña recomendada y nudo de seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Aunque Deeper anuncia hasta 100 metros de alcance Wi-Fi, la estabilidad de la señal depende de que la sonda no quede hundida por el oleaje y de que no haya obstáculos metálicos delante del móvil. En días con viento y ola corta, es habitual que la señal sea sólida hasta los 70–85 metros si sujetas el smartphone a una altura de pecho o en un soporte sobre la caña.",
+        "Un aspecto crítico que muchos compradores pasan por alto es el peso real de la esfera: 90 gramos. Lanzar 90 gramos con una caña de spinning de 10-30 g puede partir la puntera en el primer lance fuerte. Utiliza una caña de carpfishing de 2,75 a 3,25 lb, una caña de surfcasting o un equipo de spinning pesado de 50-120 g, acompañada de trenzado de al menos 20-30 lb (PE 2.0–3.0) y un nudo Palomar o Uni doble directo al tornillo de anclaje superior."
+      ],
+      "callout": {
+        "label": "Truco para evitar cortes de señal Wi-Fi",
+        "text": "Desactiva el cambio automático de red o 'Asistencia Wi-Fi / Datos móviles inteligentes' en tu móvil antes de empezar. Así evitarás que el teléfono abandone la red de la Deeper PRO+ 2 al detectar que no tiene acceso a internet."
+      }
+    },
+    {
+      "heading": "Uso en kayak y pato con brazo flexible",
+      "level": 2,
+      "paragraphs": [
+        "Aunque nació como sonda lanzable, la Deeper PRO+ 2 rinde muy bien montada en el lateral de un pato o un kayak mediante el brazo flexible oficial (Flexible Arm Mount 2.0). La clave al instalarla es ajustar la bisagra para que la esfera flote medio sumergida siguiendo el nivel del agua sin quedar bajo el casco ni rebotar con la pala al remar.",
+        "En esta configuración puedes activar el modo Barco dentro de la app Fish Deeper: la sonda utiliza entonces el GPS del propio teléfono (que va contigo en el kayak) para reducir el consumo eléctrico del módulo GPS interno de la esfera y mantener la autonomía cerca de las 9 horas completas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si la Deeper PRO+ 2 es la sonda que necesitas",
+    "paragraphs": [
+      "La Deeper PRO+ 2 es la compra más inteligente si pescas principalmente desde orilla en embalses, lagos, ríos anchos o espigones, o si alternas orilla con salidas ocasionales en pato o kayak ligero y no quieres cargar con una batería de 12V ni perforar el casco para pasar cables. Su combinación de 3 haces, 100 metros de alcance y GPS integrado la mantiene muy por encima de sondas básicas sin mapa.",
+      "Solo deberías dar el salto a la Deeper CHIRP+ 2 si pescas de forma muy intensiva en vertical y necesitas exprimir 15 horas de batería o la nitidez extra del CHIRP en aguas tomadas. Por otro lado, si tienes un kayak rígido grande equipado con consola fija y salidas largas de curricán, una sonda tradicional de pantalla de 4 o 5 pulgadas con batería de litio 12V te dará mayor visibilidad bajo sol directo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Deeper PRO+ 2 necesita conexión a internet o datos móviles para funcionar?",
+      "answer": "No. La sonda crea su propia red Wi-Fi local a la que se conecta tu teléfono. Puedes usarla en embalses sin cobertura móvil; solo necesitarás internet si quieres descargar previamente los mapas base sin conexión o sincronizar tus escaneos en la nube."
+    },
+    {
+      "question": "¿Se puede usar la Deeper PRO+ 2 en agua salada?",
+      "answer": "Sí, está sellada herméticamente y funciona en mar desde espigones, playas o kayak. Sin embargo, al ser una esfera flotante, las olas grandes pueden sumergirla momentáneamente e interrumpir la señal Wi-Fi, y conviene endulzar los contactos metálicos tras cada jornada."
+    },
+    {
+      "question": "¿Hay que pagar suscripción en la app Fish Deeper?",
+      "answer": "Las funciones esenciales de sonda en vivo, historial de escaneos y creación de tus propios mapas batimétricos son gratuitas. La suscripción Premium de pago es opcional y solo sirve para desbloquear mapas globales creados por otros usuarios y previsiones meteorológicas."
+    },
+    {
+      "question": "¿Qué tornillo de anclaje se usa para lanzar desde orilla?",
+      "answer": "La esfera incluye tres orificios roscados. Usa el orificio inferior (Bottom) si lanzas desde orilla o espigón elevado para que la sonda navegue nivelada al recoger. El superior (Top) se reserva para pesca vertical desde puentes o hielo, y el central para el brazo de barco."
+    }
+  ],
+  "relatedSlugs": [
+    "como-interpretar-sonda-pesca-arcos-fondo-termoclina",
+    "que-es-tecnologia-chirp-clearvu-down-side-imaging",
+    "frecuencias-sonda-pesca-50-77-200-455-800-khz",
+    "que-hilo-cana-usar-para-lanzar-sonda-deeper-garmin"
+  ]
+}

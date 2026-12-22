@@ -1,0 +1,189 @@
+{
+  "id": 212,
+  "slug": "oscilacion-lenta-super-slow-surfcasting-ventajas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-de-pesca",
+  "title": "Qué es la oscilación lenta en surfcasting y por qué lanza más",
+  "metaDescription": "Cómo el bobinado en espiras casi paralelas reduce el rozamiento al despegar el hilo fino de una bobina cónica de 14000 en lances de más de 140 metros.",
+  "primaryKeyword": "oscilacion lenta surfcasting ventajas lance",
+  "secondaryKeywords": [
+    "carrete spinning surfcasting",
+    "capacidad hilo bobina",
+    "freno agua salada",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Shimano Ultegra XTE 14000",
+    "Daiwa Emblem Surf 35 SCW QD"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Carretes de surfcasting gran lance (talla 14000 / 35)",
+    "diameterOrSize": "Monofilamento 0,14–0,20 mm / Cola de rata",
+    "capacityOrAction": "Bobinado Super Slow / SCW en espiras paralelas",
+    "environment": "Mar y playas abiertas",
+    "modality": "Surfcasting de larga distancia y competición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1297,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La oscilación lenta (Super Slow Oscillation o Slow Cross Wrap) ralentiza el movimiento vertical de la bobina respecto al giro del rotor para depositar más espiras juntas y casi paralelas en cada ciclo. Esto reduce drásticamente la fricción entre vueltas contiguas cuando un monofilamento fino (0,14–0,18 mm) sale a alta velocidad de una bobina cónica 14000, sumando entre 8 y 15 metros extra en lances largos.",
+  "products": [
+    {
+      "name": "Shimano Ultegra XTE 14000",
+      "badge": "🏆 Referencia Super Slow 5",
+      "bestFor": "Surfcasting técnico con hilos finos de 0,14 a 0,20 mm",
+      "gearType": "Carrete surfcasting con cuerpo Ci4+ y Super Slow 5",
+      "diameterOrWeight": "585 g (cuerpo ligero y equilibrado)",
+      "capacityOrSpec": "Bobina 14000: 550 m / 0,35 mm (incluye reductores 3500/10000)",
+      "priceRange": "175–215 € / $",
+      "keySpecs": [
+        "Sistema Super Slow 5: 50 espiras por ciclo completo de subida y bajada",
+        "Bobina AR-C Long Cast de gran diámetro y perfil bajo",
+        "Incluye reductores de capacidad para cargar 300 m de 0,18 mm sin relleno",
+        "Engranajes Hagane + X-Ship para recoger plomos de 130 g sin esfuerzo"
+      ],
+      "pros": [
+        "Salida de hilo extremadamente limpia en lances por encima de 140 metros",
+        "Bobina de repuesto y reductores incluidos de serie",
+        "Peso muy contenido para jornadas de varias horas"
+      ],
+      "cons": [
+        "El bobinado tan paralelo exige cuidar la tensión al recoger con viento",
+        "Con trenzados gruesos y blandos puede clavarse si se pesca a freno cerrado"
+      ],
+      "analysis": "El Shimano Ultegra XTE 14000 es el estándar actual para entender por qué la oscilación lenta domina las playas de competición y pesca recreativa avanzada. Su sistema Super Slow 5 coloca aproximadamente 50 vueltas por cada recorrido de la bobina, dejando una pared lisa de monofilamento que despega casi sin roce al soltar el dedo en un lance OTG o por encima de la cabeza.",
+      "queryES": "Shimano Ultegra XTE 14000 surfcasting",
+      "queryUS": "Shimano Ultegra XTE 14000 Surf Reel"
+    },
+    {
+      "name": "Daiwa Emblem Surf 35 SCW QD",
+      "badge": "⚡ Mejor Oscilación Cruzada Lenta",
+      "bestFor": "Surfcasting polivalente con nylon fino o trenzado en playa y roca",
+      "gearType": "Carrete surfcasting con Slow Cross Wrap (SCW) y freno Quick Drag",
+      "diameterOrWeight": "615 g",
+      "capacityOrSpec": "Bobina 35 mm Long Cast: 300 m / 0,30 mm (incluye bobina extra)",
+      "priceRange": "165–195 € / $",
+      "keySpecs": [
+        "Oscilación Slow Cross Wrap: combina bobinado lento con ligero cruce",
+        "Freno Quick Drag (QD) que pasa de libre a clavado en medio giro",
+        "Bobina de 35 mm de carrera para un despegue progresivo",
+        "Clip metálico HIP amortiguado para marcar distancias exactas"
+      ],
+      "pros": [
+        "Menor riesgo de que el hilo se clave entre espiras que en un bobinado paralelo extremo",
+        "Freno QD comodísimo para dorada, herrera o lubina en playa",
+        "Excelente robustez de rotor y arco Air Bail"
+      ],
+      "cons": [
+        "Unos 30 gramos más pesado que el Ultegra XTE",
+        "No incluye reductores plásticos; la bobina extra es de mayor capacidad"
+      ],
+      "analysis": "Daiwa apuesta con el Emblem Surf 35 SCW QD por un enfoque intermedio muy inteligente: su Slow Cross Wrap ralentiza la oscilación para ganar metros frente a un carrete convencional, pero mantiene un ángulo de cruce mínimo que impide que las espiras superiores muerdan a las inferiores cuando pescas con líneas finas o trenzado.",
+      "queryES": "Daiwa Emblem Surf 35 SCW QD",
+      "queryUS": "Daiwa Emblem Surf 35 SCW QD"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona mecánicamente la oscilación de un carrete",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que giras la manivela, el rotor enrolla hilo alrededor de la bobina mientras un eje sinfín (worm shaft) hace subir y bajar la bobina de forma sincronizada. La velocidad a la que sube y baja esa bobina determina el ángulo con el que se cruzan las espiras.",
+        "En un carrete estándar de oscilación rápida, la bobina sube y baja deprisa: coloca pocas vueltas por recorrido (entre 8 y 15) y el hilo queda dibujando cruces en X muy marcados. En un carrete de oscilación lenta o superlenta, un juego de engranajes reductores ralentiza el sinfín para que el rotor dé entre 35 y 100 vueltas en cada ciclo completo, apilando las espiras una junto a otra casi en paralelo."
+      ]
+    },
+    {
+      "heading": "Por qué las espiras paralelas añaden metros en lances largos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando lanzas un plomo de 120 gramos a máxima velocidad, el monofilamento de 0,16 mm sale disparado en forma de espiral desde la bobina fija. Si las espiras están muy cruzadas en X, cada vuelta tiene que rozar y saltar sobre el ángulo de la vuelta vecina para poder despegar.",
+        "Ese microfrenado repetido cientos de veces en dos segundos consume energía cinética del plomo y provoca vibración en la salida hacia la primera anilla. Con oscilación lenta, el hilo despega de forma ordenada fila tras fila desde una superficie casi lisa, reduciendo el rozamiento y permitiendo que el plomo mantenga su velocidad inicial durante más metros."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de oscilación",
+          "Vueltas por ciclo aprox.",
+          "Fricción en salida",
+          "Riesgo de clavado (hilo blando)",
+          "Ganancia en lance"
+        ],
+        "rows": [
+          [
+            "Rápida / Estándar",
+            "8 – 15 espiras",
+            "Alta (cruce en X abierto)",
+            "Muy bajo",
+            "Base (0 m extra)"
+          ],
+          [
+            "Lenta cruzada (SCW / Slow)",
+            "20 – 35 espiras",
+            "Baja",
+            "Bajo",
+            "+5 a 10 metros"
+          ],
+          [
+            "Superlenta (Super Slow 5 / 10)",
+            "50 – 100 espiras",
+            "Mínima (casi paralela)",
+            "Medio si se bobina flojo",
+            "+8 a 15 metros"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El papel de la bobina cónica de perfil alto (talla 14000 / 35 mm)",
+      "level": 2,
+      "paragraphs": [
+        "La oscilación lenta no trabaja sola: su rendimiento real se multiplica cuando se combina con bobinas largas (35 a 45 mm de carrera) y ligeramente cónicas de gran diámetro. Cuanto mayor es el diámetro de la bobina, menos vueltas necesita dar el hilo para recorrer 140 metros, y menor es la caída de nivel conforme avanza el lance.",
+        "Además, los reductores de capacidad permiten mantener ese gran diámetro exterior cargando solo 250 o 300 metros de monofilamento fino (0,14 a 0,18 mm) más su puente cónico (cola de rata), evitando que el hilo roce contra el labio superior al quedar enterrado en una bobina profunda."
+      ],
+      "callout": {
+        "label": "Cuándo NO conviene la oscilación superlenta",
+        "text": "Si pescas en espigones rocosos con trenzados gruesos o monofilamentos de 0,35–0,40 mm buscando piezas que exigen frenar fuerte, una oscilación cruzada rápida evita que las espiras se entierren unas dentro de otras bajo tensión extrema."
+      }
+    },
+    {
+      "heading": "Cuidados esenciales al pescar con bobinado superlento",
+      "level": 2,
+      "paragraphs": [
+        "Como las espiras quedan tan pegadas entre sí, el bobinado paralelo es más exigente con la técnica de recogida. Si recoges el aparejo sin plomo o con el hilo totalmente destensado tras una picada en caída, las espiras quedan flojas y pueden salir en bloque (peluca) en el siguiente lance.",
+        "Acostúmbrate a sujetar suavemente la línea entre los dedos los primeros metros si recoges sin resistencia, y evita llenar la bobina por encima del bisel superior. Con ese mínimo cuidado, disfrutarás de una salida de hilo silenciosa y constante en cada lance."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos metros extra reales se ganan con la oscilación lenta en surfcasting?",
+      "answer": "Con hilos finos de 0,14 a 0,18 mm y buena técnica de lance, la oscilación lenta o superlenta aporta entre 8 y 15 metros adicionales respecto a un carrete equivalente de oscilación rápida, gracias al menor rozamiento entre espiras al despegar."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Super Slow 5 de Shimano y SCW de Daiwa?",
+      "answer": "Super Slow 5 deposita unas 50 espiras casi paralelas por ciclo buscando la mínima fricción posible con nylon fino. El Slow Cross Wrap (SCW) de Daiwa también ralentiza mucho la bobina, pero conserva un ligero ángulo de cruce para evitar que el hilo se clave bajo tensión."
+    },
+    {
+      "question": "¿Merece la pena la oscilación lenta si pesco con hilo del 0,35 mm?",
+      "answer": "En diámetros gruesos de 0,35 mm o más para pesca en roca, la ventaja en distancia es mínima y la oscilación cruzada tradicional gestiona mejor la salida y evita que el hilo se muerda al clavar peces grandes."
+    },
+    {
+      "question": "¿Por qué se usan reductores de capacidad en las bobinas 14000?",
+      "answer": "Porque una bobina 14000 vacía admite más de 500 metros de 0,35 mm. Al colocar reductores plásticos, puedes cargar exactamente 250–300 metros de 0,16 mm manteniendo la línea justo al ras del borde óptimo para lanzar lejos sin gastar de más."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carretes-spinning-calidad-precio",
+    "mejores-carretes-surfcasting-lance-largo",
+    "shimano-fx-sienna-carrete-analisis-capacidad",
+    "daiwa-ninja-lt-carrete-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": 196,
+  "slug": "cuanto-llenar-bobina-carrete-margen-labio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hilos-y-lineas-de-pesca",
+  "title": "Hasta dónde llenar la bobina del carrete: regla de los 1,5–2 mm",
+  "metaDescription": "Por qué llenar de más provoca nudos de viento y llenar de menos te roba hasta 20 metros de lance, con guía visual de perfil cónico y arandelas de ajuste.",
+  "primaryKeyword": "cuanto llenar la bobina del carrete de pesca",
+  "secondaryKeywords": [
+    "capacidad bobina carrete",
+    "hilo trenzado pe mm",
+    "fluorocarbono bajo linea",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Shimano Sedona FJ",
+    "Daiwa J-Braid Grand X8"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Bobinado de carretes spinning y surfcasting",
+    "diameterOrSize": "Margen óptimo 1,5–2 mm hasta el bisel",
+    "capacityOrAction": "Ajuste de perfil con arandelas (washers)",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning, surfcasting, feeder y carpfishing"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1599,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El punto óptimo de llenado en un carrete de spinning o surfcasting consiste en dejar un margen libre de 1,5 a 2 milímetros desde la capa exterior del hilo hasta el borde biselado superior de la bobina. Llenarla por encima del labio provoca salidas en bloque y nudos de viento al abrir el pick-up; dejar más de 4 mm vacíos aumenta la fricción contra el metal y reduce el lance entre 10 y 20 metros.",
+  "products": [
+    {
+      "name": "Shimano Sedona FJ",
+      "badge": "🎯 Referencia con labio AR-C",
+      "bestFor": "Comprobar en la práctica el llenado perfecto hasta la zona biselada del labio",
+      "gearType": "Carrete spinning con bobina AR-C Spool",
+      "diameterOrWeight": "Tamaños 1000 a 5000 / 215–310 g",
+      "capacityOrSpec": "Ejemplo 2500: 0,25 mm / 160 m",
+      "priceRange": "75–95 € / $",
+      "keySpecs": [
+        "Bobina AR-C con labio en ángulo que minimiza bucles al salir el hilo",
+        "Oscilación Varispeed II para un reparto uniforme de espiras",
+        "Incluye arandelas de ajuste bajo la bobina para corregir conicidad",
+        "Freno frontal progresivo de hasta 9 kg en talla 2500–3000"
+      ],
+      "pros": [
+        "El bisel metálico de la bobina marca visualmente el límite exacto de llenado",
+        "Bobinado muy plano de fábrica tanto con trenzado PE como con nylon"
+      ],
+      "cons": [
+        "No incluye bobina extra en la caja estándar europea"
+      ],
+      "analysis": "El Shimano Sedona FJ es un ejemplo didáctico perfecto de cómo el diseño moderno de la bobina determina hasta dónde debemos cargar la línea. Su sistema AR-C Spool presenta un labio superior inclinado hacia afuera en un ángulo concreto: el trenzado o monofilamento debe quedar justo en la línea interior donde empieza ese bisel, dejando 1,5 mm de pared metálica visible. Si cargas un PE #1.2 sobre cama de nylon hasta esa marca exacta, el Sedona FJ escupe las espiras en conos cerrados que pasan por la primera anilla sin golpear el blank ni generar pelucas.",
+      "queryES": "Shimano Sedona FJ carrete spinning",
+      "queryUS": "Shimano Sedona FJ Spinning Reel"
+    },
+    {
+      "name": "Daiwa J-Braid Grand X8",
+      "badge": "🧵 Trenzado redondo fácil de bobinar",
+      "bestFor": "Llenado compacto sin huecos de aire gracias a sus 8 hebras de perfil circular",
+      "gearType": "Hilo trenzado PE de 8 hebras",
+      "diameterOrWeight": "0,10 mm (PE #0.6) a 0,28 mm (PE #3.0)",
+      "capacityOrSpec": "Bobinas de 135 m, 270 m y 1500 m",
+      "priceRange": "22–32 € / $",
+      "keySpecs": [
+        "Fibras Izanas de 8 hebras con trenzado más cerrado que el J-Braid clásico",
+        "Perfil muy redondo que se asienta en capas homogéneas sobre la bobina",
+        "Alta resistencia a la abrasión manteniendo gran suavidad de salida",
+        "Disponible en azul isla, gris claro y verde chartreuse de alta visibilidad"
+      ],
+      "pros": [
+        "No se aplasta ni se clava entre espiras inferiores si se bobina con buena tensión",
+        "Diámetro contenido que aprovecha al máximo la capacidad de bobinas shallow"
+      ],
+      "cons": [
+        "Como todo 8 hebras, requiere cama de nylon o cinta en bobinas lisas para no patinar"
+      ],
+      "analysis": "Al llenar un carrete hasta el margen ideal de 1,5 mm, la regularidad del hilo influye tanto como la cantidad. El Daiwa J-Braid Grand X8 tiene una sección transversal casi perfectamente circular y un recubrimiento ligeramente más firme que su hermano X8 estándar, lo que permite compactar las espiras sobre la bobina con tensión constante sin dejar bolsas blandas. Esto evita que, tras clavar un pez grande, las vueltas superiores se hundan en las capas inferiores y provoquen un frenazo brusco en el siguiente lance.",
+      "queryES": "Daiwa J-Braid Grand X8 trenzado",
+      "queryUS": "Daiwa J-Braid Grand X8 Braided Line"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La regla de los 1,5–2 mm y la física del rozamiento en el lance",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que lanzas un señuelo o un plomo de surfcasting, la línea no sale en línea recta: se desenrolla en espirales que rozan continuamente contra el borde superior de la bobina (el labio o bisel). Si la bobina está llena hasta el punto óptimo —entre 1,5 y 2 milímetros por debajo del inicio del bisel en carretes de spinning, o 1 milímetro en bobinas cónicas de surfcasting—, el ángulo de salida es muy abierto y el hilo apenas toca el metal.",
+        "Cuando llenas la bobina por defecto y dejas 4, 5 o 7 milímetros de pared metálica expuesta, cada espira debe trepar por encima de ese escalón durante el lance. Ese roce constante frena el vuelo del señuelo desde el primer metro, multiplica la vibración en la primera anilla y puede recortar tu distancia máxima entre un 15 % y un 25 % (fácilmente 10 a 20 metros perdidos en surfcasting o spinning pesado)."
+      ],
+      "table": {
+        "headers": [
+          "Nivel de llenado",
+          "Margen hasta el labio",
+          "Efecto en el lance",
+          "Riesgo de enredos"
+        ],
+        "rows": [
+          [
+            "Sobre-llenada",
+            "0 mm o sobresale del bisel",
+            "Salida en bloque de 3–4 espiras juntas",
+            "Muy alto (nudos de viento / pelucas)"
+          ],
+          [
+            "Óptimo (Spinning / Surf)",
+            "1,5 – 2,0 mm (1 mm en cónica)",
+            "Máxima distancia y suavidad de salida",
+            "Mínimo"
+          ],
+          [
+            "Llenado medio",
+            "3,0 – 4,0 mm",
+            "Pérdida notable de metros (5–10 m)",
+            "Bajo"
+          ],
+          [
+            "Sub-llenada",
+            "Más de 5,0 mm",
+            "Fricción severa; pierde 15–20+ metros",
+            "Bajo, pero lance muy corto"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué llenar de más arruina tu jornada con nudos de viento",
+      "level": 2,
+      "paragraphs": [
+        "El error inverso —cargar hilo hasta el mismo filo exterior o incluso abombar el centro— es el responsable de la mayoría de las pelucas que obligan a cortar 30 metros de trenzado nuevo en la orilla. Cuando el diámetro de la masa de hilo iguala o supera el diámetro del labio de la bobina, las espiras pierden la contención lateral del borde metálico.",
+        "Al abrir el pick-up para lanzar o simplemente al recoger un paseante con algo de viento lateral y poca tensión, tres o cuatro vueltas saltan simultáneamente de la bobina como un muelle. Al pasar juntas por la anilla de salida, se retuercen formando un nudo de viento (wind knot) casi imposible de deshacer en trenzados finos de 8 hebras."
+      ],
+      "callout": {
+        "label": "Diferencia clave entre trenzado PE, monofilamento y fluorocarbono",
+        "text": "El monofilamento de nylon y el fluorocarbono tienen memoria elástica y tienden a expandirse como un resorte en la bobina; con ellos respeta siempre los 2 mm completos de margen (incluso 2,5 mm en fluorocarbonos rígidos). El trenzado PE carece de memoria elástica y queda más compacto: puedes apurar hasta 1,5 mm sin miedo a que salte solo, siempre que lo bobines bien tenso."
+      }
+    },
+    {
+      "heading": "Cómo corregir el perfil de bobinado con las arandelas (washers)",
+      "level": 2,
+      "paragraphs": [
+        "Incluso respetando la regla de los 2 mm, un reparto desigual del hilo a lo largo de la bobina estropeará el lance. Dentro de la caja de casi cualquier carrete Shimano, Daiwa o Penn encontrarás una bolsita con 2 o 3 arandelas finas de plástico (spool washers) que van colocadas en el eje principal, justo debajo de la bobina.",
+        "Estas arandelas permiten subir o bajar la altura relativa de la bobina respecto al rotor para modificar la forma del bobinado:"
+      ],
+      "bullets": [
+        "Perfil cónico invertido (más hilo arriba que abajo): es el ideal para spinning ligero y surfcasting porque facilita la salida de las espiras. Se logra quitando una arandela para que la bobina baje ligeramente.",
+        "Perfil cónico normal (más hilo abajo, cerca de la falda, y menos arriba): provoca que el hilo se frene contra el borde superior. Añade una arandela en el eje para elevar la bobina y nivelar la carga.",
+        "Perfil cilíndrico plano: el estándar equilibrado para uso polivalente con monofilamento y trenzado medio."
+      ]
+    },
+    {
+      "heading": "Cómo ajustar el margen exacto usando cama de nylon (backing)",
+      "level": 2,
+      "paragraphs": [
+        "Rellenar una bobina profunda de tamaño 4000 o 5000 solo con trenzado caro de 0,16 mm es innecesario y costoso: te harían falta más de 400 metros cuando en spinning rara vez sacas más de 100 metros. La solución profesional es calcular una cama de nylon (backing) económica de 0,30–0,35 mm en la base para ocupar el volumen sobrante y rematar los últimos 135 o 150 metros con tu trenzado titular.",
+        "Si dispones de dos bobinas idénticas para el mismo carrete, el truco infalible es bobinar primero el trenzado en la bobina vacía, atarle el nylon de relleno con un nudo Uni-to-Uni y seguir cargando nylon hasta alcanzar exactamente el margen de 1,5–2 mm del labio. Después, trasvasas todo el conjunto a la bobina definitiva: el nylon quedará abajo y el trenzado arriba, clavado al milímetro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El margen de 1,5–2 mm es igual en carretes de baitcasting que en spinning?",
+      "answer": "En carretes de baitcasting la salida del hilo es tangencial al tambor y no roza contra un labio frontal, por lo que no hay fricción por borde. Aun así, se recomienda dejar entre 1,5 y 2 mm desde el borde superior del tambor para evitar que el hilo se salga por los laterales del carretel o frene contra el chasis durante una peluca."
+    },
+    {
+      "question": "¿Con cuánta tensión debo bobinar el trenzado para que quede compacto?",
+      "answer": "Debes aplicar una tensión firme y constante —aproximadamente un 20–25 % de la resistencia nominal del hilo— sujetando la línea con un trapo húmedo o usando una bobinadora con freno. Si bobinas flojo, el trenzado se clavará en las capas inferiores cuando pelees un pez grande o des un tirón fuerte al desenganchar."
+    },
+    {
+      "question": "¿Por qué parece que la bobina se ha vaciado tras dos semanas de pesca?",
+      "answer": "Con el uso continuo, las espiras de trenzado se van asentando y compactando bajo presión, además de los metros que cortas al rehacer nudos. Si ves que el margen ya supera los 3,5–4 mm, puedes desenrollar el trenzado, añadir unas vueltas extra de cama de nylon debajo y volver a montarlo para recuperar el lance."
+    },
+    {
+      "question": "¿Puedo usar cinta aislante en lugar de cama de nylon para que no patine el trenzado?",
+      "answer": "Una tira fina de cinta aislante o esparadrapo en el núcleo evita que el trenzado patine sobre el aluminio, pero no sustituye al volumen de una cama de nylon si tu bobina es profunda. Para bobinas shallow (poco profundas) basta con un par de vueltas de cinta; para bobinas estándar necesitas backing de nylon."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hilos-trenzados-pesca",
+    "mejores-fluorocarbonos-pesca-bajos-linea",
+    "powerpro-spectra-super-8-slick-v2-analisis",
+    "mejores-hilos-monofilamento-nylon-pesca"
+  ]
+}

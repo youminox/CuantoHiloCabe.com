@@ -1,0 +1,300 @@
+{
+  "id": 101,
+  "slug": "shimano-vengeance-cx-dx-cana-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "canas-de-pesca",
+  "title": "Shimano Vengeance CX/DX (Spinning y Surf): análisis y versiones",
+  "metaDescription": "Guía completa de la familia Shimano Vengeance en Amazon: diferencias entre Vengeance CX Spinning, Telescópica y Surfcasting con sus pesos de lance.",
+  "primaryKeyword": "shimano vengeance cx dx cana analisis",
+  "secondaryKeywords": [
+    "cana pesca carbono",
+    "accion lance gramos",
+    "anillas trenzado",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Shimano Vengeance CX Spinning",
+    "Shimano Vengeance DX Surf",
+    "Shimano Catana FX",
+    "Daiwa Crossfire"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Cañas de carbono XT30 / Full Carbon",
+    "diameterOrSize": "2,10 m – 4,50 m",
+    "capacityOrAction": "Spinning 7–60 g / Surf 100–225 g",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning, telescópica y surfcasting"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1629,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La gama Shimano Vengeance (CX en spinning y DX en surfcasting/telescópica) es la serie de entrada más popular de Shimano en carbono XT30 con refuerzo Geofibre. Destaca por su resistencia a golpes y acción moderada-rápida fácil de cargar para pescadores noveles o intermedios, con versiones específicas de 2,10 a 3,00 m para spinning y de 4,20 a 4,50 m para surfcasting frente a rivales como Shimano Catana FX o Daiwa Crossfire.",
+  "comparisonTable": {
+    "caption": "Comparativa de versiones Shimano Vengeance y rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Modalidad",
+      "Longitudes / Acción",
+      "Material del blank",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Shimano Vengeance CX Spinning",
+        "Spinning 2 tramos",
+        "2,10–3,00 m / 7–21 g a 20–60 g",
+        "Carbono XT30 + Geofibre",
+        "45–68 € / $"
+      ],
+      [
+        "Shimano Vengeance DX Surf",
+        "Surfcasting 3 tramos / Tele",
+        "4,20–4,50 m / hasta 225 g",
+        "Full Carbon XT30",
+        "65–95 € / $"
+      ],
+      [
+        "Shimano Catana FX",
+        "Spinning 2 tramos",
+        "2,10–2,70 m / 7–21 g a 20–50 g",
+        "Full Carbon + Geofibre + VibraSpot",
+        "55–80 € / $"
+      ],
+      [
+        "Daiwa Crossfire Spin",
+        "Spinning 2 tramos",
+        "2,10–2,70 m / 7–28 g a 15–50 g",
+        "Fibra de carbono HMC",
+        "40–65 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shimano Vengeance CX Spinning",
+      "badge": "🏆 Mejor Caña Spinning Económica",
+      "bestFor": "Iniciación seria y spinning polivalente en río, embalse y costa",
+      "gearType": "Caña de spinning de 2 tramos",
+      "diameterOrWeight": "2,10 m a 3,00 m / 135–240 g",
+      "capacityOrSpec": "Acciones ML (7–21 g), M (10–35 g), MH (14–40 g), H (20–50 g)",
+      "priceRange": "45–68 € / $",
+      "keySpecs": [
+        "Blank de carbono XT30 con aditivo Geofibre",
+        "Anillas Shimano Hardlite compatibles con trenzado",
+        "Portacarretes ergonómico DPS con empuñadura de corcho o EVA",
+        "Acción moderada-rápida tolerante en el lance"
+      ],
+      "pros": [
+        "Blank muy robusto que perdona errores de lance",
+        "Amplísima variedad de longitudes y pesos de señuelo",
+        "Precio muy contenido para llevar anillas aptas para trenzado"
+      ],
+      "cons": [
+        "Más pesada y menos sensitiva que una Catana FX o Scimitar",
+        "No es ideal para técnicas de vinilo ultraligero (rockfishing)"
+      ],
+      "analysis": "La Shimano Vengeance CX Spinning ocupa un lugar clásico en las mochilas de quienes buscan una caña fiable sin superar los 65 euros. Su blank combina carbono XT30 con Geofibre, una resina natural que aporta rigidez y resistencia al impacto sin volver el carbono quebradizo. En acción M (10–35 g) o MH (14–40 g) y longitud de 2,40 o 2,70 m, carga con facilidad minnows de 12 a 25 g, cucharillas y vinilos plomados para lubina, lucio o black bass. Aunque no tiene la ligereza ni la transmisión seca de una caña de carbono de alto módulo, su puntera progresiva amortigua muy bien los cabezazos y facilita el clavado con señuelos de triples.",
+      "queryES": "Shimano Vengeance CX Spinning caña",
+      "queryUS": "Shimano Vengeance CX Spinning Rod"
+    },
+    {
+      "name": "Shimano Vengeance DX Surf",
+      "badge": "🌊 Mejor Surfcasting Iniciación",
+      "bestFor": "Playas abiertas y pesca a fondo desde espigón",
+      "gearType": "Caña de surfcasting enchufable 3 tramos o telescópica",
+      "diameterOrWeight": "4,20 m y 4,50 m / ~530–590 g",
+      "capacityOrSpec": "Acción 100–200 g / 225 g (puntera tubular o híbrida)",
+      "priceRange": "65–95 € / $",
+      "keySpecs": [
+        "Blank Full Carbon XT30 de gran reserva de potencia",
+        "Anillas Shimano Hardlite de doble pata resistentes al salitre",
+        "Portacarretes DPS para carretes 8000–14000",
+        "Empuñadura inferior antideslizante Cast Control Grip"
+      ],
+      "pros": [
+        "Lanza plomos de 113–130 g con buena progresividad",
+        "Disponible en versión tubular clásica y puntera híbrida",
+        "Muy resistente para aprender lances por encima de la cabeza o OTG suave"
+      ],
+      "cons": [
+        "Peso algo elevado en sesiones largas frente a gamas Speedmaster",
+        "Requiere endulzar anillas tras cada jornada para evitar óxido"
+      ],
+      "analysis": "Dentro de la familia DX, la Shimano Vengeance Surf es una de las cañas más buscadas por quienes se estrenan en playa sin gastar 200 euros. Su versión de 4,20 m y 225 g permite trabajar cómodamente con plomos de 110 a 130 g y detectar picadas de dorada, mabra o robalo. La versión de puntera híbrida añade mayor sensibilidad visual en mar en calma, mientras que la tubular aguanta mejor el oleaje fuerte y los lances cargados.",
+      "queryES": "Shimano Vengeance DX Surf caña surfcasting",
+      "queryUS": "Shimano Vengeance DX Surf Fishing Rod"
+    },
+    {
+      "name": "Shimano Catana FX",
+      "badge": "⬆️ Alternativa Superior en Sensibilidad",
+      "bestFor": "Spinning con vinilos, jerkbaits y pescadores que buscan menos peso",
+      "gearType": "Caña spinning 2 tramos",
+      "diameterOrWeight": "2,10 m a 2,70 m / 120–190 g",
+      "capacityOrSpec": "Acción moderada-rápida VibraSpot",
+      "priceRange": "55–80 € / $",
+      "keySpecs": [
+        "Blank Full Carbon + Geofibre más fino que Vengeance",
+        "Portacarretes VibraSpot ergonómico en contacto con el blank",
+        "Anillas Seaguide / Hardlite ligeras",
+        "Mejor equilibrio con carretes 2500 y 3000"
+      ],
+      "pros": [
+        "Más ligera y reactiva que la Vengeance CX",
+        "Transmite mejor las picadas sutiles en vinilos"
+      ],
+      "cons": [
+        "Cuesta entre 15 y 20 € más",
+        "Algo menos indulgente con golpes accidentales"
+      ],
+      "analysis": "La Shimano Catana FX es el escalón inmediatamente superior dentro de la marca. Por una diferencia de precio moderada respecto a la Vengeance CX, reduce el peso del blank y ofrece un portacarretes VibraSpot que mejora la percepción de las vibraciones del señuelo y los toques del fondo.",
+      "queryES": "Shimano Catana FX spinning caña",
+      "queryUS": "Shimano Catana FX Spinning Rod"
+    },
+    {
+      "name": "Daiwa Crossfire Spin",
+      "badge": "💶 Rival Directo en Precio",
+      "bestFor": "Combos económicos de agua dulce",
+      "gearType": "Caña spinning 2 tramos",
+      "diameterOrWeight": "2,10 m a 2,70 m / 130–210 g",
+      "capacityOrSpec": "Acciones 7–28 g a 15–50 g",
+      "priceRange": "40–65 € / $",
+      "keySpecs": [
+        "Blank de carbono HMC",
+        "Anillas de óxido de aluminio",
+        "Mango de corcho dividido o EVA",
+        "Acción rápida-media"
+      ],
+      "pros": [
+        "Precio muy competitivo en Amazon",
+        "Buena estética y empuñadura cómoda"
+      ],
+      "cons": [
+        "Anillas algo más pesadas en puntera",
+        "Menor variedad de versiones surf/tele bajo el mismo nombre"
+      ],
+      "analysis": "La Daiwa Crossfire Spin compite euro a euro con la Vengeance CX. Ofrece una acción ligeramente más seca en algunas medidas cortas para black bass y lucioperca, mientras que la gama Shimano gana en amplitud de catálogo y disponibilidad de versiones largas de 2,70 y 3,00 m para costa.",
+      "queryES": "Daiwa Crossfire Spin caña",
+      "queryUS": "Daiwa Crossfire Spinning Rod"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencias entre Shimano Vengeance CX y DX: no es la misma caña",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores en Amazon confunden las siglas CX y DX pensando que se trata simplemente de un año distinto de la misma caña de spinning. En el catálogo de Shimano, las letras indican la generación del modelo dentro de cada especialidad: la familia de spinning se comercializa principalmente bajo la denominación CX (incluyendo variantes telescópicas y de dos tramos), mientras que DX identifica la generación renovada en surfcasting y algunas telescópicas.",
+        "Por eso es fundamental revisar la longitud y el rango de lance antes de comprar: una Vengeance CX 240M mide 2,40 metros y lanza señuelos de 10 a 35 gramos, mientras que una Vengeance DX Surf 420 mide 4,20 metros y está pensada para plomos de hasta 200 o 225 gramos."
+      ],
+      "bullets": [
+        "CX Spinning (2 tramos): enfocada a señuelos de 7 a 60 g según modelo.",
+        "CX/DX Telescópica: pensada para transporte en mochila o maletero reducido.",
+        "DX Surf (3 tramos): diseñada para playa, plomos pesados y carretes tamaño 10000–14000."
+      ]
+    },
+    {
+      "heading": "Tabla de modelos Vengeance recomendados según especie y escenario",
+      "level": 2,
+      "paragraphs": [
+        "Elegir la potencia adecuada evita que la caña quede demasiado rígida para lanzar señuelos ligeros o demasiado blanda frente a corrientes marinas. En spinning, la regla práctica es situar el peso habitual de tus señuelos en el tercio central del rango impreso en el blank."
+      ],
+      "table": {
+        "headers": [
+          "Versión exacta",
+          "Longitud",
+          "Rango de lance",
+          "Carrete ideal",
+          "Especies / Escenario"
+        ],
+        "rows": [
+          [
+            "Vengeance CX 210ML",
+            "2,10 m",
+            "7–21 g",
+            "Talla 2500",
+            "Trucha grande, black bass, perca en río"
+          ],
+          [
+            "Vengeance CX 240M",
+            "2,40 m",
+            "10–35 g",
+            "Talla 3000",
+            "Spinning polivalente ría, lucio y lubina"
+          ],
+          [
+            "Vengeance CX 270MH",
+            "2,70 m",
+            "14–40 g",
+            "Talla 4000",
+            "Lubina en playa/escollera, baila y anjova"
+          ],
+          [
+            "Vengeance CX 300H",
+            "3,00 m",
+            "20–50 g",
+            "Talla 4000–5000",
+            "Espumeros altos, acantilados, chivos y jigs"
+          ],
+          [
+            "Vengeance DX Surf 420",
+            "4,20 m",
+            "100–225 g",
+            "Talla 8000–14000",
+            "Surfcasting playa de dorada, sargo y corvina"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Anillas Hardlite y trenzado",
+        "text": "Todas las Shimano Vengeance CX/DX montan anillas Hardlite de óxido de aluminio con interior pulido apto para trenzado PE. Solo recuerda revisar la anilla puntera tras golpes contra rocas para evitar melladuras que deshilachen el hilo."
+      }
+    },
+    {
+      "heading": "Comportamiento real del blank XT30 + Geofibre en combate",
+      "level": 2,
+      "paragraphs": [
+        "El carbono XT30 es un módulo estándar muy resistente al maltrato diario. A diferencia de los carbonos de alto módulo (XT100 o M40X), que son ligerísimos pero delicados ante golpes laterales o ángulos de flexión cerrados, el XT30 reforzado con Geofibre perdona los típicos descuidos al meter la caña en el coche o al izar un pez mediano desde un muelle.",
+        "Su curva de flexión progresiva trabaja desde la puntera hacia el tramo medio cuando clavas una captura, manteniendo tensión constante sin exigir una técnica depurada de freno."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu Shimano Vengeance en Amazon",
+    "paragraphs": [
+      "Antes de pulsar comprar, verifica en el título y en la ficha técnica si el modelo es de 2 tramos enchufables o telescópico (Tele Spin). La versión enchufable de 2 tramos ofrece siempre una curva de acción más limpia, menos peso en la puntera y mayor durabilidad en las uniones, por lo que es la opción recomendada salvo que viajes en moto o necesites plegado corto.",
+      "Combina la caña con un carrete acorde a su equilibrio: un Shimano Sienna, Nexave o Nasci en talla 2500/3000 para las Vengeance de 2,10–2,40 m, o talla 4000 para las de 2,70–3,00 m. De este modo el punto de gravedad quedará justo delante de tu mano en el portacarretes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar hilo trenzado con la Shimano Vengeance CX?",
+      "answer": "Sí. Sus anillas Shimano Hardlite tienen anillos de cerámica endurecida compatibles con líneas trenzadas PE sin sufrir surcos prematuros, siempre que mantengas limpias las anillas tras pescar en agua salada."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Vengeance CX y la Catana FX?",
+      "answer": "La Catana FX es el modelo inmediatamente superior: pesa menos, monta un blank más reactivo y cuenta con portacarretes VibraSpot que mejora la sensibilidad. La Vengeance CX es algo más económica y robusta frente a golpes."
+    },
+    {
+      "question": "¿Qué peso de plomo lanza mejor la Shimano Vengeance DX Surf 420?",
+      "answer": "Aunque está homologada hasta 200 o 225 g según versión, su punto dulce de carga en lance por encima de la cabeza se sitúa entre 113 g y 130 g (4 a 4,5 oz)."
+    },
+    {
+      "question": "¿Es mejor elegir la Vengeance de 2,40 m o de 2,70 m para spinning?",
+      "answer": "Elige 2,40 m si pescas en ríos, embalses, zonas con vegetación o desde embarcación. Elige 2,70 m si pescas desde playa, espigón o roquedo donde necesitas salvar obstáculos cercanos y ganar metros extra de lance."
+    }
+  ],
+  "relatedSlugs": [
+    "como-leer-accion-potencia-cana-pesca-gramos-onzas",
+    "como-equilibrar-cana-carrete-hilo-pesca",
+    "cana-telescopica-vs-cana-tramos-enchufable",
+    "carbono-alto-modulo-vs-fibra-vidrio-canas-pesca"
+  ]
+}

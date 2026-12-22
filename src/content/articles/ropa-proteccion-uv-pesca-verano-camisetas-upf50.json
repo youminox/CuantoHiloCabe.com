@@ -1,0 +1,195 @@
+{
+  "id": 236,
+  "slug": "ropa-proteccion-uv-pesca-verano-camisetas-upf50",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mochilas-y-accesorios-de-pesca",
+  "title": "Ropa técnica de pesca UPF 50+: guantes, braga y protección solar",
+  "metaDescription": "Por qué el reflejo del agua duplica la radiación UV y cómo elegir camisetas técnicas transpirables, guantes sin dedos y gorras con cubrenuca.",
+  "primaryKeyword": "ropa pesca proteccion solar upf 50 verano",
+  "secondaryKeywords": [
+    "mochila pesca cajas 3600",
+    "alicates anticorrosion",
+    "accesorios pesca deportiva",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "KastKing Sol Armis Sun Gloves",
+    "KastKing Skidaway / Huzzah Polarized"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Ropa técnica UPF 50+",
+    "diameterOrSize": "Poliéster/Elastano microperforado",
+    "capacityOrAction": "Bloqueo >98% radiación UV",
+    "environment": "Mar y agua dulce",
+    "modality": "Verano, barco, kayak y orilla"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1337,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La ropa de pesca con certificación UPF 50+ bloquea más del 98 % de los rayos UVA y UVB gracias a un tejido sintético de trama cerrada y secado ultrarrápido. En jornadas de verano sobre el agua —donde el reflejo solar multiplica la exposición—, combinar una camiseta de manga larga con capucha, una braga tubular microperforada y guantes sin dedos protege zonas críticas como nuca, orejas y dorso de las manos sin pasar calor ni manchar de crema los señuelos.",
+  "products": [
+    {
+      "name": "KastKing Sol Armis Sun Gloves",
+      "badge": "🧤 Mejor Protección para Manos",
+      "bestFor": "Proteger el dorso de las manos en kayak, barco y spinning",
+      "gearType": "Guantes técnicos sin dedos UPF 50+",
+      "diameterOrWeight": "Poliéster elástico transpirable + palma de microfibra",
+      "capacityOrSpec": "Puntas abiertas para nudos / Refuerzo antideslizante",
+      "priceRange": "15–22 € / $",
+      "keySpecs": [
+        "Tejido certificado UPF 50+ en el dorso de la mano y muñeca",
+        "Diseño de medio dedo para atar nudos FG o cambiar grapas con tacto",
+        "Palma reforzada con microfibra sintética para sujetar caña y remo",
+        "Trabillas en los dedos para quitarlos fácilmente cuando están mojados"
+      ],
+      "pros": [
+        "Evitan quemaduras en el dorso de las manos tras horas lanzando o remando",
+        "No dejan residuos grasos de crema solar sobre el corcho ni los vinilos",
+        "Secan en minutos con la brisa marina"
+      ],
+      "cons": [
+        "La primera punta de los dedos queda expuesta al sol si no aplicas protector",
+        "Conviene aclarar con agua dulce tras jornadas en agua salada"
+      ],
+      "analysis": "Los guantes KastKing Sol Armis resuelven uno de los puntos más olvidados por el pescador de verano: el dorso de las manos y las muñecas. Al sujetar la caña o el remo durante seis horas seguidas, la crema solar en las manos resulta incómoda porque vuelve resbaladizo el portacarretes y contamina los señuelos de vinilo con olores químicos. Este modelo deja libres las falanges finales para mantener sensibilidad total al detectar picadas o hacer nudos, mientras cubre el resto con tejido UPF 50+ muy elástico y una palma antideslizante que mejora el agarre incluso con agua.",
+      "queryES": "KastKing Sol Armis guantes pesca",
+      "queryUS": "KastKing Sol Armis sun gloves"
+    },
+    {
+      "name": "KastKing Skidaway / Huzzah Polarized",
+      "badge": "🕶️ Complemento Visual Esencial",
+      "bestFor": "Reducir el deslumbramiento en superficie y proteger la vista",
+      "gearType": "Gafas de sol polarizadas con protección UV400",
+      "diameterOrWeight": "Montura ligera Grilamid / Lentes TAC o policarbonato",
+      "capacityOrSpec": "Filtro UV400 + revestimiento hidrofóbico",
+      "priceRange": "25–40 € / $",
+      "keySpecs": [
+        "Lentes polarizadas que eliminan el reflejo horizontal del agua",
+        "Bloqueo del 100 % de rayos UVA/UVB (UV400)",
+        "Tratamiento oleofóbico que repele salpicaduras de agua salada",
+        "Almohadillas antideslizantes en nariz y patillas"
+      ],
+      "pros": [
+        "Permiten ver estructuras, algas y peces bajo la superficie",
+        "Reducen la fatiga ocular al final de la jornada",
+        "Montura muy ligera que no molesta bajo la gorra o braga"
+      ],
+      "cons": [
+        "Las lentes oscuras restan visibilidad al atardecer",
+        "Requieren funda rígida para no rayarlas dentro de la mochila"
+      ],
+      "analysis": "La protección solar en pesca no termina en la piel: el reflejo directo sobre la lámina de agua castiga la vista y provoca dolores de cabeza tras varias horas. Unas gafas polarizadas con filtro UV400 como las KastKing Skidaway o Huzzah eliminan el destello molesto de la superficie y te permiten leer el fondo con claridad. Su revestimiento hidrofóbico evita que las gotas de salitre se queden pegadas a la lente, manteniendo una visión nítida tanto en embalse como en mar abierto.",
+      "queryES": "KastKing gafas polarizadas pesca",
+      "queryUS": "KastKing Skidaway polarized fishing sunglasses"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el agua multiplica la radiación solar mientras pescas",
+      "level": 2,
+      "paragraphs": [
+        "Muchos pescadores se queman más en un día nublado sobre un kayak o un espigón que tomando el sol en la toalla. La razón física es el efecto espejo del agua: la superficie líquida refleja entre un 10 % y un 25 % de la radiación ultravioleta directamente hacia tu cara, cuello, debajo de la barbilla y el dorso de las manos.",
+        "Por eso llevar una simple gorra de visera deja desprotegidas las orejas, las sienes y el cuello. Además, una camiseta normal de algodón blanco solo ofrece un factor aproximado de UPF 5 a 7, que cae todavía más cuando se empapa de sudor o salpicaduras."
+      ],
+      "bullets": [
+        "El algodón mojado deja pasar hasta el 30-40 % de la radiación UV.",
+        "El reflejo desde abajo quema zonas donde no suele dar el sol directo, como la base de la nariz y la nuca.",
+        "Evitar la crema solar en las palmas impide transferir olores químicos a cebos y señuelos."
+      ]
+    },
+    {
+      "heading": "Qué significa exactamente UPF 50+ y cómo funciona el tejido",
+      "level": 2,
+      "paragraphs": [
+        "El índice UPF (Ultraviolet Protection Factor) mide cuánta radiación UVA y UVB logra atravesar un tejido hasta alcanzar la piel. Una prenda etiquetada como UPF 50+ deja pasar menos de 1/50 parte de los rayos solares, es decir, bloquea más del 98 % de la radiación incluso tras múltiples lavados.",
+        "Este efecto se logra combinando hilos de poliéster o poliamida de alta densidad con un tejido elástico que no abre sus poros al estirarse sobre los hombros al lanzar. Los modelos modernos de pesca incorporan paneles de malla bajo las axilas y en los laterales para evacuar el calor corporal sin exponer las zonas de mayor incidencia solar."
+      ],
+      "callout": {
+        "label": "Truco térmico en pleno agosto",
+        "text": "En horas de calor extremo, moja ligeramente tu braga tubular o la capucha de tu camiseta UPF 50+ con agua fresca del pantano o del mar. Al ser tejido sintético de secado rápido, el efecto evaporativo baja varios grados la sensación térmica en cuello y cabeza."
+      }
+    },
+    {
+      "heading": "Comparativa de prendas: qué cubre cada pieza del equipo solar",
+      "level": 2,
+      "paragraphs": [
+        "Para cubrir el cuerpo sin cargar con capas pesadas ni depender de reaplicar crema cada dos horas, conviene montar un sistema ligero de cuatro piezas:"
+      ],
+      "table": {
+        "headers": [
+          "Prenda técnica",
+          "Zona protegida",
+          "Material recomendado",
+          "Detalle clave al elegir"
+        ],
+        "rows": [
+          [
+            "Camiseta manga larga con capucha",
+            "Brazos, torso, hombros y nuca",
+            "Poliéster microperforado + elastano",
+            "Puños con orificio para pulgar y paneles ventilados"
+          ],
+          [
+            "Braga tubular (neck gaiter)",
+            "Cuello, orejas, mejillas y nariz",
+            "Microfibra elástica transpirable",
+            "Orificios láser en boca/nariz para no empañar gafas"
+          ],
+          [
+            "Guantes sin dedos UPF 50+",
+            "Dorso de manos y muñecas",
+            "Lycra/Poliéster + palma sintética",
+            "Puntas abiertas para nudos y agarre antideslizante"
+          ],
+          [
+            "Gorra con faldón o sombrero ancho",
+            "Frente, cuero cabelludo y orejas",
+            "Nylon ripstop ligero",
+            "Parte inferior de la visera oscura para evitar reflejos"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Colores, ventilación y cuidado para que dure varias temporadas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de lo que ocurre con la ropa de calle, en camisetas técnicas de pesca conviene elegir colores claros —blanco, gris perla, azul cielo o arena— porque reflejan la luz infrarroja y acumulan menos calor bajo el sol de mediodía, manteniendo igualmente la certificación UPF 50+ gracias a la densidad de la fibra.",
+        "Después de cada salida en agua salada, aclara la camiseta, la braga y los guantes con agua fría dulce y evita usar suavizante en la lavadora: el suavizante recubre las fibras microperforadas, reduce la capacidad de transpiración y estropea el secado rápido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pasa más calor con una camiseta de manga larga UPF 50+ que con manga corta?",
+      "answer": "Al contrario: cuando el sol pega directo, la piel descubierta absorbe calor y se deshidrata rápido. Una camiseta técnica fina de color claro crea una cámara de aire ventilada, evapora el sudor al instante y mantiene la piel más fresca que llevar los brazos al aire."
+    },
+    {
+      "question": "¿Por qué se me empañan las gafas polarizadas cuando me subo la braga?",
+      "answer": "Ocurre cuando la braga no tiene buena salida de aire frontal y el aliento caliente sube hacia las lentes. Busca bragas específicas de pesca con microperforaciones láser en la zona de la boca y la nariz, y colócalas justo debajo de la almohadilla nasal de las gafas."
+    },
+    {
+      "question": "¿La ropa UPF 50+ pierde protección cuando se moja?",
+      "answer": "Los tejidos sintéticos de calidad (poliéster y nylon técnico) mantienen prácticamente intacta su certificación UPF 50+ en mojado, a diferencia del algodón que pierde gran parte de su filtro al empaparse. Solo debes evitar estirar en exceso prendas muy finas."
+    },
+    {
+      "question": "¿Siguen haciendo falta protectores solares si llevo ropa UPF 50+?",
+      "answer": "Sí, pero solo en las pequeñas zonas que quedan descubiertas: la punta de los dedos, los labios, los párpados y los pies si pescas con sandalias o chanclas en el barco. Así reduces muchísimo el gasto de crema y evitas manchar los señuelos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mochilas-pesca-cajas-portacanas",
+    "mejores-alicates-pesca-basculas-bobinadoras-hilo",
+    "mejores-cajas-pesca-organizadores-senuelos-3600-3700",
+    "mejores-basculas-digitales-pesca-lip-grip"
+  ]
+}

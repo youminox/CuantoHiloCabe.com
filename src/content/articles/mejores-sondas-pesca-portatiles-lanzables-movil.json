@@ -1,0 +1,322 @@
+{
+  "id": 32,
+  "slug": "mejores-sondas-pesca-portatiles-lanzables-movil",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "detectores-de-peces-y-sondas",
+  "title": "Mejores sondas de pesca portátiles lanzables con móvil (Wi-Fi)",
+  "metaDescription": "Escanea el fondo desde la orilla, muelle o pato sin barco: comparamos Deeper CHIRP+ 2, Deeper PRO+ 2, Deeper START, Garmin Striker Cast GPS y Lucky.",
+  "primaryKeyword": "mejores sondas pesca portatiles lanzables movil",
+  "secondaryKeywords": [
+    "sonda pesca gps chirp",
+    "detector peces orilla kayak",
+    "transductor batimetria",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Deeper CHIRP+ 2",
+    "Deeper PRO+ 2",
+    "Garmin Striker Cast GPS",
+    "Deeper START",
+    "Lucky FF718LiC-W"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Sonda portátil lanzable (Wi-Fi / App)",
+    "diameterOrSize": "60–65 mm / 65–100 g",
+    "capacityOrAction": "CHIRP 3 haces / Doble haz, GPS hasta 100–120 m",
+    "environment": "Mar y agua dulce",
+    "modality": "Orilla, carpfishing, pato (float tube) y kayak"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "13 min de lectura",
+  "wordCount": 2567,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores sondas portátiles lanzables para móvil permiten leer la profundidad, dureza del fondo, termoclina y actividad de peces desde la orilla sin necesitar embarcación. La Deeper CHIRP+ 2 lidera en precisión gracias a sus tres haces CHIRP (1 cm de separación de blancos) y 15 horas de batería; la Garmin Striker Cast GPS destaca como la alternativa más equilibrada en precio con mapas Quickdraw, mientras la Deeper START y la Lucky FF718LiC-W cubren presupuestos básicos.",
+  "comparisonTable": {
+    "caption": "Comparativa de sondas portátiles lanzables para smartphone",
+    "headers": [
+      "Modelo",
+      "Tecnología / Frecuencias",
+      "GPS integrado",
+      "Alcance máx. / Autonomía"
+    ],
+    "rows": [
+      [
+        "Deeper CHIRP+ 2",
+        "CHIRP 3 haces (100, 240, 675 kHz)",
+        "Sí (GPS, GLONASS, Galileo)",
+        "120 m / hasta 15 h"
+      ],
+      [
+        "Deeper PRO+ 2",
+        "3 frecuencias (100, 290, 675 kHz)",
+        "Sí (mapeo batimétrico)",
+        "100 m / hasta 9 h"
+      ],
+      [
+        "Garmin Striker Cast GPS",
+        "260 / 455 kHz (tradicional)",
+        "Sí (Quickdraw Contours)",
+        "60 m / hasta 10 h"
+      ],
+      [
+        "Deeper START",
+        "Haz único 120 kHz (40°)",
+        "No",
+        "50 m / hasta 6 h"
+      ],
+      [
+        "Lucky FF718LiC-W",
+        "125 kHz inalámbrico",
+        "No",
+        "100 m (con antena) / ~5 h"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Deeper CHIRP+ 2",
+      "badge": "🏆 Referencia Absoluta en Precisión",
+      "bestFor": "Carpfishing técnico, depredadores desde orilla, pato y kayak",
+      "gearType": "Sonda lanzable CHIRP Wi-Fi",
+      "diameterOrWeight": "65 mm / 92 g",
+      "capacityOrSpec": "Profundidad 0,15 – 100 m | 3 haces CHIRP",
+      "priceRange": "280–340 € / $",
+      "keySpecs": [
+        "Separación de objetivos de hasta 1 cm en modo estrecho (675 kHz)",
+        "Batería de larga duración (hasta 15 h) con carga rápida al 80% en 45 min",
+        "Conexión Wi-Fi directa hasta 120 metros sin consumir datos móviles",
+        "Incluye tapa nocturna traslúcida para visibilidad en pesca de noche"
+      ],
+      "pros": [
+        "Distingue peces pegados al fondo, algas y cebos con claridad espectacular",
+        "Autonomía real para todo un fin de semana de carpfishing",
+        "App Fish Deeper muy madura con mapas batimétricos en la nube"
+      ],
+      "cons": [
+        "Precio elevado para uso ocasional",
+        "Sus 92 gramos exigen una caña potente (mínimo 2,75 lb o 40–80 g) para lanzar lejos"
+      ],
+      "analysis": "La Deeper CHIRP+ 2 es la sonda portátil más avanzada disponible en Amazon para el pescador que no tiene barco. Frente a las sondas de frecuencia única que emiten un pulso por vez, la tecnología CHIRP envía un barrido continuo de frecuencias. En la práctica, esto se traduce en una pantalla donde un banco de alburnos ya no aparece como una mancha borrosa, sino como trazos individuales, y donde puedes distinguir perfectamente un lucio o una carpa descansando a escasos centímetros del lecho de piedras. Sus tres ángulos de haz (47° ancho para rastrear rápido, 20° medio y 7° estrecho para detalle milimétrico) se adaptan tanto a embalses someros como a caídas profundas de hasta 100 metros. Además, la mejora de autonomía respecto a la primera generación es decisiva: aguanta 15 horas de escaneo continuo y recupera el 80% de carga en menos de una hora con un powerbank en la orilla.",
+      "queryES": "Deeper CHIRP+ 2 sonda pesca",
+      "queryUS": "Deeper CHIRP+ 2 fish finder"
+    },
+    {
+      "name": "Deeper PRO+ 2",
+      "badge": "⚖️ Mejor Equilibrio en Gama Alta",
+      "bestFor": "Mapeo batimétrico desde orilla, kayak y embarcación ligera",
+      "gearType": "Sonda lanzable multifrecuencia Wi-Fi",
+      "diameterOrWeight": "65 mm / 90 g",
+      "capacityOrSpec": "Profundidad 0,5 – 100 m | 3 frecuencias",
+      "priceRange": "200–250 € / $",
+      "keySpecs": [
+        "Tres haces de escaneo: 47° (100 kHz), 16° (290 kHz) y 7° (675 kHz)",
+        "GPS integrado para crear mapas batimétricos propios desde la orilla",
+        "Separación de objetivos de 2 cm en haz estrecho",
+        "Alcance Wi-Fi de 100 metros y hasta 9 horas de batería"
+      ],
+      "pros": [
+        "Ofrece el 90% de las funciones de la CHIRP+ 2 a menor precio",
+        "Misma calidad de mapeo de profundidades y dureza del fondo",
+        "Excelente detección de termoclinas y escalones sumergidos"
+      ],
+      "cons": [
+        "Menor definición en agua muy turbia o con vegetación densa que el CHIRP",
+        "Profundidad mínima de lectura de 0,5 m (0,15 m en la CHIRP+ 2)"
+      ],
+      "analysis": "Si quieres crear mapas batimétricos detallados de tus embalses favoritos pero el salto económico hacia la CHIRP+ 2 se te va de presupuesto, la Deeper PRO+ 2 es la compra más inteligente. Conserva el GPS interno de alta precisión y la triple frecuencia (100, 290 y 675 kHz), lo que te permite barrer una recula con el cono ancho para localizar depresiones o antiguos cauces de río, y luego afinar con el cono de 7° sobre el punto caliente. Su separación de blancos de 2 cm sigue siendo más que suficiente para identificar carpas, barbos, luciopercas y bancos de pez pasto en la columna de agua. Con 9 horas de batería cubre sin problemas una jornada completa de pesca desde pato o kayak fijada con el brazo articulado, y alcanza hasta 100 metros en lanzamiento desde orilla con trenzado adecuado.",
+      "queryES": "Deeper PRO+ 2 sonda pesca",
+      "queryUS": "Deeper PRO+ 2 fish finder"
+    },
+    {
+      "name": "Garmin Striker Cast GPS",
+      "badge": "💎 Mejor Calidad-Precio con GPS",
+      "bestFor": "Pescadores de spinning, kayak y orilla que buscan fiabilidad Garmin",
+      "gearType": "Sonda lanzable con GPS integrado",
+      "diameterOrWeight": "75 mm / 75 g",
+      "capacityOrSpec": "Profundidad 0,6 – 45 m | 260 / 455 kHz",
+      "priceRange": "150–190 € / $",
+      "keySpecs": [
+        "Más ligera que las Deeper (75 g), cómoda para cañas medias de spinning",
+        "Comunidad Garmin Quickdraw para descargar mapas de otros pescadores",
+        "Se enciende automáticamente al tocar el agua y se apaga al salir",
+        "Resistencia IPX7 y alcance de transmisión de hasta 60 metros"
+      ],
+      "pros": [
+        "Precio muy competitivo incluyendo GPS y creación de contornos",
+        "Peso contenido de 75 gramos que reduce el riesgo de partir punteras",
+        "Interfaz limpia y familiar si ya usas electrónica náutica Garmin"
+      ],
+      "cons": [
+        "Alcance limitado a 60 metros frente a los 100–120 m de Deeper",
+        "Profundidad máxima de 45 metros, justa para embalses muy profundos"
+      ],
+      "analysis": "La Garmin Striker Cast GPS entra de lleno como la rival más seria del ecosistema Deeper, apostando por la simplicidad y un peso más amable para la caña. Sus 75 gramos permiten lanzarla con cañas de spinning medio-pesado (acción 20–60 g) sin sentir que vas a partir el blank en cada lance, algo que se agradece mucho si no llevas una caña específica de carpfishing. Incluye GPS integrado y acceso completo a Quickdraw Contours, donde puedes trazar curvas de nivel cada 30 cm o descargar gratis los mapas que la comunidad de pescadores ha compartido de tu pantano. Sus frecuencias de 260 y 455 kHz ofrecen arcos claros y una lectura muy intuitiva tanto en modo tradicional como en vista de destellos. Su único límite real es el alcance inalámbrico de 60 metros, suficiente para el 85% de escenarios de spinning y orilla, aunque corto para lances extremos de carpfishing.",
+      "queryES": "Garmin Striker Cast GPS sonda pesca",
+      "queryUS": "Garmin Striker Cast GPS fish finder"
+    },
+    {
+      "name": "Deeper START",
+      "badge": "🚀 Mejor Opción de Iniciación",
+      "bestFor": "Pescadores recreativos, niños, muelles y ríos lentos",
+      "gearType": "Sonda lanzable básica Wi-Fi",
+      "diameterOrWeight": "60 mm / 65 g",
+      "capacityOrSpec": "Profundidad 0,5 – 50 m | 120 kHz (40°)",
+      "priceRange": "95–130 € / $",
+      "keySpecs": [
+        "Peso pluma de 65 gramos apto para cañas convencionales",
+        "Interfaz simplificada con iconos de peces y lectura directa de profundidad",
+        "Luz LED automática que facilita localizarla al atardecer",
+        "Alcance de 50 metros y hasta 6 horas de batería"
+      ],
+      "pros": [
+        "Muy fácil de lanzar y de interpretar sin conocimientos técnicos",
+        "Precio accesible dentro de una marca contrastada",
+        "Ideal para saber rápido si hay profundidad y peces en el pesquil"
+      ],
+      "cons": [
+        "Sin GPS: no permite guardar mapas batimétricos del fondo",
+        "No muestra arcos crudos detallados ni dureza del sustrato"
+      ],
+      "analysis": "La Deeper START está pensada para el pescador que no quiere pasarse media hora interpretando paletas de colores ni calibrando ganancias, sino saber en dos lances a qué profundidad está el fondo, dónde hay un escalón y a qué altura nadan los peces. Con solo 65 gramos, puedes lanzarla con prácticamente cualquier caña de spinning o telescópica de 15–45 g sin miedo. Su aplicación simplifica la lectura mediante iconos de pescado con la profundidad exacta sobre cada uno, aunque carece de GPS integrado para generar mapas batimétricos. Es una herramienta estupenda para pescar con la familia desde un muelle, explorar tramos de río lentos o comprobar si una poza de verano tiene actividad antes de cebar.",
+      "queryES": "Deeper START sonda pesca",
+      "queryUS": "Deeper START fish finder"
+    },
+    {
+      "name": "Lucky FF718LiC-W",
+      "badge": "💰 Alternativa Económica con Pantalla Propia",
+      "bestFor": "Presupuestos ajustados y pesca ocasional sin gastar batería del móvil",
+      "gearType": "Sonda inalámbrica con receptor dedicado",
+      "diameterOrWeight": "68 mm / 70 g (transductor)",
+      "capacityOrSpec": "Profundidad 0,6 – 45 m | 125 kHz (90°)",
+      "priceRange": "65–95 € / $",
+      "keySpecs": [
+        "Incluye monitor a color independiente (no depende del smartphone)",
+        "Alcance de radiofrecuencia de hasta 100 metros en campo abierto",
+        "Ángulo de haz amplio de 90° a 125 kHz",
+        "Funciona con batería recargable por USB"
+      ],
+      "pros": [
+        "No agota la batería de tu teléfono ni exige soporte en la caña",
+        "Muy económica y lista para usar nada más sacarla de la caja",
+        "Buen alcance de señal gracias a su antena externa"
+      ],
+      "cons": [
+        "Resolución de pantalla básica y sin trazado de mapas GPS",
+        "El haz de 90° da menos precisión exacta sobre obstáculos puntuales"
+      ],
+      "analysis": "A diferencia de las Deeper y Garmin, la Lucky FF718LiC-W juega en otra liga al incluir su propia pantalla portátil a color. Esto tiene una ventaja práctica evidente: no arriesgas tu teléfono móvil bajo la lluvia o el sol de agosto ni dependes de soportes en el blank de la caña. Su transductor inalámbrico trabaja a 125 kHz con un cono muy abierto de 90°, pensado para detectar rápidamente profundidad, temperatura del agua y presencia aproximada de peces en el radio de lance. No ofrece tecnología CHIRP ni batimetría GPS, pero por debajo de los 90 euros cumple con honestidad para localizar fondos profundos en embalses o comprobar la caída de una escollera.",
+      "queryES": "Lucky FF718LiC-W sonda pesca",
+      "queryUS": "Lucky FF718LiC-W fish finder"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona una sonda lanzable con el móvil y qué alcance real esperar",
+      "level": 2,
+      "paragraphs": [
+        "Las sondas portátiles tipo Deeper o Garmin Striker Cast no utilizan los datos de tu tarifa telefónica ni Bluetooth convencional para enviar la imagen de vídeo del fondo; generan su propia red Wi-Fi local. Al caer al agua, dos contactos metálicos en la base cierran el circuito y encienden el transductor. Conectas tu smartphone a esa red Wi-Fi y la aplicación recibe en tiempo real la lectura de profundidad, temperatura y ecos sumergidos.",
+        "Un aspecto clave que conviene conocer antes de comprar es que la señal Wi-Fi no atraviesa el agua: si la sonda se hunde por tirar demasiado rápido o porque una ola la sumerge, la conexión se cortará momentáneamente hasta que vuelva a flotar. Asimismo, los alcances máximos anunciados (60 m en Garmin, 100–120 m en Deeper) se miden en condiciones ideales con el móvil elevado sobre el nivel del agua y desactivando los datos móviles o la asistencia Wi-Fi del teléfono para evitar microcortes."
+      ],
+      "bullets": [
+        "Activa el Modo Avión y enciende solo el Wi-Fi del teléfono para duplicar la estabilidad de la señal.",
+        "Recoge la sonda de forma lenta y uniforme; si la traes a tirones y se hunde, perderás el enlace.",
+        "Coloca el móvil en un soporte sobre el antebrazo o la caña para mantener la antena despejada."
+      ],
+      "callout": {
+        "label": "Regla de oro para lanzar sin partir la caña",
+        "text": "Una Deeper CHIRP+ 2 pesa 92 gramos, equivalente a un plomo de surfcasting ligero. Nunca la lances con una caña ultraligera o de spinning medio (10–30 g). Usa trenzado de al menos 0,18–0,23 mm (20–30 lb) y una caña de 40–80 g o de carpfishing de 2,75–3,0 lb."
+      }
+    },
+    {
+      "heading": "Frecuencias y ángulos de haz: qué significan 100, 290 y 675 kHz",
+      "level": 2,
+      "paragraphs": [
+        "Entender los ángulos de haz evita decepciones al leer la pantalla. Un haz ancho (40° a 47° en 100–120 kHz) barre una superficie amplia del fondo en cada pase, ideal para explorar rápidamente una zona nueva y encontrar dónde cae un cortado o dónde se concentra un banco de alburnos. Sin embargo, cuanto más ancho es el cono, menos precisión tienes sobre el punto exacto donde está el pez o el obstáculo.",
+        "Por el contrario, un haz estrecho (7° a 16° en 290 o 675 kHz) proyecta un círculo pequeño sobre el fondo. Esto proporciona una definición quirúrgica para ver ramas sumergidas, distinguir la dureza del sustrato (fango frente a grava) y separar peces pegados al lecho, aunque exige pasar la sonda justo por encima de la vertical del objetivo."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de haz",
+          "Frecuencia habitual",
+          "Diámetro cubierto a 10 m de fondo",
+          "Cuándo activarlo"
+        ],
+        "rows": [
+          [
+            "Haz ancho (40°–47°)",
+            "100 – 120 kHz",
+            "~7,3 – 8,7 metros",
+            "Búsqueda inicial de peces y escalones"
+          ],
+          [
+            "Haz medio (16°–20°)",
+            "240 – 290 kHz",
+            "~2,8 – 3,5 metros",
+            "Uso mixto general y mapeo batimétrico"
+          ],
+          [
+            "Haz estrecho (7°)",
+            "675 kHz",
+            "~1,2 metros",
+            "Detalle fino, vegetación y peces pegados al fondo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Uso desde orilla frente a pato (float tube) y kayak",
+      "level": 2,
+      "paragraphs": [
+        "Aunque nacieron como sondas lanzables desde la orilla, modelos como Deeper PRO+ 2, CHIRP+ 2 y Garmin Striker Cast rinden incluso mejor desde un pato o kayak. En lugar de lanzar y recoger —donde solo lees una franja lineal mientras recoges—, puedes sujetar la sonda al lateral del kayak o del flotador con un brazo articulado flexible.",
+        "De ese modo, navegas despacio mientras el GPS interno va grabando automáticamente el mapa batimétrico de toda la recula en tiempo real. Si pescas desde pato, es la forma más ligera y sin cables de tener una sonda CHIRP de alta definición sin cargar con una batería de plomo o litio de varios kilos."
+      ]
+    },
+    {
+      "heading": "Qué accesorios necesitas para sacarle el máximo partido",
+      "level": 2,
+      "paragraphs": [
+        "Además de una línea trenzada resistente para el lance, conviene llevar un pequeño emerillón con grapa rápida robusta para cambiar entre la sonda y tus montajes sin cortar el hilo constantemente. En pesca nocturna o al amanecer, una tapa nocturna traslúcida de alta visibilidad te permitirá saber exactamente dónde cae la sonda y evitar engancharla en las ramas de la orilla.",
+        "Por último, un soporte de smartphone para la empuñadura de la caña y una batería externa (powerbank) en la mochila completan el equipo para jornadas largas donde el GPS del móvil y el Wi-Fi consumen batería con rapidez."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu sonda portátil lanzable en Amazon",
+    "paragraphs": [
+      "El factor decisivo es si necesitas GPS integrado para mapear el fondo o solo quieres lecturas rápidas del momento. Si practicas carpfishing, pesca de depredadores en embalses grandes o sales en pato/kayak, elige un modelo con GPS como la Deeper PRO+ 2, Deeper CHIRP+ 2 o Garmin Striker Cast GPS. Poder guardar las cotas de profundidad de tus pesquiles te ahorrará horas de sondeo en futuras visitas.",
+      "Fíjate también en el peso de la bola en relación con tus cañas. Si solo tienes cañas de spinning ligeras o medias y no quieres comprar una caña dedicada para sondar, los 65 g de la Deeper START o los 75 g de la Garmin Striker Cast serán mucho más seguros para tus punteras que los 92 g de los modelos tope de gama."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito cobertura móvil o gastar datos para usar una sonda Wi-Fi en el pantano?",
+      "answer": "No. La sonda crea su propia red Wi-Fi local y se conecta directamente a tu teléfono, por lo que funciona perfectamente en embalses remotos sin cobertura móvil y no consume datos de tu tarifa."
+    },
+    {
+      "question": "¿Sirven las sondas lanzables para pescar en el mar desde la costa?",
+      "answer": "Funcionan en el mar desde espigones, muelles o bahías en calma, siempre que las endulces después. Sin embargo, con oleaje fuerte o espuma de surfcasting la bola rebota y pierde la lectura vertical, por lo que no son prácticas con mala mar."
+    },
+    {
+      "question": "¿Qué hilo y caña necesito para lanzar una Deeper sin romperla?",
+      "answer": "Para modelos de 90–92 gramos como la PRO+ 2 o CHIRP+ 2, usa un trenzado de al menos 0,20 mm (25–30 lb) o monofilamento de 0,35 mm con puente, y una caña con acción mínima de 40–80 g o de carpfishing de 2,75 lb para lanzar con seguridad."
+    },
+    {
+      "question": "¿Deeper CHIRP+ 2 o Garmin Striker Cast GPS: cuál conviene más?",
+      "answer": "La Deeper CHIRP+ 2 gana en definición (separación de 1 cm), alcance Wi-Fi (120 m) y autonomía (15 h). La Garmin Striker Cast GPS cuesta casi la mitad, pesa menos (75 g) e incluye mapas Quickdraw, siendo mejor opción si pescas a menos de 60 metros."
+    }
+  ],
+  "relatedSlugs": [
+    "como-interpretar-sonda-pesca-arcos-fondo-termoclina",
+    "que-es-tecnologia-chirp-clearvu-down-side-imaging",
+    "frecuencias-sonda-pesca-50-77-200-455-800-khz",
+    "que-hilo-cana-usar-para-lanzar-sonda-deeper-garmin"
+  ]
+}

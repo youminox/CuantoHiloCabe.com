@@ -1,0 +1,208 @@
+{
+  "id": 35,
+  "slug": "como-calcular-cuanto-hilo-cabe-en-un-carrete",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hilos-y-lineas-de-pesca",
+  "title": "Cómo calcular cuánto hilo cabe en un carrete: fórmula y ejemplos",
+  "metaDescription": "Aprende la fórmula exacta L2 = L1 × (d1/d2)² para convertir la capacidad grabada en tu bobina a cualquier diámetro de nylon, fluorocarbono o trenzado PE.",
+  "primaryKeyword": "como calcular cuanto hilo cabe en un carrete",
+  "secondaryKeywords": [
+    "capacidad bobina carrete",
+    "hilo trenzado pe mm",
+    "fluorocarbono bajo linea",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Daiwa J-Braid Grand X8",
+    "Piscifun Speed X Line Spooler"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Cálculo de capacidad (Nylon, Fluorocarbono y PE)",
+    "diameterOrSize": "Cualquier bobina (1000 a 14000)",
+    "capacityOrAction": "Fórmula L2 = L1 × (d1 / d2)² × k",
+    "environment": "Mar y agua dulce",
+    "modality": "Todas las modalidades"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1306,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular cuánto hilo cabe en un carrete al cambiar de grosor, aplica la fórmula L2 = L1 × (d1 / d2)² × k, donde L1 y d1 son los metros y el diámetro impresos en la bobina, d2 es el diámetro real del hilo nuevo y k es el factor de empaquetado (1,0 para nylon o fluorocarbono y entre 0,80 y 0,90 para trenzado PE).",
+  "products": [
+    {
+      "name": "Daiwa J-Braid Grand X8",
+      "badge": "🧵 Hilo de Referencia Calibre Fiel",
+      "bestFor": "Cargar bobinas con diámetro real ajustado a tabla",
+      "gearType": "Trenzado PE 8 hebras (fibra Izanas)",
+      "diameterOrWeight": "0,06 mm a 0,42 mm",
+      "capacityOrSpec": "Bobinas de 135 m, 270 m y 300 m",
+      "priceRange": "20–30 € / $",
+      "keySpecs": [
+        "Perfil circular uniforme para cálculos más precisos",
+        "Bobinas de 270 y 300 m ideales para rellenar dos carretes",
+        "Baja absorción de agua y excelente salida en lance"
+      ],
+      "pros": [
+        "Diámetro muy cercano al nominal en calibres PE #0.8 a #2.0",
+        "Se asienta de forma pareja en bobinas 2500, 4000 y 6000"
+      ],
+      "cons": [
+        "Requiere cama de nylon (backing) en bobinas profundas"
+      ],
+      "analysis": "Cuando aplicas la fórmula matemática para llenar un carrete, el mayor enemigo de la exactitud es comprar un trenzado con diámetro real mucho mayor al impreso en la caja. El Daiwa J-Braid Grand X8 mantiene una sección bastante redonda y un calibre razonablemente fiel, lo que permite que tus cálculos con factor k = 0,85 se cumplan con apenas unos metros de margen.",
+      "queryES": "Daiwa J-Braid Grand X8 hilo trenzado",
+      "queryUS": "Daiwa J-Braid Grand X8 braided line"
+    },
+    {
+      "name": "Piscifun Speed X Line Spooler",
+      "badge": "🔧 Accesorio de Bobinado",
+      "bestFor": "Bobinar trenzado y nylon con tensión constante sin torsiones",
+      "gearType": "Bobinador portátil con ajuste de presión",
+      "diameterOrWeight": "Peso ligero (~320 g) compacto",
+      "capacityOrSpec": "Compatible con bobinas de hasta 1000 m",
+      "priceRange": "22–32 € / $",
+      "keySpecs": [
+        "Muelle de tensión regulable para compactar el trenzado",
+        "Evita que el hilo coja memoria o torsión al pasarlo al carrete",
+        "Se fija en mesa o directamente sobre el blank de la caña"
+      ],
+      "pros": [
+        "Logra un bobinado firme que aprovecha al 100 % la capacidad real",
+        "Permite bobinar solo sin ayuda de otra persona"
+      ],
+      "cons": [
+        "Conviene comprobar el apriete en bobinas muy anchas"
+      ],
+      "analysis": "De poco sirve calcular al metro la capacidad de tu carrete si luego bobinas el hilo flojo a mano. Un trenzado sin tensión ocupa hasta un 15 % más de volumen y acaba clavándose en la bobina durante el primer combate. El Piscifun Speed X mantiene una presión constante y limpia, asegurando que los metros calculados entren sin abultamientos.",
+      "queryES": "Piscifun bobinador hilo pesca",
+      "queryUS": "Piscifun Speed X fishing line spooler"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La fórmula matemática paso a paso: L2 = L1 × (d1 / d2)² × k",
+      "level": 2,
+      "paragraphs": [
+        "La capacidad de una bobina depende del volumen disponible entre su núcleo y el labio exterior. Como el hilo tiene sección circular, el volumen que ocupa un metro de línea crece de forma proporcional al cuadrado de su diámetro. Por eso, reducir el grosor a la mitad no duplica la capacidad: la multiplica casi por cuatro.",
+        "En la fórmula L2 = L1 × (d1 / d2)² × k, cada variable representa un dato concreto: L1 es la longitud en metros que viene grabada en la bobina para un diámetro de referencia d1 (por ejemplo, 0,25 mm - 160 m); d2 es el diámetro del hilo que quieres montar; y k es el factor de corrección por forma y tensión de bobinado."
+      ],
+      "bullets": [
+        "L1: metros indicados por el fabricante en la bobina (ejemplo: 160 m).",
+        "d1: diámetro en milímetros asociado a esa marca (ejemplo: 0,25 mm).",
+        "d2: diámetro en milímetros del nuevo hilo que vas a cargar.",
+        "k: factor de empaquetado (1,00 para monofilamento/fluorocarbono; 0,85 para trenzado PE)."
+      ]
+    },
+    {
+      "heading": "Ejemplos resueltos con nylon y con hilo trenzado PE",
+      "level": 2,
+      "paragraphs": [
+        "Ejemplo 1 (Monofilamento fino para surfcasting): Imagina una bobina de competición que indica 0,20 mm – 250 metros, y quieres cargarla con nylon del 0,16 mm. Calculamos: 250 × (0,20 / 0,16)² × 1,0 = 250 × (1,25)² = 250 × 1,5625 = 390 metros. Entrarán unos 390 metros sin problemas.",
+        "Ejemplo 2 (Paso de nylon a trenzado PE): Tienes un carrete 2500 cuya bobina marca 0,25 mm – 160 metros y quieres montar trenzado de 0,16 mm (PE #1.0). Aplicando la fórmula con factor k = 0,85: 160 × (0,25 / 0,16)² × 0,85 = 160 × 2,441 × 0,85 = 332 metros aproximados. Como una bobina comercial suele traer 150 metros, necesitarás añadir una cama de nylon debajo para no dejar la bobina medio vacía."
+      ],
+      "callout": {
+        "label": "Por qué se aplica el factor k = 0,85 en trenzados",
+        "text": "Aunque el trenzado sea flexible, muchas marcas declaran diámetros ligeramente inferiores al grosor real en sección y las fibras entrelazadas dejan microespacios distintos a los de un monofilamento cilíndrico. Multiplicar por 0,85 evita quedarte corto o desbordar la bobina."
+      }
+    },
+    {
+      "heading": "Tabla rápida de conversión según referencia de bobina",
+      "level": 2,
+      "paragraphs": [
+        "Si no quieres sacar la calculadora en la tienda, esta tabla muestra cuántos metros aproximados caben al pasar de un diámetro de referencia habitual en bobinas de spinning y embarcación a calibres más finos o gruesos."
+      ],
+      "table": {
+        "headers": [
+          "Capacidad grabada (L1 / d1)",
+          "Con nylon 0,18 mm",
+          "Con nylon 0,30 mm",
+          "Con trenzado 0,16 mm (k=0,85)",
+          "Con trenzado 0,23 mm (k=0,85)"
+        ],
+        "rows": [
+          [
+            "160 m de 0,25 mm (Talla 2500)",
+            "~308 m",
+            "~111 m",
+            "~332 m",
+            "~160 m"
+          ],
+          [
+            "210 m de 0,25 mm (Talla C3000)",
+            "~405 m",
+            "~145 m",
+            "~435 m",
+            "~210 m"
+          ],
+          [
+            "180 m de 0,30 mm (Talla 4000)",
+            "~500 m",
+            "180 m",
+            "~538 m",
+            "~260 m"
+          ],
+          [
+            "250 m de 0,35 mm (Talla 6000)",
+            "~945 m",
+            "~340 m",
+            "~1.016 m",
+            "~492 m"
+          ],
+          [
+            "300 m de 0,40 mm (Talla 8000)",
+            "~1.480 m",
+            "~533 m",
+            "~1.593 m",
+            "~771 m"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo convertir capacidades en libras y yardas (lb / yd)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos carretes pensados para el mercado estadounidense o latinoamericano muestran la capacidad en libras y yardas (por ejemplo, 10 lb / 180 yd) en lugar de milímetros y metros. Para usar la misma fórmula, multiplica las yardas por 0,9144 para obtener los metros (L1) y consulta el diámetro equivalente del monofilamento americano de referencia: 6 lb ≈ 0,23 mm, 8 lb ≈ 0,26 mm, 10 lb ≈ 0,30 mm, 12 lb ≈ 0,33 mm y 20 lb ≈ 0,43 mm."
+      ]
+    },
+    {
+      "heading": "Margen de seguridad al llenar la bobina",
+      "level": 2,
+      "paragraphs": [
+        "Una bobina correctamente llena debe quedar entre 1,5 y 2 milímetros por debajo del borde exterior del labio metálico. Si apuras hasta el límite exacto por un error de cálculo, las primeras espiras saltarán solas al abrir el pick-up formando enredos. Por el contrario, si queda más de 4 milímetros por debajo, el rozamiento contra el labio frenará tus lances y perderás metros de distancia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no me cabe todo el hilo trenzado que decía la fórmula?",
+      "answer": "La causa principal es que muchos trenzados tienen un diámetro real entre un 10 % y un 25 % superior al diámetro impreso en la caja. Además, si bobinas con poca tensión o sin compactar las capas iniciales, la línea ocupa más volumen del previsto."
+    },
+    {
+      "question": "¿Cómo calculo cuánta cama de nylon (backing) necesito?",
+      "answer": "Resta los metros de trenzado que quieres montar (por ejemplo, 150 m) de la capacidad total calculada para ese diámetro. Si en tu bobina caben 332 m de 0,16 mm y solo vas a poner 150 m, te sobra espacio para 182 m de 0,16 mm, que equivalen a unos 75 m de nylon de 0,25 mm."
+    },
+    {
+      "question": "¿La fórmula sirve igual para carretes de baitcasting?",
+      "answer": "Sí, el principio volumétrico es idéntico en carretes de bobina giratoria y spinning. Sin embargo, en baitcasting conviene dejar unos 2 milímetros libres hasta el borde de la bobina para evitar nidos de pájaro y que el hilo no roce con el bastidor."
+    },
+    {
+      "question": "¿Cambia la capacidad si uso fluorocarbono en lugar de nylon?",
+      "answer": "El volumen ocupado a igualdad de diámetro real es el mismo (factor k = 1,0). La única precaución es que el fluorocarbono es más rígido y tiene mayor memoria, por lo que no conviene llenar la bobina tan al borde como con un nylon blando."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hilos-trenzados-pesca",
+    "mejores-fluorocarbonos-pesca-bajos-linea",
+    "powerpro-spectra-super-8-slick-v2-analisis",
+    "mejores-hilos-monofilamento-nylon-pesca"
+  ]
+}

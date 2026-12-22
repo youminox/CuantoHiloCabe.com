@@ -1,0 +1,209 @@
+{
+  "id": 206,
+  "slug": "como-marcar-waypoints-estructuras-gps-sonda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "detectores-de-peces-y-sondas",
+  "title": "Cómo organizar waypoints en el GPS de tu sonda para volver al punto",
+  "metaDescription": "Sistema de iconos para rocas, troncos, bajíos y picadas históricas, compensando el desfase entre el transductor y la posición del barco.",
+  "primaryKeyword": "como marcar waypoints estructuras gps sonda pesca",
+  "secondaryKeywords": [
+    "sonda pesca gps chirp",
+    "detector peces orilla kayak",
+    "transductor batimetria",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Striker Vivid 5cv",
+    "Garmin ECHOMAP UHD2"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Sonda GPS Plotter con Waypoints",
+    "diameterOrSize": "Pantallas 5\" – 9\" (CHIRP / ClearVü)",
+    "capacityOrAction": "Hasta 5.000 waypoints / Quickdraw",
+    "environment": "Mar y agua dulce",
+    "modality": "Embarcación, kayak y pato"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1359,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para volver con precisión milimétrica a una estructura en el GPS de tu sonda debes mover el cursor sobre el objeto exacto en el historial del sonar antes de pulsar 'Marcar Waypoint', compensando el retardo y la distancia entre la antena GPS y el transductor. Clasifica cada punto con un sistema coherente de iconos y códigos por colores según sea roca, árbol sumergido, veril o picada.",
+  "products": [
+    {
+      "name": "Garmin Striker Vivid 5cv",
+      "badge": "🏆 Mejor Sonda GPS Compacta para Waypoints",
+      "bestFor": "Kayaks, neumáticas y barcos pequeños que buscan precisión CHIRP + ClearVü",
+      "gearType": "Sonda GPS de 5 pulgadas con transductor GT20",
+      "diameterOrWeight": "Pantalla 5\" (800 x 480 px)",
+      "capacityOrSpec": "CHIRP + ClearVü + GPS + 5.000 waypoints",
+      "priceRange": "320–420 € / $",
+      "keySpecs": [
+        "Memoria para almacenar hasta 5.000 waypoints con iconos personalizables",
+        "Exploración ClearVü para distinguir ramas, piedras y pecios reales",
+        "Quickdraw Contours integrado para dibujar curvas de nivel de 30 cm",
+        "7 paletas de colores de alto contraste para lectura rápida al sol"
+      ],
+      "pros": [
+        "Permite pausar la pantalla, llevar el cursor atrás y marcar el punto exacto",
+        "Relación calidad-precio sobresaliente en pantallas de 5 pulgadas",
+        "Conectividad Wi-Fi con ActiveCaptain para copiar tus puntos al móvil"
+      ],
+      "cons": [
+        "No admite cartas náuticas comerciales (solo mapas propios Quickdraw)",
+        "Los botones físicos son más lentos para escribir nombres largos que una táctil"
+      ],
+      "analysis": "La Garmin Striker Vivid 5cv ofrece justo las herramientas que necesitas para gestionar waypoints como un profesional sin pagar por cartografía avanzada si no la requieres. Su función de historial con cursor permite detener el desplazamiento del sonar cuando ves un árbol sumergido o una piedra aislada, retroceder sobre la pantalla y guardar el waypoint en la coordenada real de la estructura, no en la posición actual del barco.",
+      "queryES": "Garmin Striker Vivid 5cv",
+      "queryUS": "Garmin Striker Vivid 5cv"
+    },
+    {
+      "name": "Garmin ECHOMAP UHD2 7\" / 9\"",
+      "badge": "🗺️ Máximo Control Cartográfico y Táctil",
+      "bestFor": "Embarcaciones de pesca deportiva que gestionan cientos de puntos y cartas náuticas",
+      "gearType": "Plotter Sonda GPS con cartografía",
+      "diameterOrWeight": "Pantalla 7\" o 9\" táctil con botones",
+      "capacityOrSpec": "UHD ClearVü/SideVü + Navionics+ / cartas marinas",
+      "priceRange": "750–1.150 € / $",
+      "keySpecs": [
+        "Pantalla táctil combinada con teclas de acceso rápido para marcar al vuelo",
+        "Compatibilidad con cartas náuticas detalladas y batimetrías HD",
+        "SideVü de ultra alta definición para localizar estructuras a ambos lados del barco",
+        "Sincronización inalámbrica de waypoints entre dos equipos a bordo"
+      ],
+      "pros": [
+        "Escribir nombres y filtrar iconos es rapidísimo gracias al teclado táctil",
+        "Con SideVü puedes marcar una piedra a 25 metros de banda sin pasar por encima",
+        "Copia de seguridad automática en la nube con ActiveCaptain"
+      ],
+      "cons": [
+        "Inversión elevada pensada para embarcaciones equipadas",
+        "Mayor consumo eléctrico en jornadas largas"
+      ],
+      "analysis": "Cuando acumulas cientos de marcas entre embalses y costa, organizarlas desde una pantalla táctil como la Garmin ECHOMAP UHD2 ahorra muchísimo tiempo. Además de su nitidez en SideVü para descubrir piedras sin espantar el pescado pasando por encima, permite crear categorías claras y compartir tus waypoints al instante con la app ActiveCaptain en tu teléfono.",
+      "queryES": "Garmin ECHOMAP UHD2",
+      "queryUS": "Garmin ECHOMAP UHD2 chartplotter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El error clásico: pulsar Marcar Waypoint en tiempo real",
+      "level": 2,
+      "paragraphs": [
+        "Casi todo el mundo comete el mismo fallo al estrenar su sonda con GPS: ven una piedra o un banco de peces en la pantalla y pulsan inmediatamente el botón de guardar waypoint. El problema es que lo que aparece en el lado derecho de la pantalla ya ha quedado atrás respecto al movimiento de la embarcación, y además la antena GPS suele estar en la consola mientras el transductor está en el espejo de popa.",
+        "Si vas navegando a 5 nudos y tardas cuatro segundos en reaccionar y pulsar el botón, habrás marcado el punto entre 10 y 15 metros desplazado respecto a la estructura real. Cuando vuelvas otro día y lances el jig o fondees justo encima del waypoint, estarás pescando sobre arena vacía."
+      ],
+      "callout": {
+        "label": "Cómo marcar con precisión de 1 metro",
+        "text": "En cuanto veas una estructura interesante en el historial de la sonda, toca la pantalla o pulsa la flecha izquierda para congelar el desplazamiento, mueve el cursor justo encima de la piedra o tronco y pulsa entonces 'Nuevo Waypoint'. El equipo calculará la coordenada histórica exacta donde estaba el transductor en ese segundo."
+      }
+    },
+    {
+      "heading": "Compensar el desfase entre el transductor y la antena GPS",
+      "level": 2,
+      "paragraphs": [
+        "En un kayak pequeño donde la pantalla y el transductor están separados por medio metro, el error físico es despreciable. Sin embargo, en un barco de 6 metros con consola central y el transductor montado en popa, hay entre 2,5 y 4 metros de distancia fija entre el punto donde lee el sonar y el punto donde calcula el GPS.",
+        "Ten siempre en cuenta esa diferencia cuando vayas a fondear sobre una piedra pequeña de 3x3 metros o cuando marques una estructura con SideVü. Muchos equipos modernos permiten configurar en el menú de instalación el desplazamiento exacto (offset) del transductor respecto a la antena para corregir ese margen."
+      ]
+    },
+    {
+      "heading": "Sistema práctico de iconos y nomenclatura para no perderte",
+      "level": 2,
+      "paragraphs": [
+        "Tener 300 puntos guardados con nombres automáticos tipo '001', '002', '003' y el mismo icono de bandera azul convierte tu mapa en un caos ilegible en seis meses. Diseña desde el primer día un código visual sencillo que puedas entender de un vistazo incluso navegando con marejada.",
+        "Agrupa tus marcas por tipo de estructura, especie o temporada usando el icono adecuado y una abreviatura corta de 5 a 8 caracteres que incluya la profundidad aproximada."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de marca",
+          "Icono recomendado",
+          "Prefijo / Ejemplo",
+          "Uso práctico"
+        ],
+        "rows": [
+          [
+            "Piedra / Bajo rocoso",
+            "Roca / Triángulo rojo",
+            "R-24M-DENT",
+            "Puntos de jigging, dentón, pargo o mero"
+          ],
+          [
+            "Árbol / Tronco sumergido",
+            "Árbol / Verde",
+            "ARB-08M-BASS",
+            "Cobertura de black bass o lucioperca en embalse"
+          ],
+          [
+            "Pecio / Estructura artificial",
+            "Ancla / Naufragio",
+            "PEC-42M",
+            "Pesca de fondo o spinning pesado en mar"
+          ],
+          [
+            "Picada o zona caliente",
+            "Pez / Amarillo",
+            "PIC-JUN-12M",
+            "Capturas históricas con fecha o mes clave"
+          ],
+          [
+            "Peligro / Bajo somero",
+            "Calavera / X roja",
+            "PEL-ROCA-1M",
+            "Evitar golpes de hélice o quilla en marea baja"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo aproximarte a un waypoint sin espantar el pescado",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que regresas a un waypoint productivo, evita pasar a motor justo por encima de la marca si estás pescando a menos de 15 metros de profundidad. Detén la marcha unos 25–30 metros antes de llegar, observa hacia dónde te empuja el viento o la corriente (traza una deriva de prueba) y deja que el barco o kayak derive suavemente hacia el punto.",
+        "En el plotter puedes activar un anillo de distancia alrededor del barco (por ejemplo, de 20 metros) y mostrar la línea de rumbo proyectado para saber exactamente por dónde vas a pasar respecto a la piedra antes de soltar tus señuelos."
+      ],
+      "bullets": [
+        "Activa la línea de rumbo (heading line) en el mapa para alinear la deriva.",
+        "Usa zooms de mapa cercanos (20 m – 50 m) al posicionarte sobre piedras pequeñas.",
+        "Haz copia de seguridad mensual de tus waypoints en tarjeta microSD o app móvil."
+      ]
+    },
+    {
+      "heading": "Copias de seguridad: protege años de trabajo en el agua",
+      "level": 2,
+      "paragraphs": [
+        "Perder la sonda por una caída, un fallo eléctrico o un robo duele el doble cuando pierdes también cientos de horas buscando piedras buenas. Las sondas actuales permiten exportar todos tus waypoints en formato GPX a una tarjeta microSD o sincronizarlos por Wi-Fi con aplicaciones como Garmin ActiveCaptain o Lowrance App en cuestión de segundos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la precisión real del GPS en una sonda de pesca?",
+      "answer": "En condiciones despejadas de cielo, un GPS moderno de sonda tiene un margen de error de entre 1,5 y 3 metros, más que suficiente para volver encima de piedras, taludes o árboles sumergidos."
+    },
+    {
+      "question": "¿Cómo puedo marcar una piedra que veo en SideVü sin pasar por encima?",
+      "answer": "Toca directamente el objeto en la pantalla lateral (SideVü o SideScan) para fijar el cursor sobre esa banda y pulsa 'Marcar Waypoint'; la sonda calculará la coordenada lateral exacta."
+    },
+    {
+      "question": "¿Qué formato de archivo usan los waypoints si cambio de marca de sonda?",
+      "answer": "El formato universal es GPX. Te permite exportar tus puntos desde una Garmin, Lowrance o Humminbird e importarlos en otra marca distinta sin perder tus coordenadas."
+    },
+    {
+      "question": "¿Conviene marcar un waypoint por cada pez que pesco?",
+      "answer": "No es necesario llenar el mapa de puntos sueltos; es mejor marcar la estructura exacta (piedra, veril, tronco) donde se produjo la picada y anotar el mes o la profundidad en el nombre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sondas-detectores-peces-orilla-kayak-barco",
+    "garmin-striker-vivid-4cv-5cv-sonda-analisis",
+    "mejores-sondas-pesca-portatiles-lanzables-movil",
+    "mejores-sondas-pesca-gps-chirp-kayak-barco"
+  ]
+}

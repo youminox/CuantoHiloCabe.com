@@ -1,0 +1,201 @@
+{
+  "id": 240,
+  "slug": "por-que-se-atasca-o-endurece-carrete-diagnostico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-de-pesca",
+  "title": "Por qué tu carrete va duro o rasca al recoger: diagnóstico rápido",
+  "metaDescription": "Checklist paso a paso para distinguir entre eje doblado, salitre en el rodamiento antirretroceso, arena bajo la bobina o desgaste de piñón.",
+  "primaryKeyword": "por que va duro o se atasca carrete de pesca",
+  "secondaryKeywords": [
+    "carrete spinning surfcasting",
+    "capacidad hilo bobina",
+    "freno agua salada",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Shimano Nasci FC",
+    "Penn Precision Reel Oil & Grease"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Mantenimiento y diagnosis",
+    "diameterOrSize": "Carretes spinning y surfcasting",
+    "capacityOrAction": "Revisión de eje, guía-hilos y piñón",
+    "environment": "Mar y agua dulce",
+    "modality": "Todas las modalidades"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1381,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un carrete de pesca se endurece o rasca al recoger, el 80 % de las veces se debe a una de estas cuatro causas: arena o hilo enredado bajo la bobina, salitre seco en el rodamiento del guía-hilos o del antirretroceso, un eje principal ligeramente doblado por un golpe o una grasa interna degradada que ha dejado en seco el piñón. Desmontar la bobina y girar la manivela en vacío permite aislar el fallo en menos de dos minutos.",
+  "products": [
+    {
+      "name": "Penn Precision Reel Oil & Grease",
+      "badge": "🔧 Kit Básico de Mantenimiento",
+      "bestFor": "Lubricar guía-hilos, eje, freno y corona tras pesca en mar",
+      "gearType": "Aceite sintético de baja viscosidad + grasa marina",
+      "diameterOrWeight": "Envases de precisión con aplicador de aguja",
+      "capacityOrSpec": "Resistencia a corrosión salina y altas presiones",
+      "priceRange": "12–18 € / $",
+      "keySpecs": [
+        "Aceite específico para rodamientos de bolas, guía-hilos y eje principal",
+        "Grasa densa resistente al agua salada para corona, piñón y sinfín",
+        "Fórmula segura con plásticos, gomas y arandelas de carbono",
+        "No se espesa en frío ni se licúa con calor extremo"
+      ],
+      "pros": [
+        "Evita errores típicos como usar aceites multiusos tipo WD-40 que disuelven la grasa",
+        "Aplicador fino para llegar al rodamiento del guía-hilos sin desmontar todo",
+        "Alarga varios años la suavidad de carretes económicos y de gama media"
+      ],
+      "cons": [
+        "El tubo de grasa es pequeño si mantienes muchos carretes grandes de surfcasting",
+        "Exige limpiar primero la grasa vieja con salitre antes de aplicar la nueva"
+      ],
+      "analysis": "Muchos carretes acaban agarrotados por intentar lubricarlos con sprays multiusos domésticos que arrastran la grasa de fábrica y dejan los engranajes secos en dos semanas. El kit Penn Precision separa exactamente lo que necesita cada zona: aceite ligero para rodamientos y guía-hilos, y grasa marina estable para dientes de corona, piñón y discos de freno metálicos.",
+      "queryES": "Penn grasa aceite carrete pesca",
+      "queryUS": "Penn precision reel oil and grease"
+    },
+    {
+      "name": "Shimano Nasci FC",
+      "badge": "🛡️ Alternativa Sellada Duradera",
+      "bestFor": "Quienes pescan en mar y quieren evitar averías por salitre",
+      "gearType": "Carrete spinning con protección Coreprotect",
+      "diameterOrWeight": "205 g (1000) a 305 g (5000)",
+      "capacityOrSpec": "Coreprotect + Hagane Gear + SilentDrive",
+      "priceRange": "85–110 € / $",
+      "keySpecs": [
+        "Sellado Coreprotect en cuerpo, guía-hilos y embrague antirretroceso",
+        "Engranaje Hagane forjado en frío y transmisión SilentDrive",
+        "Elimina la palanca inferior de antirretroceso para cerrar entradas de agua",
+        "Freno potente y progresivo apto para agua salada"
+      ],
+      "pros": [
+        "Resiste salpicaduras marinas mucho mejor que carretes sin sellado",
+        "Mantiene la suavidad silenciosa durante temporadas intensas",
+        "Excelente equilibrio entre precio y protección real contra corrosión"
+      ],
+      "cons": [
+        "Cuesta casi el doble que un carrete básico de iniciación",
+        "El sellado no sustituye el endulzado superficial tras pescar"
+      ],
+      "analysis": "Si tu carrete actual ha muerto por corrosión interna tras pocas salidas en espigón o kayak, el Shimano Nasci FC es uno de los escalones más lógicos para dar el salto. Su sistema Coreprotect incorpora juntas y recubrimientos repelentes al agua justo en los puntos críticos donde suele entrar el salitre: el rodamiento del guía-hilos y el embrague antirretroceso.",
+      "queryES": "Shimano Nasci FC carrete",
+      "queryUS": "Shimano Nasci FC spinning reel"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Prueba de los 60 segundos: cómo localizar dónde está el atasco",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir la tapa lateral del carrete y arriesgarte a perder un muelle, haz una prueba rápida por descarte. Desenrosca el tapón del freno y retira la bobina por completo. Gira ahora la manivela suavemente mientras observas subir y bajar el eje central.",
+        "Si sin la bobina el carrete gira suave como la seda, el problema estaba en un trozo de hilo enrollado en el eje bajo la bobina, en la arandela de plástico de la carraca o en arena atrapada en la falda del rotor. Si sigue yendo duro en un punto concreto de cada vuelta o rasca de forma continua, el fallo está en el eje, el rotor o la caja de engranajes."
+      ],
+      "bullets": [
+        "Dureza solo en un punto fijo de la vuelta: síntoma clásico de eje principal doblado.",
+        "Zumbido áspero constante al girar rápido: rodamiento oxidado en piñón o guía-hilos.",
+        "Endurecimiento progresivo tras mojarse en mar: salitre en el embrague antirretroceso."
+      ]
+    },
+    {
+      "heading": "Tabla de diagnóstico rápido: síntoma, causa y solución",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza esta tabla para identificar el origen exacto del ruido o la resistencia antes de aplicar lubricante o pedir repuestos:"
+      ],
+      "table": {
+        "headers": [
+          "Síntoma al recoger",
+          "Causa más probable",
+          "Cómo confirmarlo",
+          "Solución recomendada"
+        ],
+        "rows": [
+          [
+            "Se frena una vez por vuelta en el mismo punto",
+            "Eje principal doblado por golpe o tirón con freno cerrado",
+            "Quita la bobina y mira si el eje oscila en círculo al subir",
+            "Sustituir el eje (o enderezar solo en emergencia)"
+          ],
+          [
+            "Chirría o rasca solo cuando hay tensión en la línea",
+            "Rodamiento del guía-hilos seco o bloqueado por sal",
+            "Gira el rodillo del pick-up con la uña; debe rodar libre",
+            "Desmontar tornillo, limpiar con alcohol y poner aceite fino"
+          ],
+          [
+            "Va duro al girar rápido y patina hacia atrás en frío",
+            "Grasa o salitre en el rodamiento antirretroceso",
+            "Ocurre tras salpicaduras o exceso de aceite en el rotor",
+            "Limpiar los cilindros del clutch en seco y usar aceite ultraligero"
+          ],
+          [
+            "Vibración seca diente a diente (efecto carraca)",
+            "Desgaste o falta de grasa en corona y piñón",
+            "Se nota incluso sin bobina y aumenta al recoger peso",
+            "Limpiar grasa vieja metálica y aplicar grasa marina en dientes"
+          ],
+          [
+            "Rozamiento de plástico o clic irregular",
+            "Hilo enredado bajo la bobina o arena en el rotor",
+            "Inspección visual bajo la falda de la bobina y el eje",
+            "Retirar hilo, limpiar con pincel seco y lubricar eje"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El error del spray multiusos y el peligro del exceso de aceite",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un carrete empieza a ir duro en plena jornada o al sacarlo del armario, el impulso habitual es rociarlo con un spray penetrante tipo WD-40 o 3-en-Uno. Aunque al instante parece soltarlo, ese disolvente licúa y arrastra la grasa espesa que protege la corona y el piñón, dejando los dientes metal contra metal en la siguiente salida.",
+        "Otro fallo muy común es echar aceite espeso o grasa dentro del rodamiento unidireccional del antirretroceso (bajo el rotor). Si sus pequeños rodillos se quedan pegados por grasa densa, el carrete se endurecerá y empezará a dar golpes hacia atrás cuando haga frío."
+      ],
+      "callout": {
+        "label": "Regla de oro tras pescar en el mar",
+        "text": "Nunca sumerjas el carrete bajo el grifo ni uses manguera a presión, porque empujarás la sal hacia dentro de los rodamientos. Aprieta el freno a tope, limpia por fuera con un paño humedecido en agua dulce, seca con papel y deja el carrete en un lugar ventilado."
+      }
+    },
+    {
+      "heading": "Cuándo merece la pena reparar y cuándo renovar el carrete",
+      "level": 2,
+      "paragraphs": [
+        "Si el problema es un rodamiento del guía-hilos bloqueado, arena bajo la bobina o falta de grasa en la corona, la reparación cuesta apenas unos minutos y un poco de aceite y grasa específicos. Incluso un rodamiento estándar de acero inoxidable cuesta entre 3 y 8 euros.",
+        "En cambio, si has doblado el eje principal en un carrete de gama económica de menos de 40 euros o has desgastado los dientes de una corona de calamina por forzar enroques recogiendo con la manivela (en lugar de tirar con la caña recta), reparar suele superar el valor real del carrete."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi carrete va suave en casa y se endurece en cuanto lanzo y recojo en el río o mar?",
+      "answer": "Cuando recoges en vacío no hay carga sobre el guía-hilos ni sobre el piñón. Al recuperar un señuelo o un plomo, la tensión de la línea presiona el rodillo del guía-hilos y empuja el piñón contra su rodamiento: si alguno de los dos está seco o picado por óxido, el rozamiento aparece solo bajo carga."
+    },
+    {
+      "question": "¿Cómo evito doblar el eje del carrete en un enroque?",
+      "answer": "Nunca intentes soltar un enganche tirando con la caña doblada y recogiendo con la manivela, ni golpees el carrete contra rocas al transportarlo. Apunta la caña recta hacia el enganche, sujeta la bobina con la mano o envuelve el hilo en un palo y tira en línea recta."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que abrir y engrasar un carrete?",
+      "answer": "Para un uso recreativo de unas 20-30 salidas al año, basta con limpiar y aceitar el guía-hilos cada 5 salidas en mar y hacer una revisión interna de grasa en corona y piñón una vez al año antes de empezar la temporada fuerte."
+    },
+    {
+      "question": "¿Puedo usar vaselina o grasa de coche en los engranajes?",
+      "answer": "No es recomendable. Las grasas automotrices pesadas frenan demasiado la recogida de carretes ligeros de spinning y pueden atacar gomas o plásticos internos; utiliza siempre grasa específica para carretes de pesca resistente al agua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carretes-spinning-calidad-precio",
+    "mejores-carretes-surfcasting-lance-largo",
+    "shimano-fx-sienna-carrete-analisis-capacidad",
+    "daiwa-ninja-lt-carrete-analisis-opiniones"
+  ]
+}

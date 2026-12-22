@@ -1,0 +1,201 @@
+{
+  "id": 70,
+  "slug": "cuanto-hilo-cabe-carrete-6000-8000-embarcacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hilos-y-lineas-de-pesca",
+  "title": "Cuánto hilo cabe en un carrete 6000 y 8000 para mar y jigging",
+  "metaDescription": "Capacidades reales de trenzado PE #2.5 a #5.0 y nylon grueso en carretes pesados 6000–8000 (Daiwa BG, Penn Spinfisher y Shimano Saragosa).",
+  "primaryKeyword": "cuanto hilo cabe en un carrete 6000 8000",
+  "secondaryKeywords": [
+    "capacidad bobina carrete",
+    "hilo trenzado pe mm",
+    "fluorocarbono bajo linea",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Daiwa BG 6500",
+    "PowerPro Depth-Hunter"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Carretes 6000 y 8000 + PE #2.5 – #5.0",
+    "diameterOrSize": "0,26 mm – 0,38 mm trenzado / 0,40 – 0,50 mm nylon",
+    "capacityOrAction": "250 a 450 metros útiles para mar",
+    "environment": "Agua salada / Embarcación y costa pesada",
+    "modality": "Jigging, popping, curri y fondo pesado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1233,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En un carrete talla 6000 caben entre 260 y 320 metros de trenzado PE #3.0 (0,28 mm) o unos 220 metros de nylon del 0,40 mm. En una talla 8000, la capacidad sube hasta 300–380 metros de PE #4.0 (0,33 mm) o unos 280 metros de PE #5.0 (0,37 mm), teniendo en cuenta que los tamaños antiguos de Daiwa (como el BG 6500) equivalen a un 8000–10000 de Shimano.",
+  "products": [
+    {
+      "name": "Daiwa BG 6500",
+      "badge": "⚓ Referencia en Capacidad y Fuerza",
+      "bestFor": "Jigging pesado, fondo y depredadores marinos desde barco",
+      "gearType": "Carrete spinning cuerpo de aluminio Hard Bodyz",
+      "diameterOrWeight": "835 g / Freno ATD 15 kg",
+      "capacityOrSpec": "440 m de PE #5.0 / 330 m de PE #6.0",
+      "priceRange": "135–175 € / $",
+      "keySpecs": [
+        "Bobina de gran capacidad para fondos de más de 80 metros",
+        "Engranaje Digigear sobredimensionado",
+        "Freno ATD con discos de carbono de 15 kg reales",
+        "Ratio 5.3:1 con recogida de 123 cm por vuelta"
+      ],
+      "pros": [
+        "Capacidad sobresaliente para líneas gruesas PE #4.0 a #6.0",
+        "Construcción muy sólida frente a tirones de serviolas y dentones"
+      ],
+      "cons": [
+        "Peso elevado para jornadas largas de spinning en superficie"
+      ],
+      "analysis": "Conviene recordar una regla clave al mirar tallas grandes: la serie clásica Daiwa BG usa la numeración antigua, por lo que un Daiwa BG 4500 equivale aproximadamente a un 6000–8000 de Shimano, y el Daiwa BG 6500 juega directamente en la liga de los 10000–14000 con 440 metros de PE #5.0. Es un caballo de batalla económico para fondeo profundo, vivo y jigging sin miedo a quedarse sin hilo en la primera carrera.",
+      "queryES": "Daiwa BG 6500 carrete pesca",
+      "queryUS": "Daiwa BG 6500 spinning reel"
+    },
+    {
+      "name": "PowerPro Depth-Hunter",
+      "badge": "📏 Mejor Trenzado Multicolor",
+      "bestFor": "Jigging y pesca a fondo con control exacto de profundidad",
+      "gearType": "Trenzado PE multicolor (cambio cada 10 m)",
+      "diameterOrWeight": "0,23 mm a 0,41 mm (PE #2.0 – #6.0)",
+      "capacityOrSpec": "Bobinas de 300 m, 500 m y 1500 yd",
+      "priceRange": "32–55 € / $",
+      "keySpecs": [
+        "Código de 5 colores que alterna cada 10 metros",
+        "Marcas negras cada metro y cada 5 metros",
+        "Alta resistencia a la abrasión en pecios y cantiles"
+      ],
+      "pros": [
+        "Permite saber a qué profundidad exacta está el jig sin sonar",
+        "Bobinas de 500 metros ideales para llenar tallas 8000 de una sola vez"
+      ],
+      "cons": [
+        "Diámetro real algo más grueso que un trenzado japonés puro"
+      ],
+      "analysis": "En carretes 6000 y 8000 desde embarcación, cargar un trenzado multicolor como PowerPro Depth-Hunter marca una diferencia táctica enorme. Al cambiar de color cada 10 metros y marcar cada metro, sabes al instante si las picadas se producen a media agua o pegadas al fondo, además de controlar exactamente cuántos metros saca un pez durante la carrera.",
+      "queryES": "PowerPro Depth Hunter trenzado multicolor",
+      "queryUS": "PowerPro Depth Hunter metered braided line"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencias reales entre tallas 6000 y 8000 según la marca",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas cuánto hilo cabe en un carrete 6000 o 8000, el primer paso es verificar qué estándar sigue el fabricante. En Shimano (Saragosa SW, Spheros SW, Stradic SW) y en los modelos modernos Daiwa LT/MQ (Saltist MQ, BG MQ), las tallas 6000 y 8000 siguen una escala bastante paralela: el 6000 es un carrete compacto de jigging ligero-medio y spinning pesado, mientras que el 8000 aumenta el diámetro y la profundidad de bobina para contener líneas PE #4.0 y #5.0.",
+        "En cambio, marcas americanas como Penn (Spinfisher, Slammer) suelen ofrecer bobinas algo más anchas y con mayor capacidad declarada en yardas y libras, mientras que los Daiwa clásicos pre-LT (como el BG tradicional 4500/5000/6500) tallan bastante más grande que su equivalente numérico actual."
+      ],
+      "callout": {
+        "label": "Regla rápida de equivalencia",
+        "text": "Un Shimano 8000 equivale en capacidad real a un Penn 6500 o a un Daiwa BG clásico 4500–5000. Comprueba siempre la capacidad en PE o en mm/m grabada en la propia bobina antes de comprar el hilo."
+      }
+    },
+    {
+      "heading": "Tabla de capacidades reales en carretes 6000 y 8000 de referencia",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla reúne las capacidades oficiales de trenzado PE y monofilamento en tres de los carretes de mar más populares en España y Latinoamérica, para que puedas planificar si te basta una bobina de 300 metros o necesitas una de 500 metros."
+      ],
+      "table": {
+        "headers": [
+          "Carrete y Talla",
+          "Trenzado PE #2.5 (0,26 mm)",
+          "Trenzado PE #3.0 (0,28 mm)",
+          "Trenzado PE #4.0 (0,33 mm)",
+          "Nylon equivalente"
+        ],
+        "rows": [
+          [
+            "Shimano Saragosa SW 6000",
+            "~340 m",
+            "300 m",
+            "240 m",
+            "0,33 mm – 240 m"
+          ],
+          [
+            "Shimano Saragosa SW 8000",
+            "~460 m",
+            "415 m",
+            "300 m",
+            "0,40 mm – 230 m"
+          ],
+          [
+            "Penn Spinfisher VII 6500",
+            "~440 m",
+            "~380 m",
+            "~300 m",
+            "0,46 mm – 210 m"
+          ],
+          [
+            "Daiwa BG 4500 (equiv. 6000–8000)",
+            "~450 m",
+            "400 m",
+            "300 m",
+            "0,35 mm – 320 m"
+          ],
+          [
+            "Daiwa BG 6500 (equiv. 10000+)",
+            "—",
+            "~650 m",
+            "~520 m",
+            "0,45 mm – 400 m"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué diámetro PE elegir según tu modalidad en mar",
+      "level": 2,
+      "paragraphs": [
+        "En carretes de tamaño 6000 usados para jigging ligero, slow jigging o spinning pesado desde costa, el calibre más equilibrado es el PE #2.5 o #3.0 (0,26–0,28 mm). Permite bajar jigs de 80 a 150 gramos con poca deriva lateral y aporta entre 280 y 340 metros de reserva ante picadas de serviolas, dentones o corvinas.",
+        "Para carretes 8000 orientados a jigging profundo, pesca al vivo o popping medio tras atunes costeros, bacoretas o grandes pargos, lo habitual es subir a PE #4.0 o #5.0 (0,33–0,37 mm). Con 300 metros bien tensados de PE #4.0 y un bajo de fluorocarbono de 0,60 a 0,80 mm mediante nudo FG, tendrás margen de sobra para trabajar frenos de 8 a 12 kilos."
+      ],
+      "bullets": [
+        "Spinning pesado desde escollera (talla 6000): 300 m de PE #2.5 – #3.0.",
+        "Jigging en fondos de 40 a 90 m (talla 6000/8000): 300 m de PE #3.0 – #4.0 multicolor.",
+        "Popping / Vivo / Fondo pesado (talla 8000): 280–300 m de PE #4.0 – #5.0."
+      ]
+    },
+    {
+      "heading": "Importancia de la tensión al bobinar tallas grandes",
+      "level": 2,
+      "paragraphs": [
+        "En carretes pequeños un bobinado flojo provoca una peluca en el lance; en un 6000 u 8000 con un pez de 15 kilos tirando a 10 kilos de freno, un trenzado bobinado sin presión se hunde literalmente entre las capas inferiores y bloquea la salida de hilo, partiendo la línea en segundos. Carga siempre los 300 metros aplicando bastante freno mecánico al carrete donante (usando guantes o un bobinador con muelle) para que la bobina quede dura como una piedra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Me basta una bobina de 300 metros de trenzado para un carrete 8000?",
+      "answer": "Sí, si eliges PE #4.0 (0,33 mm) o PE #5.0 (0,37 mm), 300 metros llenan prácticamente por completo la bobina de un 8000 estándar. Si montas un hilo más fino como PE #2.5 o #3.0, necesitarás unos 100 metros de nylon 0,40 mm como cama (backing) debajo."
+    },
+    {
+      "question": "¿Cuánto nylon del 0,40 mm cabe en un carrete 6000?",
+      "answer": "En una bobina 6000 estándar de Shimano o Daiwa caben aproximadamente entre 180 y 220 metros de monofilamento de 0,40 mm. Si necesitas mayor capacidad de nylon grueso para fondeo o surfcasting pesado, conviene pasar a talla 8000 o 10000."
+    },
+    {
+      "question": "¿Puedo usar un carrete 6000 para spinning desde costa?",
+      "answer": "Sí, pero solo para spinning pesado con cañas de 2,70 m a 3,00 m y señuelos de 40 a 100 gramos buscando palometones, anjovas o túnidos desde escollera. Para lubina o robalo convencional resulta demasiado pesado y fatigoso frente a un 4000."
+    },
+    {
+      "question": "¿Qué diámetro de fluorocarbono empatar a un PE #4.0 en embarcación?",
+      "answer": "Con un trenzado PE #4.0 (alrededor de 25–28 kg de resistencia lineal), lo recomendable es montar un bajo de fluorocarbono de entre 0,60 mm y 0,74 mm (40 a 60 lb) unido con un nudo FG o PR para soportar el roce contra rocas y dientes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hilos-trenzados-pesca",
+    "mejores-fluorocarbonos-pesca-bajos-linea",
+    "powerpro-spectra-super-8-slick-v2-analisis",
+    "mejores-hilos-monofilamento-nylon-pesca"
+  ]
+}

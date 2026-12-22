@@ -1,0 +1,299 @@
+{
+  "id": 75,
+  "slug": "rapala-countdown-analisis-profundidad-colores",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "senuelos-de-pesca",
+  "title": "Rapala CountDown: análisis de hundimiento controlado y tallas",
+  "metaDescription": "Evaluamos el minnow hundido de balsa más preciso para ríos y lagos (30 cm por segundo): tallas CD03 a CD11, colores infalibles y nudo ideal.",
+  "primaryKeyword": "rapala countdown analisis colores tallas",
+  "secondaryKeywords": [
+    "senuelos pesca mar rio",
+    "minnows vinilos eging",
+    "pesca depredadores",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Rapala CountDown",
+    "Rapala Original Floating",
+    "Yo-Zuri Pins Minnow",
+    "Duo Spearhead Ryuki"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Minnow hundido (Sinking) en madera de balsa",
+    "diameterOrSize": "Tallas CD03 (3 cm) a CD11 (11 cm)",
+    "capacityOrAction": "Hundimiento controlado: ~30 cm por segundo",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning río, embalse y costa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "9 min de lectura",
+  "wordCount": 1872,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Rapala CountDown sigue siendo el referente mundial en minnows hundidos de madera de balsa gracias a su tasa de descenso constante de unos 30 centímetros (1 pie) por segundo. Permite contar mentalmente tras tocar el agua para situar el señuelo exactamente sobre pozas, cortados o algas sumergidas. Las tallas CD05 y CD07 en colores TR (Trucha), S (Plata) y GFR son imprescindibles para trucha, black bass y lubina.",
+  "comparisonTable": {
+    "caption": "Comparativa: Rapala CountDown frente a otros minnows clásicos de río y mar",
+    "headers": [
+      "Modelo",
+      "Flotabilidad y material",
+      "Tallas habituales",
+      "Profundidad de trabajo",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "Rapala CountDown",
+        "Hundido (Sinking) / Madera balsa",
+        "3, 5, 7, 9 y 11 cm",
+        "0,6 m – 3,9 m (según conteo)",
+        "Pozas profundas, corriente media y precisión"
+      ],
+      [
+        "Rapala Original Floating",
+        "Flotante (Floating) / Madera balsa",
+        "3, 5, 7, 9, 11 y 13 cm",
+        "0,9 m – 1,8 m",
+        "Aguas someras, tablas y corrientes suaves"
+      ],
+      [
+        "Yo-Zuri Pins Minnow",
+        "Flotante o Sinking / Plástico ABS",
+        "5, 7 y 9 cm",
+        "0,3 m – 0,9 m",
+        "Lances largos con viento y depredadores costeros"
+      ],
+      [
+        "Duo Spearhead Ryuki",
+        "Hundido pesado (Heavy Sinking) / ABS",
+        "4,5, 5, 6 y 7 cm",
+        "0,4 m – 1,5 m",
+        "Corrientes fuertes de río y jerking rápido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rapala CountDown",
+      "badge": "🏆 Mejor Calidad-Precio",
+      "bestFor": "Explorar distintas capas de profundidad con precisión",
+      "gearType": "Minnow hundido (Sinking) de madera de balsa",
+      "diameterOrWeight": "4 g (CD05) / 8 g (CD07) / 12 g (CD09) / 16 g (CD11)",
+      "capacityOrSpec": "Hundimiento de ~30 cm/s; anzuelos triples VMC Black Nickel",
+      "priceRange": "9–15 € / $",
+      "keySpecs": [
+        "Cuerpo de madera de balsa con lastrado interno equilibrado",
+        "Velocidad de caída predecible de 1 pie (30 cm) por segundo",
+        "Natación rolling suave y natural incluso a baja velocidad",
+        "Probado y ajustado a mano en tanque antes de salir de fábrica"
+      ],
+      "pros": [
+        "Permite pescar en pozas profundas o encima de obstáculos con exactitud",
+        "Mantiene una natación muy orgánica gracias a la balsa",
+        "Gran catálogo de tallas y libreas naturales o llamativas"
+      ],
+      "cons": [
+        "Al ser de balsa, no tiene transferencia de pesos y lanza menos que un ABS moderno",
+        "En ríos de piedra muy afilada, el barniz sufre más que un cuerpo plástico"
+      ],
+      "analysis": "La magia del Rapala CountDown reside en su física sencilla y repetible: desde que toca la superficie, desciende horizontalmente con un ligero balanceo a razón de unos 30 centímetros por segundo. Si sabes que una poza tiene 3 metros de profundidad y hay ramas en el fondo, basta con contar seis segundos (unos 1,8 metros) antes de cerrar el pick-up y empezar a recoger para pasar el señuelo justo por delante de los ojos de la trucha o el black bass. A diferencia de muchos minnows modernos de plástico que caen de cola como una piedra, la flotabilidad natural de la madera de balsa compensa el plomo interno y le otorga una caída viva y un movimiento en recogida lineal que no necesita tirones agresivos para funcionar.",
+      "queryES": "Rapala CountDown senuelo pesca",
+      "queryUS": "Rapala CountDown sinking lure"
+    },
+    {
+      "name": "Rapala Original Floating",
+      "badge": "💡 Imprescindible en Superficie",
+      "bestFor": "Ríos poco profundos, algas altas y amaneceres",
+      "gearType": "Minnow flotante de madera de balsa",
+      "diameterOrWeight": "2 g (F05) / 4 g (F07) / 5 g (F09) / 6 g (F11)",
+      "capacityOrSpec": "Profundidad de natación 0,9 a 1,8 m; sube al detenerlo",
+      "priceRange": "9–14 € / $",
+      "keySpecs": [
+        "Flotabilidad positiva rápida al pausar la recogida",
+        "Nado clásico tipo pececillo herido",
+        "Muy ligero para presentaciones discretas en agua clara",
+        "Anzuelos VMC afilados de fábrica"
+      ],
+      "pros": [
+        "Evita enganches en fondos someros deteniendo la manivela",
+        "Perfecto para dejarlo derivar corriente abajo antes de recoger",
+        "Efectivo con prácticamente cualquier depredador"
+      ],
+      "cons": [
+        "Muy difícil de lanzar con viento en contra en tallas pequeñas",
+        "No alcanza capas medias-profundas en embalses"
+      ],
+      "analysis": "El Rapala Original Floating es el complemento natural del CountDown en cualquier caja. Donde el CountDown brilla para bajar a buscar peces inactivos en pozas o cortados, el Original Floating domina en palmos de agua de menos de un metro sobre praderas de algas. Si notas un roce contra una piedra, basta con parar medio segundo la recogida para que flote y salve el obstáculo.",
+      "queryES": "Rapala Original Floating senuelo",
+      "queryUS": "Rapala Original Floating lure"
+    },
+    {
+      "name": "Yo-Zuri Pins Minnow",
+      "badge": "🚀 Mejor Lance con Viento",
+      "bestFor": "Aguas abiertas, puertos y ríos anchos con brisa",
+      "gearType": "Minnow en plástico ABS con transferencia de peso",
+      "diameterOrWeight": "2 g (50 mm) / 4 g (70 mm) / 7 g (90 mm)",
+      "capacityOrSpec": "Profundidad 0,3 a 0,9 m; acabado holográfico",
+      "priceRange": "10–15 € / $",
+      "keySpecs": [
+        "Sistema de transferencia de peso para lances rectos",
+        "Cuerpo resistente en policarbonato/ABS",
+        "Acabado Prism interno que refleja mucha luz",
+        "Aguanta bien recogidas rápidas en corriente"
+      ],
+      "pros": [
+        "Lanza más lejos y recto que el CountDown en días ventosos",
+        "Muy resistente a golpes contra piedras o dientes",
+        "Excelente tanto en río truchero como para jureles y lubinas en puerto"
+      ],
+      "cons": [
+        "Menor control de profundidad en caída libre que el CountDown",
+        "Natación algo más nerviosa y menos sutil en aguas paradas"
+      ],
+      "analysis": "Si pescas en puertos marinos o embalses azotados por el viento donde el Rapala CountDown de balsa pierde metros por su ligereza aerodinámica, el Yo-Zuri Pins Minnow resuelve el problema. Su cuerpo de ABS con bolas internas estabiliza el vuelo y ofrece destellos holográficos muy atractivos bajo luz solar intensa.",
+      "queryES": "Yo-Zuri Pins Minnow senuelo",
+      "queryUS": "Yo-Zuri Pins Minnow lure"
+    },
+    {
+      "name": "Duo Spearhead Ryuki",
+      "badge": "🌊 Rey de la Corriente Fuerte",
+      "bestFor": "Ríos rápidos, chorreras y pesca de trucha técnica",
+      "gearType": "Minnow Heavy Sinking en plástico ABS",
+      "diameterOrWeight": "4 g (45S) / 4,5 g (50S) / 6,5 g (60S) / 9 g (70S)",
+      "capacityOrSpec": "Perfil plano de caída rápida y respuesta inmediata al twitch",
+      "priceRange": "15–21 € / $",
+      "keySpecs": [
+        "Flancos planos que destellan al dar toques de puntera",
+        "Hundimiento rápido para cruzar corrientes fuertes",
+        "No pierde la verticalidad ni se tumba en chorreras",
+        "Lances muy precisos en talla 50S y 60S"
+      ],
+      "pros": [
+        "No sale escupido a la superficie en corrientes muy rápidas",
+        "Respuesta eléctrica ante el twitching de muñeca",
+        "Lanza como un proyectil pese a medir solo 5 o 6 cm"
+      ],
+      "cons": [
+        "Precio notablemente más alto que el Rapala CountDown",
+        "En aguas paradas y someras requiere recoger rápido para no enrocar"
+      ],
+      "analysis": "El Duo Spearhead Ryuki representa el enfoque japonés moderno frente al clásico finlandés de Rapala. Con un cuerpo plano y mucho más denso, se hunde rápido y aguanta corrientes torrentosas donde el CountDown se desplazaría demasiado. Sin embargo, para recogidas lentas y lineales en pozas tranquilas o lagos, el ritmo pausado del CountDown sigue siendo más fácil de dominar.",
+      "queryES": "Duo Spearhead Ryuki senuelo",
+      "queryUS": "Duo Spearhead Ryuki lure"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona la técnica del conteo (30 cm por segundo)",
+      "level": 2,
+      "paragraphs": [
+        "El nombre CountDown no es marketing: describe exactamente cómo pescar con él. Al lanzar el señuelo y ver que cae al agua, mantén el arco del carrete abierto o deja el hilo sin tensión y empieza a contar en voz baja: 'mil uno, mil dos, mil tres...'. Cada segundo equivale aproximadamente a 30 centímetros (un pie) de descenso vertical.",
+        "Si pescas en un embalse donde localizas peces suspendidos a 2 metros de profundidad, cuenta seis o siete segundos antes de empezar a recoger de forma continua. Si tras cinco lances no tienes picada, prueba con nueve segundos (casi 2,7 metros) hasta dar con la banda exacta donde comen los depredadores."
+      ]
+    },
+    {
+      "heading": "Tabla de tallas del Rapala CountDown: de CD03 a CD11",
+      "level": 2,
+      "paragraphs": [
+        "Elegir la talla correcta del CountDown depende tanto de la especie objetivo como del equipo que lleves. Las tallas pequeñas (CD03 y CD05) requieren cañas ultraligeras o ligeras con hilos finos para lanzarse a una distancia decente."
+      ],
+      "table": {
+        "headers": [
+          "Talla",
+          "Longitud / Peso",
+          "Profundidad de natación",
+          "Especies y caña recomendada"
+        ],
+        "rows": [
+          [
+            "CD03",
+            "3 cm / 4 g",
+            "0,6 m – 0,9 m",
+            "Trucha de arroyo, cacho, perca / Caña UL (1-7 g)"
+          ],
+          [
+            "CD05",
+            "5 cm / 5 g",
+            "0,9 m – 1,8 m",
+            "Trucha común, reo, black bass / Caña L (3-15 g)"
+          ],
+          [
+            "CD07",
+            "7 cm / 8 g",
+            "1,5 m – 2,4 m",
+            "Talla reina: trucha grande, bass, lubina puerto / Caña ML (7-21 g)"
+          ],
+          [
+            "CD09",
+            "9 cm / 12 g",
+            "2,1 m – 3,0 m",
+            "Lucio, lucioperca, lubina, robalo / Caña M (10-30 g)"
+          ],
+          [
+            "CD11",
+            "11 cm / 16 g",
+            "2,7 m – 3,9 m",
+            "Lucio, dorado de río, lubina grande, curricán ligero"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Nudo Rapala o grapa ligera para no matar el nado",
+        "text": "Nunca ates un nudo fijo apretado directamente a la anilla del babero en minnows de balsa pequeños como el CD05 o CD07. Usa un nudo lazo (Nudo Rapala) o una micrograpa redondeada sin quitavueltas pesado para que el señuelo balancee libremente desde el primer giro de manivela."
+      }
+    },
+    {
+      "heading": "Los mejores colores de Rapala CountDown para agua clara y turbia",
+      "level": 2,
+      "paragraphs": [
+        "El catálogo de libreas del CountDown supera la veintena de tonos, pero en la práctica cuatro patrones cubren el 90 % de las situaciones en España y Latinoamérica. En aguas cristalinas de montaña o embalses con mucha presión de pesca, el color TR (Brown Trout), RT (Rainbow Trout) y S (Silver / lomo negro y flanco plateado) imitan a la perfección el pez pasto local.",
+        "Cuando el agua baja tomada por lluvias, en amaneceres nublados o en ríos con fondo oscuro, el clásico GFR (Gold Fluorescent Red) y el FT (Firetiger) marcan la diferencia gracias al contraste del vientre rojo o naranja combinado con destellos dorados y verdes."
+      ]
+    },
+    {
+      "heading": "Línea y equipo recomendado para lanzar señuelos de balsa",
+      "level": 2,
+      "paragraphs": [
+        "La madera de balsa ofrece una natación insuperable, pero al ser ligera penaliza la distancia de lance si montas un hilo demasiado grueso. Para pescar con CD05 y CD07, carga tu carrete talla 2000 o 2500 con un trenzado fino de 0,10 mm a 0,13 mm (o monofilamento de 0,18-0,20 mm) unido a un bajo de fluorocarbono de 0,20 a 0,26 mm.",
+        "Evita las cañas excesivamente rígidas de acción extra-rápida con las tallas pequeñas: una puntera ligeramente progresiva cargará mejor esos 5 a 8 gramos y evitará que desgarres la boca de la trucha al clavar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu primer pack de Rapala CountDown en Amazon",
+    "paragraphs": [
+      "Si quieres cubrir tanto río como embalse sin llenar la caja de señuelos repetidos, empieza con dos unidades en talla CD07 (7 cm y 8 g): una en color natural Silver (S) o Trucha (TR) para días soleados y agua limpia, y otra en Gold Fluorescent Red (GFR) para momentos de poca luz o agua ligeramente turbia.",
+      "Si pescas exclusivamente trucha en ríos estrechos de media montaña, baja a la talla CD05 (5 cm y 5 g), que mantiene una caída manejable en pozas de un metro y medio sin engancharse en exceso en el fondo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto se hunde exactamente el Rapala CountDown por segundo?",
+      "answer": "Se hunde a un ritmo aproximado de 30 centímetros (1 pie) por segundo en agua dulce tranquila con hilo fino. Si utilizas monofilamento grueso o pescas en corriente fuerte, la resistencia del hilo frenará ligeramente la caída."
+    },
+    {
+      "question": "¿Cuál es la talla más polivalente del Rapala CountDown?",
+      "answer": "La talla CD07 (7 cm y 8 gramos) es la más versátil de la serie. Se lanza con comodidad en cañas ligeras y medias (5-21 g), profundiza entre 1,5 y 2,4 metros y resulta irresistible para truchas grandes, black bass, luciopercas y lubinas de puerto."
+    },
+    {
+      "question": "¿Sirve el Rapala CountDown para pescar en el mar?",
+      "answer": "Sí, especialmente en puertos, rías y desembocaduras tranquilas buscando lubina, robalo, baila o jurel con las tallas CD07, CD09 y CD11. Eso sí, endulza los anzuelos triples VMC con agua dulce tras cada salida para evitar que se oxiden."
+    },
+    {
+      "question": "¿Es mejor atar el Rapala CountDown con nudo o con grapa?",
+      "answer": "Ambas opciones son buenas si se hacen bien: usa un nudo lazo (Nudo Rapala) si atas directo el fluorocarbono, o una micrograpa ligera sin quitavueltas. Evita nudos corredizos apretados a la anilla porque bloquean el movimiento de vaivén del minnow."
+    }
+  ],
+  "relatedSlugs": [
+    "que-color-senuelo-elegir-agua-clara-turbia-luz",
+    "tecnica-walk-the-dog-paseantes-superficie",
+    "jerking-twitching-minnows-como-dar-vida-senuelo",
+    "como-pescar-calamares-sepia-eging-paso-a-paso"
+  ]
+}

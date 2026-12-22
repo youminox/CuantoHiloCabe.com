@@ -1,0 +1,265 @@
+{
+  "id": 149,
+  "slug": "lowrance-eagle-hook-reveal-sonda-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "detectores-de-peces-y-sondas",
+  "title": "Lowrance Eagle y HOOK Reveal (4x / 5 / 7): análisis FishReveal",
+  "metaDescription": "Evaluamos la interfaz intuitiva y tecnología FishReveal de Lowrance Eagle y HOOK Reveal para kayak y bote: autoajuste de sonda y cartas C-MAP.",
+  "primaryKeyword": "lowrance eagle hook reveal analisis",
+  "secondaryKeywords": [
+    "sonda pesca gps chirp",
+    "detector peces orilla kayak",
+    "transductor batimetria",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Lowrance Eagle 5 SplitShot",
+    "Lowrance HOOK Reveal 5",
+    "Garmin Striker Vivid 5cv",
+    "Humminbird Helix 5"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Sonda GPS + Transductor SplitShot / TripleShot",
+    "diameterOrSize": "Pantallas 4.3\", 5\" y 7\" IPS",
+    "capacityOrAction": "CHIRP + DownScan + FishReveal",
+    "environment": "Embalse, kayak y costa",
+    "modality": "Vertical, curricán y spinning desde embarcación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "10 min de lectura",
+  "wordCount": 2066,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La gama Lowrance Eagle (sucesora directa de HOOK Reveal) destaca en pesca desde kayak y embarcación ligera por su pantalla IPS legible con gafas polarizadas, el autoajuste continuo de ganancia y la tecnología FishReveal, que superpone los arcos de CHIRP tradicional sobre la imagen fotográfica de DownScan para distinguir peces pegados a ramas o rocas sin perder detalle.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Lowrance Eagle y HOOK Reveal frente a sus rivales directos de 5 pulgadas",
+    "headers": [
+      "Modelo",
+      "Pantalla y Resolución",
+      "Tecnología de Sonda",
+      "Cartografía y GPS",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "Lowrance Eagle 5 SplitShot",
+        "5\" IPS (800x480)",
+        "CHIRP + DownScan + FishReveal",
+        "GPS + Genesis Live + C-MAP opcional",
+        "Kayak, pato y bote ligero"
+      ],
+      [
+        "Lowrance HOOK Reveal 5",
+        "5\" SolarMAX (800x480)",
+        "CHIRP + DownScan + FishReveal",
+        "GPS + Genesis Live + microSD",
+        "Embalse y costa con presupuesto ajustado"
+      ],
+      [
+        "Garmin Striker Vivid 5cv",
+        "5\" WVGA (800x480)",
+        "CHIRP + ClearVü (sin FishReveal)",
+        "GPS waypoints + Quickdraw Contours",
+        "Mapeo rápido sin cartas comerciales"
+      ],
+      [
+        "Humminbird Helix 5 CHIRP",
+        "5\" TFT (800x480)",
+        "Dual Spectrum CHIRP + Down Imaging",
+        "GPS + AutoChart Live + microSD",
+        "Vertical de precisión en embalses"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lowrance Eagle 5 SplitShot",
+      "badge": "🏆 Sucesor Mejorado",
+      "bestFor": "Pescadores de kayak y barco pequeño que buscan pantalla IPS y conector twist-lock",
+      "gearType": "Sonda GPS Plotter 5 pulgadas",
+      "diameterOrWeight": "5\" IPS / Consumo ~0.55 A",
+      "capacityOrSpec": "Transductor SplitShot HD + FishReveal",
+      "priceRange": "340–420 € / $",
+      "keySpecs": [
+        "Pantalla IPS con visión total desde ángulos laterales y con polarizadas",
+        "Nuevo conector de bloqueo por giro (twist-lock) mucho más fiable",
+        "Transductor SplitShot HD con mejor separación de blancos",
+        "Mapeo en tiempo real Genesis Live en tarjeta microSD"
+      ],
+      "pros": [
+        "No oscurece la pantalla al mirarla de lado con gafas polarizadas",
+        "Autoajuste de sonda rápido y preciso al cambiar de profundidad",
+        "FishReveal facilita identificar depredadores pegados a árboles sumergidos"
+      ],
+      "cons": [
+        "La versión SplitShot no incluye barrido lateral SideScan (requiere TripleShot)",
+        "Los mapas detallados C-MAP se compran aparte"
+      ],
+      "analysis": "Lowrance Eagle representa el relevo generacional de la exitosa serie HOOK Reveal, corrigiendo sus dos puntos más criticados: el conector de pines algo delicado y los ángulos de visión limitados del panel antiguo. La nueva pantalla IPS del Eagle 5 se ve nítida incluso bajo sol directo de mediodía en kayak, permitiendo leer el fondo con gafas polarizadas sin inclinar la cabeza. Además, el transductor SplitShot HD afina la definición de arcos y estructuras en FishReveal: ves el árbol sumergido con nitidez fotográfica y los peces resaltados en color vivo justo entre las ramas. Con el nuevo conector twist-lock, montar y desmontar el equipo al llegar a la rampa es rápido y seguro frente a salpicaduras.",
+      "queryES": "lowrance eagle 5 splitshot sonda pesca",
+      "queryUS": "lowrance eagle 5 splitshot hd fish finder"
+    },
+    {
+      "name": "Lowrance HOOK Reveal 5",
+      "badge": "💰 Mejor Oferta en Stock",
+      "bestFor": "Quienes encuentran liquidaciones por debajo del precio del Eagle manteniendo FishReveal",
+      "gearType": "Sonda GPS Plotter 5 pulgadas",
+      "diameterOrWeight": "5\" SolarMAX / 800x480 px",
+      "capacityOrSpec": "SplitShot o TripleShot + Genesis Live",
+      "priceRange": "270–350 € / $",
+      "keySpecs": [
+        "Tecnología FishReveal integrada de serie",
+        "Sonda de ajuste automático para principiantes y uso ágil",
+        "Compatible con transductores 83/200 HDI y SplitShot",
+        "Ranura microSD para mapas C-MAP y grabaciones batimétricas"
+      ],
+      "pros": [
+        "Relación prestaciones-precio imbatible si se consigue en oferta",
+        "Interfaz de botones muy intuitiva incluso con manos mojadas",
+        "Consumo eléctrico moderado apto para baterías de litio de 7–10 Ah"
+      ],
+      "cons": [
+        "El conector de empuje requiere cuidado al encajar los pines",
+        "Ángulo de visión vertical algo más limitado que el panel IPS del Eagle"
+      ],
+      "analysis": "Aunque Lowrance Eagle ya ocupa el catálogo principal, el HOOK Reveal 5 sigue siendo una compra muy inteligente cuando aparece con descuento en Amazon. Comparte el mismo corazón práctico: un menú simplificado con acceso directo a paletas de alto contraste, autoajuste fiable para no perder tiempo tocando la ganancia y el célebre modo FishReveal. En embalses con mucha estructura de encinas sumergidas o cortados de pizarra, poder ver la textura real del fondo junto a los arcos de lucioperca o black bass evita falsas lecturas. Su versión 4x es aún más económica, aunque carece de ranura para cartografía, por lo que el salto al modelo de 5 pulgadas con plotter completo merece mucho la pena.",
+      "queryES": "lowrance hook reveal 5 splitshot sonda",
+      "queryUS": "lowrance hook reveal 5 splitshot fishfinder"
+    },
+    {
+      "name": "Garmin Striker Vivid 5cv",
+      "badge": "🗺️ Mejor Mapeo Sin Cartas",
+      "bestFor": "Pescadores de embalse que priorizan dibujar sus propias curvas batimétricas",
+      "gearType": "Sonda GPS 5 pulgadas (sin plotter de cartas)",
+      "diameterOrWeight": "5\" WVGA / 800x480 px",
+      "capacityOrSpec": "Transductor GT20-TM + Quickdraw Contours",
+      "priceRange": "290–360 € / $",
+      "keySpecs": [
+        "7 paletas de colores vívidos de alto contraste",
+        "Software Quickdraw Contours integrado en memoria interna",
+        "Transductor GT20-TM con CHIRP tradicional y ClearVü",
+        "GPS de alta sensibilidad para marcar waypoints y velocidad"
+      ],
+      "pros": [
+        "No requiere comprar tarjeta microSD ni mapas para guardar batimetrías",
+        "Definición de ClearVü muy limpia en fondos duros",
+        "Construcción robusta y soporte orientable incluido"
+      ],
+      "cons": [
+        "No admite tarjetas microSD ni cartas náuticas C-MAP o Navionics",
+        "Carece de función equivalente a FishReveal (muestra CHIRP y ClearVü en ventanas separadas)"
+      ],
+      "analysis": "El Garmin Striker Vivid 5cv es el competidor más directo del Lowrance Eagle 5 en el segmento medio. Su gran baza es la simplicidad total en el apartado cartográfico: guarda hasta 2 millones de acres de curvas de nivel con intervalos de 30 centímetros directamente en su memoria interna mediante Quickdraw Contours, sin depender de tarjetas ni descargas previas. Sin embargo, al no disponer de FishReveal, obliga a dividir la pantalla de 5 pulgadas en dos ventanas (CHIRP tradicional a un lado y ClearVü al otro) para interpretar si una mancha junto a una piedra es un pez o una rama, algo que en una pantalla de 5 pulgadas reduce el tamaño de lectura frente al enfoque unificado de Lowrance.",
+      "queryES": "garmin striker vivid 5cv sonda gt20",
+      "queryUS": "garmin striker vivid 5cv gt20 transducer"
+    },
+    {
+      "name": "Humminbird Helix 5",
+      "badge": "🎯 Máxima Definición CHIRP",
+      "bestFor": "Especialistas en pesca vertical que buscan separación milimétrica de blancos",
+      "gearType": "Sonda GPS Plotter 5 pulgadas",
+      "diameterOrWeight": "5\" TFT / 800x480 px",
+      "capacityOrSpec": "Dual Spectrum CHIRP + AutoChart Live",
+      "priceRange": "360–450 € / $",
+      "keySpecs": [
+        "Sonda Dual Spectrum CHIRP con modo ancho y estrecho",
+        "8 horas de grabación interna AutoChart Live sin tarjeta",
+        "Ranura microSD compatible con LakeMaster y Navionics",
+        "Brillo de pantalla elevado para navegación rápida"
+      ],
+      "pros": [
+        "Capacidad sobresaliente para ver el señuelo vertical y la respuesta del pez",
+        "Muy estable a velocidades de desplazamiento medias",
+        "Permite ajustar haces estrechos para aislar peces pegados al fondo"
+      ],
+      "cons": [
+        "Menús algo más densos para usuarios novatos",
+        "Sin pantalla IPS en las versiones básicas de 5 pulgadas"
+      ],
+      "analysis": "El Humminbird Helix 5 CHIRP es la alternativa preferida de quienes pescan en vertical con jigging o drop shot en grandes embalses profundos. Su tecnología Dual Spectrum CHIRP permite alternar entre un haz amplio para cubrir más agua y un haz estrecho muy preciso para colocar el vinilo justo sobre la cabeza de un lucio o lucioperca. Aunque su interfaz exige algo más de aprendizaje que la de Lowrance Eagle y no ofrece la fusión visual de FishReveal en pantalla única en todas sus variantes básicas, compensa con una nitidez extraordinaria en los arcos tradicionales y con AutoChart Live integrado para mapear zonas nuevas desde el primer minuto.",
+      "queryES": "humminbird helix 5 chirp gps sonda",
+      "queryUS": "humminbird helix 5 chirp gps g3"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué aporta realmente FishReveal frente al DownScan clásico",
+      "level": 2,
+      "paragraphs": [
+        "El principal problema del DownScan tradicional (o ClearVü/Down Imaging) es que dibuja el fondo y las estructuras con un nivel de detalle casi fotográfico, pero los peces aparecen como pequeños puntos diminutos difíciles de distinguir del ruido o del follaje sumergido. Por el contrario, el sonar CHIRP clásico muestra arcos grandes y fáciles de ver, pero convierte las ramas y piedras en manchas borrosas.",
+        "FishReveal resuelve ese dilema fusionando ambas capas en una sola vista: toma el fondo limpio y definido del DownScan en tonos oscuros o sepia y superpone encima únicamente los retornos de peces detectados por el CHIRP en colores brillantes. En pantallas compactas de 4.3 o 5 pulgadas, evitar dividir la pantalla en dos mitades multiplica la comodidad de lectura."
+      ],
+      "callout": {
+        "label": "Ajuste clave en pantalla",
+        "text": "Si pescas en aguas con mucha suspensión de algas o plancton, baja ligeramente la sensibilidad del color en el menú de FishReveal (entre -2 y -4) para que solo brillen los arcos de peces reales y no las partículas flotantes."
+      }
+    },
+    {
+      "heading": "Diferencias entre tamaños 4x, 5 y 7 pulgadas y transductores",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre 4x, 5 o 7 pulgadas depende del espacio disponible en tu kayak o consola y de si necesitas cartografía. La serie 4x (4.3 pulgadas en orientación vertical) es ultraligera y cabe en cualquier pato o kayak pequeño, pero en HOOK Reveal 4x no incluye plotter ni ranura microSD; además, en Lowrance Eagle el salto empieza en el Eagle 4x (solo sonar básico) frente a los Eagle 5, 7 y 9.",
+        "El tamaño de 5 pulgadas es el punto dulce para kayak y barcas de hasta 4 metros: consume poca batería (alrededor de 0.55 A), permite usar pantalla dividida ocasionalmente y admite tarjetas microSD para Genesis Live. Si pescas desde embarcación de consola o quieres usar el transductor TripleShot con barrido lateral (SideScan), el modelo de 7 pulgadas es prácticamente obligatorio para distinguir detalles laterales a 20 o 30 metros a cada banda."
+      ],
+      "bullets": [
+        "Transductor Bullet (4x): solo sonar 2D tradicional de haz ancho, sin DownScan ni FishReveal.",
+        "Transductor SplitShot (5 y 7): incluye CHIRP 2D + DownScan Imaging + FishReveal. El más equilibrado para la mayoría.",
+        "Transductor TripleShot (7 y 9): añade SideScan (barrido lateral) para peinar grandes planicies y orillas."
+      ]
+    },
+    {
+      "heading": "Autoajuste de sonda y mapeo batimétrico Genesis Live",
+      "level": 2,
+      "paragraphs": [
+        "Muchos pescadores abandonan funciones avanzadas porque no quieren pasarse la mañana tocando menús de ganancia, ping o rechazo de ruido. Tanto HOOK Reveal como Lowrance Eagle incorporan un algoritmo de autoajuste continuo que recalibra la sensibilidad cada vez que pasas de una playa somera de 2 metros a un cortado de 25 metros.",
+        "Por su parte, Genesis Live permite crear tus propios mapas de curvas de nivel cada 30 cm mientras navegas, grabándolos en una tarjeta microSD (hasta 32 GB en FAT32). Esto resulta decisivo en embalses de España o presas de Latinoamérica cuyo nivel varía varios metros entre invierno y verano, donde las cartas comerciales antiguas quedan desfasadas."
+      ]
+    },
+    {
+      "heading": "Autonomía, batería recomendada e instalación en kayak",
+      "level": 2,
+      "paragraphs": [
+        "Para alimentar una Lowrance Eagle 5 o HOOK Reveal 5 durante una jornada completa de 8 a 10 horas basta con una batería LiFePO4 de 12V y 9 o 10 Ah, que pesa apenas 1.1 kg y cabe en un tambucho estanco. Las pantallas de 7 pulgadas rondan un consumo de 0.85 a 1.0 A, por lo que conviene subir a 15–18 Ah si planeas salidas largas.",
+        "En kayak, el transductor SplitShot se puede montar mediante brazo lateral abatible (tipo Railblaza o Scotty) o en el hueco de autovaciado inferior si tu casco dispone de alojamiento específico. Evita pegarlo dentro del casco con silicona si quieres aprovechar el DownScan en alta frecuencia, ya que la pérdida de señal a través del polietileno reduce notablemente la nitidez de FishReveal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre Lowrance Eagle y HOOK Reveal antes de comprar",
+    "paragraphs": [
+      "Si el presupuesto lo permite, da prioridad al Lowrance Eagle 5 SplitShot frente al HOOK Reveal 5 antiguo. La diferencia de precio suele rondar los 40 a 70 euros, pero obtienes una pantalla IPS que no se oscurece con gafas polarizadas y un conector twist-lock mucho más resistente a vibraciones y humedad marina.",
+      "Reserva la compra del HOOK Reveal únicamente si encuentras una oferta clara de liquidación en versión de 5 o 7 pulgadas con transductor SplitShot o TripleShot. En cambio, evita los modelos 4x si deseas grabar mapas batimétricos de tus embalses o marcar rutas complejas, ya que la ausencia de ranura microSD te limitará en cuanto quieras guardar tus propias curvas de profundidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre Lowrance Eagle y HOOK Reveal?",
+      "answer": "Lowrance Eagle es la evolución directa de HOOK Reveal. Añade pantallas IPS visibles desde cualquier ángulo incluso con gafas polarizadas, un conector twist-lock más robusto para los cables y transductores HD mejorados (SplitShot HD y TripleShot HD) manteniendo la interfaz sencilla y FishReveal."
+    },
+    {
+      "question": "¿Merece la pena el modelo 4x o es mejor ir directamente al 5?",
+      "answer": "Para la gran mayoría de pescadores es mucho mejor ir al modelo de 5 pulgadas. Las versiones 4x utilizan el transductor Bullet básico (sin DownScan ni FishReveal) y no admiten tarjeta microSD para grabar batimetrías con Genesis Live."
+    },
+    {
+      "question": "¿Necesito comprar mapas C-MAP obligatoriamente para usar el GPS?",
+      "answer": "No es obligatorio. De serie incluye un mapa base mundial suficiente para marcar waypoints y rutas. Además, insertando una tarjeta microSD vacía puedes activar Genesis Live gratis para ir dibujando tus propios mapas de profundidad en tiempo real mientras navegas."
+    },
+    {
+      "question": "¿Sirve el Lowrance Eagle 5 SplitShot para pescar en el mar desde kayak?",
+      "answer": "Sí, cuenta con certificación IPX7 frente a salpicaduras e inmersión accidental y trabaja sin problemas hasta los 80–120 metros en agua salada en modo CHIRP 2D (200 kHz / High CHIRP), más que suficiente para pesca costera, curri ligero y jigging desde kayak."
+    }
+  ],
+  "relatedSlugs": [
+    "como-interpretar-sonda-pesca-arcos-fondo-termoclina",
+    "que-es-tecnologia-chirp-clearvu-down-side-imaging",
+    "frecuencias-sonda-pesca-50-77-200-455-800-khz",
+    "que-hilo-cana-usar-para-lanzar-sonda-deeper-garmin"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": 220,
+  "slug": "como-limpiar-cuidar-transductor-sonda-agua-salada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "detectores-de-peces-y-sondas",
+  "title": "Cómo limpiar y proteger el transductor y contactos de tu sonda",
+  "metaDescription": "Prevén corrosión verde en los pines eléctricos, elimina incrustaciones sin rayar la cara acústica y cuida la batería de sondas lanzables en invierno.",
+  "primaryKeyword": "como limpiar y cuidar transductor sonda pesca",
+  "secondaryKeywords": [
+    "sonda pesca gps chirp",
+    "detector peces orilla kayak",
+    "transductor batimetria",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Striker Vivid 4cv",
+    "Deeper Flexible Arm Mount 2.0"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Mantenimiento de sondas y transductores",
+    "diameterOrSize": "Pines de alimentación, cara acústica y juntas",
+    "capacityOrAction": "Prevención de sulfatación y pérdida de señal",
+    "environment": "Mar y agua dulce",
+    "modality": "Kayak, pato, orilla y embarcación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1351,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar y proteger el transductor y los contactos de tu sonda tras pescar en agua salada, aclara el transductor y la pantalla cerrada con agua dulce tibia sin presión, limpia la cara acústica únicamente con jabón neutro y microfibra suave, y protege los pines eléctricos secos aplicando una fina capa de grasa dieléctrica de silicona para evitar la corrosión verde y falsos apagados.",
+  "products": [
+    {
+      "name": "Garmin Striker Vivid 4cv (con transductor GT20-TM)",
+      "badge": "📡 Sonda Compacta más Popular en Kayak",
+      "bestFor": "Kayak, pato y barca ligera en mar y pantano",
+      "gearType": "Sonda GPS CHIRP + ClearVü de 4 pulgadas",
+      "diameterOrWeight": "Transductor GT20-TM (77/200 kHz + 455/800 kHz)",
+      "capacityOrSpec": "Resistencia al agua IPX7 y conectores traseros de pines",
+      "priceRange": "180–230 € / $",
+      "keySpecs": [
+        "Resistencia IPX7 frente a salpicaduras y lluvia intensa",
+        "Transductor GT20-TM de doble haz CHIRP y ClearVü",
+        "Conectores traseros desmontables para guardar la pantalla en casa",
+        "GPS de alta sensibilidad integrado para marcar pesqueros"
+      ],
+      "pros": [
+        "Muy fácil de desmontar para aclarar pines y guardar en seco",
+        "Lectura limpia del fondo con bajo consumo eléctrico",
+        "Gran catálogo de recambios, tapas y soportes compatibles"
+      ],
+      "cons": [
+        "Los pines traseros quedan expuestos al retirar la pantalla si no se tapan",
+        "No incluye tapa rígida protectora de serie en todos los packs"
+      ],
+      "analysis": "La Garmin Striker Vivid 4cv es la sonda más extendida entre pescadores de kayak y embarcación neumática, pero también la que más sufre si se descuidan sus conectores traseros. Al ser una unidad desmontable que se quita al terminar cada salida, los cuatro pines de corriente y transductor quedan al aire mientras vuelves a casa o lavas el kayak. Proteger esos conectores con tapones de goma y aplicar grasa dieléctrica cada pocas salidas marca la diferencia entre una sonda que dura ocho años y otra que empieza a reiniciarse sola por sulfatación en la segunda temporada.",
+      "queryES": "Garmin Striker Vivid 4cv sonda pesca",
+      "queryUS": "Garmin Striker Vivid 4cv fishfinder"
+    },
+    {
+      "name": "Permatex / Super Lube Grasa Dieléctrica de Silicona",
+      "badge": "🛡️ Mejor Protector para Pines Eléctricos",
+      "bestFor": "Conectores de sondas, baterías 12V y enchufes de kayak",
+      "gearType": "Grasa aislante dieléctrica resistente al agua salada",
+      "diameterOrWeight": "Tubo de 85 g",
+      "capacityOrSpec": "Rango térmico -40 °C a 200 °C, segura en plásticos y gomas",
+      "priceRange": "10–15 € / $",
+      "keySpecs": [
+        "Sella la humedad y bloquea la oxidación verde (cardenillo)",
+        "No degrada juntas tóricas ni carcasas de goma",
+        "No es conductora, evitando cortocircuitos entre pines cercanos",
+        "Un solo tubo dura varios años de mantenimiento"
+      ],
+      "pros": [
+        "Detiene por completo la corrosión en pines de Garmin y Lowrance",
+        "Facilita conectar y desconectar los enchufes sin forzar",
+        "Sirve también para los bornes de la batería de 12V"
+      ],
+      "cons": [
+        "Atrae polvo si aplicas demasiada cantidad fuera del conector",
+        "Debe reaplicarse si limpias los pines con spray limpiacontactos"
+      ],
+      "analysis": "La grasa dieléctrica es el seguro de vida más barato para cualquier sonda marina. Aunque muchas personas confunden su función y creen que conduce la electricidad, en realidad es un aislante que sella el hueco microscópico alrededor de los pines metálicos una vez que el enchufe hace contacto. De ese modo, la brisa marina y las gotas de agua salada no pueden penetrar dentro del conector ni generar ese polvillo verde que termina partiendo los pines dentro de la pantalla.",
+      "queryES": "grasa dielectrica silicona conectores marinos",
+      "queryUS": "Permatex dielectric grease marine connectors"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Limpieza de la cara acústica del transductor sin perder señal",
+      "level": 2,
+      "paragraphs": [
+        "La cara inferior del transductor (la superficie plana por donde emite y recibe los pulsos ultrasónicos) es extremadamente sensible a los arañazos profundos y a las capas de suciedad. En el mar, las microalgas, la grasa solar o los pequeños escaramujos que se adhieren dispersan las ondas acústicas, generando interferencias en pantalla y lecturas erráticas de profundidad.",
+        "Después de cada salida en agua salada, aclara el transductor con agua dulce tibia sin usar mangueras a presión. Para eliminar restos pegados, utiliza únicamente una esponja suave o paño de microfibra con unas gotas de jabón lavavajillas neutro. Nunca uses estropajos verdes, lijas, acetona ni disolventes químicos, porque vuelven opaco el epoxi acústico y reducen el alcance de los haces de 455 y 800 kHz."
+      ],
+      "bullets": [
+        "Si hay calcificaciones o pequeños crustáceos secos, empapa un paño con vinagre blanco diluido al 50% en agua durante 10 minutos para ablandarlos antes de retirar con una espátula de plástico.",
+        "En barcos amarrados todo el año, aplica únicamente pintura antifouling específica a base de agua para transductores (sin óxido de cobre ni disolventes)."
+      ]
+    },
+    {
+      "heading": "Cómo prevenir la corrosión verde en los pines y enchufes",
+      "level": 2,
+      "paragraphs": [
+        "El 80% de las averías de sondas en kayak no ocurren por rotura de la pantalla, sino por sulfatación en los conectores traseros. Cuando desconectas los cables con las manos húmedas de salitre, esa gota queda atrapada en la base de los pines de latón o cobre chapado en oro. Con el paso de las semanas aparece una costra verde azulada (cardenillo) que impide el paso de corriente o rompe la patilla al volver a enchufar.",
+        "El protocolo correcto consiste en secar los conectores con aire o papel absorbente antes de guardarlos, revisar visualmente los agujeros del cable y aplicar una gota mínima de grasa dieléctrica en los pines una vez al mes. Si ya ves óxido verde incipiente, rocía un limpiacontactos eléctrico de residuo cero (nunca aceite multiusos), limpia suavemente con un cepillo interdental seco y vuelve a proteger con grasa dieléctrica."
+      ],
+      "table": {
+        "headers": [
+          "Zona de la sonda",
+          "Limpieza recomendada",
+          "Producto seguro",
+          "Lo que debes evitar"
+        ],
+        "rows": [
+          [
+            "Pantalla LCD",
+            "Paño microfibra húmedo tras aclarar sal",
+            "Agua destilada o limpiagafas sin alcohol",
+            "Limpiacristales con amoníaco y papel seco"
+          ],
+          [
+            "Cara del transductor",
+            "Esponja suave y jabón neutro",
+            "Agua tibia + lavavajillas suave",
+            "Estropajos, acetona o hidrolimpiadora"
+          ],
+          [
+            "Pines eléctricos",
+            "Secado total + protección mensual",
+            "Limpiacontactos seco + grasa dieléctrica",
+            "WD-40 clásico o dejar humedad salina"
+          ],
+          [
+            "Junta batería / Deeper",
+            "Limpiar rosca y comprobar goma",
+            "Grasa de silicona ligera en junta tórica",
+            "Cerrar con arena atrapada en la rosca"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cuidado del cableado y juntas en sondas lanzables Deeper",
+      "level": 2,
+      "paragraphs": [
+        "En sondas tradicionales, nunca dobles el cable del transductor en ángulos cerrados de 90 grados ni lo pises con el carro del kayak: los finos hilos internos apantallados se parten bajo la funda sin dejar marca exterior, provocando cortes aleatorios de señal. Recoge el cable haciendo bucles amplios de unos 15 a 20 centímetros.",
+        "Si utilizas una sonda esférica lanzable como las Deeper, la zona crítica es la junta tórica naranja o negra de la tapa roscada. Tras pescar en mar o aguas turbias, limpia la rosca con un pincel suave para retirar granos de arena. Un solo grano de sílice atrapado al cerrar la tapa basta para que entre agua en el siguiente lance."
+      ],
+      "callout": {
+        "label": "Almacenamiento invernal de baterías y sondas",
+        "text": "Si vas a dejar la sonda parada más de dos meses en invierno, no guardes la batería de litio (ni tu Deeper) al 0% ni al 100%. Déjala cargada alrededor del 50–60% en un lugar fresco y seco, y recárgalas brevemente cada 3 meses para evitar que las celdas entren en descarga profunda irreversible."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo lavar la pantalla de mi sonda Garmin o Lowrance bajo el grifo?",
+      "answer": "Aunque la mayoría de sondas modernas tienen certificación IPX7, no es recomendable meterlas directamente bajo el chorro del grifo con los conectores traseros descubiertos. Lo más seguro es pasar una bayeta de microfibra humedecida en agua dulce sobre la pantalla y los botones, y secar después."
+    },
+    {
+      "question": "¿Cómo quito la cal o manchas blancas de sal seca en la pantalla?",
+      "answer": "Empapa un paño de microfibra limpio en una mezcla al 50% de agua destilada y vinagre blanco. Pásalo suavemente sin apretar para disolver las sales minerales y aclara enseguida con otro paño humedecido solo en agua destilada. Nunca frotes la sal seca con papel de cocina porque rayarás el filtro antirreflejos."
+    },
+    {
+      "question": "¿Por qué no debo usar limpiacristales doméstico en la pantalla de la sonda?",
+      "answer": "Muchos limpiacristales contienen alcohol o amoníaco, compuestos que atacan y levantan la fina película antirreflejos que traen las pantallas marinas para verse bajo el sol directo."
+    },
+    {
+      "question": "¿Qué hago si ya tengo un pin verde y oxidado en el conector?",
+      "answer": "Aplica un spray limpiador de contactos electrónicos de secado rápido y frota con mucha delicadeza usando un bastoncillo o cepillo interdental para retirar la costra verde. Si el pin está debilitado o doblado, no lo fuerces; revisa si necesitas sustituir el cable de alimentación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sondas-detectores-peces-orilla-kayak-barco",
+    "garmin-striker-vivid-4cv-5cv-sonda-analisis",
+    "mejores-sondas-pesca-portatiles-lanzables-movil",
+    "mejores-sondas-pesca-gps-chirp-kayak-barco"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": 86,
+  "slug": "freno-delantero-vs-freno-trasero-carrete-spinning",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-de-pesca",
+  "title": "Freno delantero vs freno trasero en spinning: ventajas y límites",
+  "metaDescription": "Por qué el freno delantero ofrece discos más grandes, mejor disipación térmica y menos peso, y en qué modalidades sigue siendo práctico el freno trasero.",
+  "primaryKeyword": "freno delantero vs freno trasero carrete pesca",
+  "secondaryKeywords": [
+    "carrete spinning surfcasting",
+    "capacidad hilo bobina",
+    "freno agua salada",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Shimano Catana FE",
+    "Shimano Sahara RD"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Carrete spinning FD vs RD",
+    "diameterOrSize": "Tallas 1000 a 5000",
+    "capacityOrAction": "Freno 4–11 kg (discos carbono/fieltro)",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning, boloñesa, inglesa y feeder"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1649,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El freno delantero (FD) aloja discos de mayor diámetro dentro de la bobina, lo que aporta una salida de hilo más progresiva, mejor disipación del calor en carreras largas, menor peso total y mejor sellado frente al agua salada. El freno trasero (RD) añade peso en la culata, pero permite ajustar la tensión con una mano sin acercar los dedos al sedal en combates con línea fina.",
+  "products": [
+    {
+      "name": "Shimano Catana FE",
+      "badge": "🏆 Referencia Freno Delantero",
+      "bestFor": "Spinning ligero y medio en río, embalse y costa",
+      "gearType": "Carrete spinning freno delantero (FD)",
+      "diameterOrWeight": "260 g (talla 2500) / Ratio 5.0:1",
+      "capacityOrSpec": "0,25 mm / 160 m · Freno máx. 4 kg",
+      "priceRange": "42–58 € / $",
+      "keySpecs": [
+        "Bobina AR-C de aluminio forjado en frío",
+        "Freno delantero progresivo con discos de fieltro engrasado",
+        "3+1 rodamientos de acero inoxidable",
+        "Cuerpo G-Free que acerca el centro de gravedad a la mano"
+      ],
+      "pros": [
+        "Salida de línea muy suave con trenzados PE #0.8–#1.2",
+        "Fácil desmontaje de la bobina para enjuagar tras pescar en mar",
+        "Excelente relación ligereza-rigidez en jornadas largas de lance"
+      ],
+      "cons": [
+        "No incluye bobina de repuesto en la mayoría de versiones",
+        "Los 4 kg de freno se quedan cortos para grandes palometones o siluros"
+      ],
+      "analysis": "El Shimano Catana FE ejemplifica por qué el freno delantero domina el spinning moderno. Al prescindir del eje largo y de los paquetes de discos en la parte trasera del cuerpo, mantiene un peso contenido de 260 g en talla 2500 y equilibra cañas de 2,10 a 2,40 m sin cabeceos. Su bobina AR-C aloja 160 m de monofilamento del 0,25 mm o cerca de 200 m de trenzado de 0,14 mm sobre una cama fina de nylon, ofreciendo una entrega de freno uniforme cuando una lubina o un black bass arranca cerca de las piedras.",
+      "queryES": "Shimano Catana FE carrete spinning",
+      "queryUS": "Shimano Catana FE spinning reel"
+    },
+    {
+      "name": "Shimano Sahara RD",
+      "badge": "⚙️ Mejor Freno Trasero",
+      "bestFor": "Pesca inglesa, boloñesa, feeder ligero y trucha con sedal fino",
+      "gearType": "Carrete spinning freno trasero (RD)",
+      "diameterOrWeight": "275 g (talla 2500) / Ratio 5.2:1",
+      "capacityOrSpec": "0,25 mm / 160 m · Freno máx. 2,5 kg",
+      "priceRange": "55–75 € / $",
+      "keySpecs": [
+        "Doble sistema: dial trasero + palanca Fightin' Drag",
+        "Cambio rápido de bobina mediante botón central",
+        "Engranaje Hagane forjado en frío",
+        "Manivela sencilla o doble según versión"
+      ],
+      "pros": [
+        "Permite aflojar o endurecer el freno al instante sin soltar la vista del puntero",
+        "Intercambio de bobinas en segundos al cambiar de grosor de hilo",
+        "Ideal para bajos de fluorocarbono de 0,12 a 0,16 mm"
+      ],
+      "cons": [
+        "Potencia máxima de freno limitada (2,5 kg frente a los 9 kg del Sahara FJ delantero)",
+        "Más puntos de entrada para salitre y arena en la zona trasera"
+      ],
+      "analysis": "El Shimano Sahara RD demuestra dónde sigue brillando el freno trasero: modalidades de agua dulce con flotador, boloñesa o feeder donde pescas con hilos delgados y necesitas microajustes continuos. Su palanca Fightin' Drag situada delante del dial trasero permite pasar de un ajuste suave a otro más firme con un toque del índice durante la clavada o al acercar un barbo o una carpa a la sacadera. Además, el botón superior libera la bobina en un segundo sin desenroscar nada, facilitando alternar entre un 0,16 mm y un 0,20 mm.",
+      "queryES": "Shimano Sahara RD carrete freno trasero",
+      "queryUS": "Shimano Sahara rear drag spinning reel"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Arquitectura mecánica: dónde van los discos y cómo afecta al eje",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre un carrete de freno delantero (FD, Front Drag) y uno de freno trasero (RD, Rear Drag) no es solo estética ni de comodidad al girar la perilla. En un modelo de freno delantero, el paquete de arandelas metálicas y discos de fieltro o fibra de carbono se aloja directamente dentro del hueco superior de la bobina, presionado por un resorte bajo el tapón de freno. Al aprovechar casi todo el diámetro interno de la bobina, cada disco ofrece una superficie de fricción amplia y trabaja directamente sobre la pieza donde se enrolla el sedal.",
+        "En un carrete de freno trasero, en cambio, la bobina gira fija sobre un eje central más largo que transmite el par hasta la culata del carrete. Allí, dentro de un alojamiento mucho más estrecho, se apilan discos pequeños que se comprimen mediante un dial posterior. Esa transmisión a lo largo de todo el eje genera más fricción parásita, exige un mecanismo adicional y limita el tamaño máximo de los discos."
+      ],
+      "bullets": [
+        "Freno delantero (FD): discos de 18 a 28 mm de diámetro según talla, presión directa sobre la bobina y menor número de piezas móviles.",
+        "Freno trasero (RD): discos de 10 a 14 mm alojados en la cola del cuerpo, eje pasante sometido a torsión y centro de gravedad desplazado hacia atrás."
+      ]
+    },
+    {
+      "heading": "Comparativa técnica: potencia, disipación térmica y peso",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un robalo, una bacoreta o un dorado realiza una carrera sostenida de treinta metros, el roce continuo entre discos genera calor. Si la superficie de fricción es pequeña, la grasa se fluidifica rápido y el freno empieza a trabajar a tirones, un fenómeno peligroso cuando usamos trenzados finos con poca elasticidad. Los discos grandes de un freno delantero disipan esa temperatura con mucha más eficacia y mantienen una curva de salida homogénea.",
+        "Además, en spinning pasamos horas lanzando y animando señuelos artificiales. A igualdad de talla 2500 o 3000, un carrete FD suele pesar entre 20 y 45 gramos menos que su equivalente RD y concentra la masa bajo el pie del portacarretes, evitando que la caña cabecee."
+      ],
+      "table": {
+        "headers": [
+          "Criterio técnico",
+          "Freno delantero (FD)",
+          "Freno trasero (RD)"
+        ],
+        "rows": [
+          [
+            "Diámetro de discos",
+            "Grande (dentro de la bobina)",
+            "Pequeño (en la culata del cuerpo)"
+          ],
+          [
+            "Potencia máxima (talla 2500–3000)",
+            "4 a 11 kg según gama",
+            "2 a 4 kg habitualmente"
+          ],
+          [
+            "Suavidad en carreras largas",
+            "Muy alta, menos sobrecalentamiento",
+            "Media, tendencia a calentarse antes"
+          ],
+          [
+            "Resistencia al agua salada",
+            "Alta (fácil sellado con junta tórica)",
+            "Baja (el salitre penetra en la cola)"
+          ],
+          [
+            "Cambio de bobina",
+            "Requiere desenroscar tapón frontal",
+            "Botón rápido sin tocar el ajuste del freno"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El problema del salitre y el mantenimiento en agua salada",
+      "level": 2,
+      "paragraphs": [
+        "Si pescas en espigones, playas o embarcación, la elección prácticamente se decide sola. En un carrete de freno delantero puedes retirar el tapón en cinco segundos, sacar la bobina, enjuagar la zona con agua dulce tibia tras la jornada y secar los discos o el eje sin abrir el cuerpo. Muchos modelos actuales incorporan además una junta de goma en el tapón frontal que frena la entrada de salpicaduras.",
+        "En un carrete de freno trasero, el dial de la culata queda expuesto a apoyos en rocas, arena de la orilla y salpicaduras constantes. Cuando el agua salada se filtra hacia el paquete de discos internos, cristaliza sobre los muelles y arandelas pequeñas, provocando que el freno se agarrote o dé saltos impredecibles."
+      ],
+      "callout": {
+        "label": "Consejo práctico de bobinado y freno",
+        "text": "Al guardar cualquier carrete de spinning tras pescar, afloja siempre el freno casi al mínimo. Si dejas las arandelas comprimidas durante semanas, los discos de fieltro se aplastan, pierden su película de grasa y pierden progresividad en el arranque."
+      }
+    },
+    {
+      "heading": "Cuándo sigue teniendo sentido elegir un carrete de freno trasero",
+      "level": 2,
+      "paragraphs": [
+        "Pese a la superioridad mecánica del freno delantero en spinning y surfcasting, el freno trasero mantiene ventajas prácticas en agua dulce y pesca al coup o con flotador. Al situar el mando detrás de la mano que sujeta la caña, puedes corregir la tensión en pleno combate sin cruzar los dedos por delante del rotor giratorio ni arriesgarte a que el sedal te golpee los nudillos.",
+        "Otro punto a favor en modalidades como la pesca inglesa o el feeder ligero es la rapidez para cambiar de bobina: al pulsar el botón central, la bobina sale manteniendo intacta la regulación del freno trasero. Así puedes pasar de un monofilamento del 0,14 mm a un 0,18 mm en segundos sin volver a calibrar la resistencia."
+      ],
+      "bullets": [
+        "Elige freno delantero (FD) para spinning en mar y río, jigging ligero, rockfishing, eging y cualquier pesca con trenzado.",
+        "Elige freno trasero (RD) para boloñesa, inglesa, trucha a cebo natural o feeder ligero en embalse con hilos finos."
+      ]
+    },
+    {
+      "heading": "Capacidad de hilo y compatibilidad entre bobinas FD y RD",
+      "level": 2,
+      "paragraphs": [
+        "En cuanto a capacidad pura de sedal, dos carretes de la misma talla (por ejemplo, un 3000 FD y un 3000 RD) suelen albergar metros muy similares, en torno a 150–180 m de nylon del 0,25 mm. Sin embargo, las bobinas de freno delantero aprovechan mejor la altura útil y presentan bordes biselados tipo AR-C o ABS que reducen el rozamiento en el lance.",
+        "Ten en cuenta que las bobinas de freno delantero y freno trasero nunca son intercambiables entre sí: la primera aloja el alojamiento del paquete de discos y la segunda es hueca por dentro con un sistema de anclaje por clic en el eje."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué casi todos los carretes de spinning modernos llevan freno delantero?",
+      "answer": "Porque el freno delantero permite montar discos más grandes directamente dentro de la bobina, reduce el peso total al eliminar mecanismos en la culata y resiste mucho mejor el uso de trenzados finos y el ambiente marino sin perder progresividad."
+    },
+    {
+      "question": "¿El freno trasero lanza menos metros que el freno delantero?",
+      "answer": "La salida del hilo depende sobre todo del perfil del labio de la bobina, el diámetro del sedal y la oscilación del eje, no de dónde esté el dial. Sin embargo, los carretes modernos con bobinas de lance largo se fabrican casi exclusivamente en versión de freno delantero."
+    },
+    {
+      "question": "¿Se puede usar un carrete de freno trasero en el mar?",
+      "answer": "Puedes usarlo de forma ocasional desde puerto o espigón tranquilo, pero exige mucho más cuidado: evita apoyarlo en la arena, endúlzalo con un paño húmedo tras cada salida y no lo sumerjas, ya que los discos internos de la cola son difíciles de limpiar."
+    },
+    {
+      "question": "¿Qué es la palanca Fightin' Drag en algunos carretes de freno trasero?",
+      "answer": "Es una segunda leva situada justo delante del dial trasero (típica de gamas Shimano como Sahara RD o Exage) que permite subir o bajar rápidamente la presión del freno dentro de un rango preajustado sin dar varias vueltas al pomo principal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carretes-spinning-calidad-precio",
+    "mejores-carretes-surfcasting-lance-largo",
+    "shimano-fx-sienna-carrete-analisis-capacidad",
+    "daiwa-ninja-lt-carrete-analisis-opiniones"
+  ]
+}

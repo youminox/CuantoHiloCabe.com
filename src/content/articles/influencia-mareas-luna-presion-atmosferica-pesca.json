@@ -1,0 +1,195 @@
+{
+  "id": 322,
+  "slug": "influencia-mareas-luna-presion-atmosferica-pesca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "senuelos-de-pesca",
+  "title": "Cómo influyen las mareas, el viento y la presión en la pesca",
+  "metaDescription": "Identifica las dos horas críticas de cambio de marea (repunte y vaciante), frentes de baja presión y tablas solunares para planificar salidas productivas.",
+  "primaryKeyword": "como influyen las mareas y presion atmosferica en la pesca",
+  "secondaryKeywords": [
+    "senuelos pesca mar rio",
+    "minnows vinilos eging",
+    "pesca depredadores",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Striker Vivid 4cv",
+    "Fiiish Black Minnow 90 / 120 / 140"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Estrategia de mareas, barómetro y solunares",
+    "diameterOrSize": "Vinilos 90–140 mm / Sondas de agua",
+    "capacityOrAction": "Ventanas de alimentación en repunte y vaciante",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning, surfcasting, embarcación y embalse"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1365,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las ventanas de mayor actividad en el mar suelen concentrarse durante las dos horas previas y posteriores al repunte de marea (subiendo o bajando), cuando la corriente mueve alimento y activa a los depredadores. En la presión atmosférica, los descensos suaves previos a un frente (1005–1013 hPa) disparan la picada, mientras que las subidas bruscas tras una tormenta suelen apagarla temporalmente.",
+  "products": [
+    {
+      "name": "Fiiish Black Minnow 90 / 120 / 140",
+      "badge": "🏆 Todoterreno en Cambios de Marea",
+      "bestFor": "Trabajar corrientes de repunte y vaciante cerca del fondo",
+      "gearType": "Vinilo articulado con anzuelo oculto antienganches",
+      "diameterOrWeight": "90 mm (10 g) / 120 mm (12–25 g) / 140 mm (20–40 g)",
+      "capacityOrSpec": "Cuerpo extrablando que nada incluso en deriva lenta",
+      "priceRange": "9–14 € / $",
+      "keySpecs": [
+        "Sistema PH2S articulado que aporta natación natural sin recoger rápido",
+        "Anzuelo Krog oculto ideal para rascar rocas y algas en bajamar",
+        "Amplia gama de cabezas plomadas (Shallow, Shore, Off Shore, Deep)",
+        "Efectivo en lubina, corvina, pargo, lucio y black bass"
+      ],
+      "pros": [
+        "Permite adaptar el peso de la cabeza en segundos según la fuerza de la marea",
+        "Engancha mucho menos en pedreros que un jighead descubierto",
+        "Mantiene la vibración de cola en aguas tomadas o crepúsculos"
+      ],
+      "cons": [
+        "La goma blanda se marca rápido tras varias capturas de peces con dientes",
+        "Requiere pegamento específico para fijar bien la cabeza al cuerpo"
+      ],
+      "analysis": "Cuando planificas una salida coincidiendo con el cambio de marea en costa o ría, la velocidad de la corriente cambia cada treinta minutos. El Fiiish Black Minnow en tallas 90, 120 y 140 destaca precisamente porque puedes montar el mismo cuerpo con una cabeza Shore de 12 g durante el estoa (marea parada) y pasar a una cabeza Off Shore de 25 g o Deep de 40 g en cuanto la vaciante acelera, manteniendo el vinilo pegado al fondo donde acechan lubinas y corvinas.",
+      "queryES": "Fiiish Black Minnow 120",
+      "queryUS": "Fiiish Black Minnow 120"
+    },
+    {
+      "name": "Garmin Striker Vivid 4cv",
+      "badge": "📡 Lectura Real de Estructura y Peces",
+      "bestFor": "Kayak, pato y embarcación pequeña en embalse o costa",
+      "gearType": "Sonda GPS portátil con transductor CHIRP ClearVü",
+      "diameterOrWeight": "Pantalla 4.3 pulgadas / GPS de alta sensibilidad",
+      "capacityOrSpec": "Escaneo tradicional CHIRP + ClearVü de alta definición",
+      "priceRange": "195–245 € / $",
+      "keySpecs": [
+        "Muestra la termoclina y a qué profundidad se suspenden los bancos según la presión",
+        "Cartografía Quickdraw Contours para grabar tus propios veriles",
+        "7 paletas de color de alto contraste legibles a pleno sol",
+        "Marcado de waypoints en piedras productivas según fase de marea"
+      ],
+      "pros": [
+        "Permite comprobar al instante si el pez está pegado al fondo (alta presión) o activo a media agua",
+        "Bajo consumo eléctrico con batería portátil de 12V en kayak",
+        "Relación prestaciones-precio excelente para embarcación ligera"
+      ],
+      "cons": [
+        "No incluye cartas náuticas preinstaladas (graba batimetría propia)",
+        "Requiere batería externa y soporte aparte para kayak"
+      ],
+      "analysis": "Entender las mareas y el barómetro te lleva a la hora correcta, pero una sonda como la Garmin Striker Vivid 4cv te confirma dónde están los peces ese día concreto. En jornadas de alta presión atmosférica tras un frente, verás los bancos pegados al fondo o escondidos en veriles profundos; cuando cae la presión o entra la marea llena, observarás cómo suben a cazar a media agua.",
+      "queryES": "Garmin Striker Vivid 4cv sonda",
+      "queryUS": "Garmin Striker Vivid 4cv fishfinder"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La regla de las dos horas en las mareas: por qué se mueve el pez",
+      "level": 2,
+      "paragraphs": [
+        "En el mar, el agua parada rara vez produce buenas jornadas de depredadores. Durante el punto muerto de la pleamar o la bajamar (el estoa o repunte), la corriente cesa y los peces pequeños dejan de ser arrastrados. En cuanto la marea empieza a subir o a bajar con fuerza —especialmente en las dos horas posteriores al cambio y las dos horas previas a la máxima corriente—, el flujo mueve crustáceos, gusanos y alevines fuera de sus refugios.",
+        "Las mareas vivas (coeficientes altos de 75 a 110, coincidiendo con luna llena o luna nueva) generan corrientes más rápidas que oxigenan rompientes y playas, pero también pueden enturbiar demasiado el agua en fondos someros. Las mareas muertas (coeficientes bajos de 30 a 50) suelen ser excelentes para pescar fino con vinilos ligeros y eging en puertos."
+      ],
+      "bullets": [
+        "Marea subiendo (llenante): ideal para playas, estuarios y zonas rocosas donde el pez entra a comer.",
+        "Marea bajando (vaciante): concentra a los depredadores en canales de salida y bocanas esperando alimento arrastrado.",
+        "Estoa (30–40 min de calma): aprovecha para cambiar de postura o pasar a presentaciones lentas."
+      ]
+    },
+    {
+      "heading": "Presión atmosférica: cómo leer el barómetro antes de salir",
+      "level": 2,
+      "paragraphs": [
+        "Los peces poseen una vejiga natatoria extremadamente sensible a los cambios de presión hidrostática y atmosférica. Cuando se aproxima una borrasca y la presión empieza a descender de forma moderada (por ejemplo, pasando de 1020 hPa a 1010 hPa), la vejiga se expande ligeramente, el pez se siente ligero y se activa antes de que empeore el tiempo.",
+        "Por el contrario, cuando entra un anticiclón brusco con una subida rápida de presión tras una tormenta (por encima de 1025–1030 hPa y cielos completamente despejados), los depredadores suelen bajar a zonas más profundas y mostrar apatía durante 24 a 48 horas hasta reequilibrar su organismo."
+      ],
+      "callout": {
+        "label": "La tormenta perfecta para el spinning",
+        "text": "Si coinciden la primera luz del alba o el ocaso con el inicio de la marea subiendo, un ligero viento de mar a tierra que genere espuma y una presión atmosférica bajando suavemente entre 1008 y 1015 hPa, estás ante una de las mejores ventanas del año para lubina, corvina o dorado."
+      }
+    },
+    {
+      "heading": "Guía de condiciones meteorológicas y táctica recomendada",
+      "level": 2,
+      "paragraphs": [
+        "Cruzar la información del barómetro, el viento y la fase lunar evita improvisar señuelos que no trabajan bien en esas condiciones."
+      ],
+      "table": {
+        "headers": [
+          "Escenario meteo-marino",
+          "Comportamiento del pez",
+          "Táctica y señuelo recomendado"
+        ],
+        "rows": [
+          [
+            "Presión bajando (1005–1014 hPa) + nublado",
+            "Muy activo, patrulla capas altas",
+            "Paseantes de superficie, minnows 110–140 mm, crankbaits"
+          ],
+          [
+            "Presión estable normal (1015–1022 hPa)",
+            "Actividad estándar ligada a luz y corriente",
+            "Combinar búsqueda media con vinilos en estructuras"
+          ],
+          [
+            "Presión muy alta (> 1025 hPa) + sol fuerte",
+            "Apático, pegado al fondo o en sombras",
+            "Vinilos lentos (Black Minnow, dropshot), colores naturales"
+          ],
+          [
+            "Marea viva + mar picada con espuma",
+            "Caza agresiva en rompientes oxigenadas",
+            "Minnows pesados con transferencia de pesos o jigs"
+          ],
+          [
+            "Marea muerta + agua cristalina",
+            "Desconfiado y selectivo",
+            "Bajar diámetro de fluorocarbono y usar tamaños pequeños"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Luna, viento y tablas solunares: qué peso darles realmente",
+      "level": 2,
+      "paragraphs": [
+        "Las tablas solunares marcan periodos mayores y menores basados en la posición de la luna y el sol. Aunque resultan útiles en agua dulce (embalses sin mareas donde la atracción gravitatoria sigue influyendo sutilmente), nunca deben estar por encima de la realidad local del viento y la temperatura del agua.",
+        "El viento es el factor más infravalorado: en el mar, un viento moderado de mar hacia tierra (onshore) mueve el agua superficial, aporta oxígeno, levanta espuma que camufla al pescador y arrastra pez pasto hacia la orilla. En embalses de black bass o lucio, la orilla que recibe el viento (la cara batida por las olas) casi siempre concentra más alimento y peces activos que la orilla en calma absoluta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor hora de marea para pescar desde playa o espigón?",
+      "answer": "Las dos horas anteriores y la hora posterior a la pleamar suelen ser muy productivas en playas porque el agua cubre bancos de arena y acerca alimento a la orilla. En canales y salidas de ría, la marea vaciante concentra muy bien a los depredadores esperando al pez pasto."
+    },
+    {
+      "question": "¿Qué presión atmosférica es mejor para pescar en río o embalse?",
+      "answer": "Una presión estable entre 1012 y 1018 hPa, o un descenso lento y continuo antes de la llegada de un frente nuboso o lluvia suave. Las subidas rápidas de presión con cielo azul intenso suelen ser los días más difíciles."
+    },
+    {
+      "question": "¿Influyen las mareas en embalses y ríos de interior?",
+      "answer": "No hay marea física apreciable en un embalse, pero sí influyen los ciclos lunares (tablas solunares) y las variaciones de caudal o suelta de agua de las presas, que cumplen una función equivalente al crear corriente y oxigenación."
+    },
+    {
+      "question": "¿Con luna llena se pesca peor durante el día?",
+      "answer": "Cuando hay noches muy claras de luna llena, muchos depredadores como la lubina, el lucio o el calamar aprovechan para cazar de noche, por lo que pueden mostrarse algo más perezosos al mediodía siguiente. En esos casos, concentra tus esfuerzos en el amanecer o en las salidas nocturnas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-senuelos-spinning-mar-lubina",
+    "mejores-jibioneras-eging-calamar-sepia",
+    "rapala-original-floating-x-rap-analisis",
+    "mejores-senuelos-black-bass-lucio-agua-dulce"
+  ]
+}

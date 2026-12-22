@@ -1,0 +1,208 @@
+{
+  "id": 234,
+  "slug": "como-detectar-dureza-fondo-roca-arena-fango-sonda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "detectores-de-peces-y-sondas",
+  "title": "Cómo diferenciar fondo de roca, arena, fango y algas en tu sonda",
+  "metaDescription": "Aprende a interpretar el grosor de la línea del fondo, el segundo eco (doble rebote) y la intensidad de color para encontrar comederos productivos.",
+  "primaryKeyword": "como diferenciar roca arena fango en sonda pesca",
+  "secondaryKeywords": [
+    "sonda pesca gps chirp",
+    "detector peces orilla kayak",
+    "transductor batimetria",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Striker Vivid 4cv",
+    "Deeper CHIRP+ 2"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Sonda CHIRP / DownVü",
+    "diameterOrSize": "83/200 kHz y 455/800 kHz",
+    "capacityOrAction": "Lectura de dureza y doble eco",
+    "environment": "Mar y agua dulce",
+    "modality": "Kayak, embarcación y orilla"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1670,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para diferenciar roca, arena y fango en una sonda de pesca debes observar tres señales simultáneas: el grosor e intensidad de color de la línea del fondo, la aparición de un segundo eco (doble rebote) y la presencia de colas o flecos por debajo de la línea principal. La roca dura genera una banda fina, muy intensa y con doble eco marcado; el fango blando dibuja una línea gruesa, tenue y sin segundo rebote.",
+  "products": [
+    {
+      "name": "Garmin Striker Vivid 4cv",
+      "badge": "🏆 Referencia en Paletas de Color",
+      "bestFor": "Kayak y pequeña embarcación con lectura clara de dureza",
+      "gearType": "Sonda GPS con CHIRP tradicional y ClearVü",
+      "diameterOrWeight": "Pantalla 4,3 pulgadas / Transductor GT20-TM",
+      "capacityOrSpec": "7 paletas Vivid de alto contraste / GPS integrado",
+      "priceRange": "175–220 € / $",
+      "keySpecs": [
+        "CHIRP tradicional (77/200 kHz) + ClearVü (455/800 kHz)",
+        "7 paletas de color de alto contraste para distinguir dureza",
+        "GPS de alta sensibilidad con mapas Quickdraw Contours",
+        "Resistencia al agua IPX7 para kayak y consola abierta"
+      ],
+      "pros": [
+        "Paletas de color muy intuitivas para separar piedra de arena",
+        "Modo ClearVü excelente para ver bordes de algas y escalones",
+        "Permite marcar waypoints exactos sobre comederos de piedra"
+      ],
+      "cons": [
+        "Pantalla justa si divides la vista entre mapa y sonar",
+        "Requiere batería externa de 12V en instalaciones de kayak"
+      ],
+      "analysis": "El Garmin Striker Vivid 4cv destaca cuando buscas leer la composición del lecho sin gastar en equipos de gama alta. Sus siete paletas de alto contraste permiten asignar colores muy diferenciados a los retornos de máxima densidad frente a los ecos débiles del limo o la vegetación. Al navegar en 200 kHz en modo CHIRP tradicional, el borde superior de la línea del fondo refleja con nitidez las transiciones bruscas de arena a cascajo o piedra viva, mientras que la vista ClearVü de 455 kHz ayuda a confirmar si una mancha sobre el fondo corresponde a un alga posidonia, a broza acumulada o a un escalón rocoso.",
+      "queryES": "Garmin Striker Vivid 4cv sonda pesca",
+      "queryUS": "Garmin Striker Vivid 4cv fishfinder"
+    },
+    {
+      "name": "Deeper CHIRP+ 2",
+      "badge": "🎯 Mejor Sonda Lanzable",
+      "bestFor": "Pescadores de orilla, pato y carp fishing",
+      "gearType": "Sonda portátil Wi-Fi de triple frecuencia",
+      "diameterOrWeight": "65 mm / 92 g",
+      "capacityOrSpec": "Alcance Wi-Fi 120 m / Hasta 100 m de profundidad",
+      "priceRange": "280–340 € / $",
+      "keySpecs": [
+        "Tres haces CHIRP: estrecho 7° (675 kHz), medio 20° (240 kHz) y ancho 47° (100 kHz)",
+        "Separación de objetivos de hasta 1 cm",
+        "GPS integrado para crear mapas batimétricos desde la orilla",
+        "Autonomía de hasta 15 horas con carga rápida"
+      ],
+      "pros": [
+        "El haz estrecho de 675 kHz aísla cambios de grava a fango con precisión",
+        "No requiere cables ni taladrar el casco en pato o kayak",
+        "Registra el historial de escaneos para revisarlos en casa"
+      ],
+      "cons": [
+        "Necesitas caña potente para lanzarla con seguridad en distancias largas",
+        "La lectura depende de mantener una recogida lenta y uniforme"
+      ],
+      "analysis": "Para quienes pescan desde playa, espigón o embalse sin barco, el Deeper CHIRP+ 2 ofrece una lectura de dureza sorprendentemente detallada gracias a su haz estrecho de 675 kHz y 7 grados. Al recogerlo despacio sobre un veril, la diferencia entre un fondo fangoso y una lengua de grava o piedra queda reflejada de inmediato en el grosor de la banda inferior y en la saturación de color en la pantalla del móvil. Además, el haz ancho de 100 kHz resulta muy útil para localizar primero zonas amplias y luego cambiar al haz estrecho para confirmar dónde termina el limo.",
+      "queryES": "Deeper CHIRP+ 2 sonda pesca",
+      "queryUS": "Deeper CHIRP+ 2 fishfinder"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué la dureza del fondo decide dónde comen los peces",
+      "level": 2,
+      "paragraphs": [
+        "Saber si tienes 12 metros de agua bajo el casco sirve de poco si no sabes qué hay en esos 12 metros. Las especies bentónicas y semipelágicas —como la dorada, la corvina, el sargo, el lucio o el black bass— no se reparten al azar sobre una llanura uniforme; buscan zonas de transición donde cambia la composición del sustrato.",
+        "Una franja donde el fango da paso a la grava, un pequeño cabezo de roca rodeado de arena limpia o el borde exterior de una pradera de algas concentran cangrejos, gusanos, almejas y pececillos pasto. Interpretar correctamente la respuesta acústica del transductor te permite colocar el señuelo o el plomo justo en esa frontera productiva en lugar de pescar en terreno estéril."
+      ],
+      "bullets": [
+        "Transición arena-roca: imán para sargos, doradas, pargos y lubinas al amanecer.",
+        "Grava y cascajo duro: zonas clásicas de puesta y alimentación para black bass y lucioperca.",
+        "Bordes de fango con algas: refugio de tencas, carpas y depredadores emboscados."
+      ]
+    },
+    {
+      "heading": "Las tres señales clave en pantalla: color, grosor y doble rebote",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el pulso ultrasónico del transductor golpea el lecho, parte de la energía rebota hacia la superficie y parte penetra en el sedimento o se dispersa. En un fondo duro y compacto (piedra viva, losa, cemento o grava apretada), casi toda la señal vuelve de golpe al mismo tiempo. En pantalla esto se traduce en una línea superior muy definida, estrecha y pintada con el color de máxima intensidad de tu paleta.",
+        "Por el contrario, cuando el haz encuentra lodo blando o limo en suspensión, la onda acústica penetra varios centímetros antes de reflejarse de forma irregular. El resultado es una banda del fondo más ancha, con bordes difusos y tonos apagados o fríos. Si además ves una segunda línea paralela exactamente al doble de profundidad (por ejemplo, fondo real a 8 m y segunda marca a 16 m), estás viendo el famoso doble rebote: la señal ha rebotado en la roca, ha subido hasta el casco o la superficie del agua, y ha vuelto a bajar al fondo antes de regresar al transductor."
+      ],
+      "callout": {
+        "label": "Regla rápida en navegación",
+        "text": "Para comparar dureza sin engañarte, desactiva temporalmente el ajuste automático de ganancia o fíjalo en un valor manual constante (entre el 65 % y el 75 % en aguas someras). Si dejas la ganancia en automático, la sonda subirá la sensibilidad al pasar sobre fango y maquillará la diferencia frente a la roca."
+      }
+    },
+    {
+      "heading": "Tabla comparativa: firma acústica de cada tipo de fondo",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla resume cómo se comportan los cuatro sustratos más habituales en una sonda tradicional o CHIRP de 200 kHz correctamente ajustada:"
+      ],
+      "table": {
+        "headers": [
+          "Tipo de fondo",
+          "Intensidad de color",
+          "Grosor de la línea",
+          "Segundo eco (doble rebote)",
+          "Aspecto típico en pantalla"
+        ],
+        "rows": [
+          [
+            "Roca dura / Losa",
+            "Máxima (rojo/blanco/naranja fuerte)",
+            "Fina y muy nítida",
+            "Muy marcado y continuo",
+            "Perfil irregular con picos, escalones y colas de eco cortas"
+          ],
+          [
+            "Arena compacta / Grava",
+            "Alta a media-alta",
+            "Media y uniforme",
+            "Presente pero más débil o intermitente",
+            "Línea suave y ondulada con ligeras dunas o rizos"
+          ],
+          [
+            "Fango / Limo blando",
+            "Baja (azul/verde apagado)",
+            "Ancha y difusa",
+            "Ausente casi siempre",
+            "Banda gruesa de contorno borroso que absorbe la señal"
+          ],
+          [
+            "Algas / Posidonia",
+            "Media con manchas verdes/amarillas",
+            "Irregular bajo la vegetación",
+            "Oculto o muy fragmentado",
+            "Penachos verticales sobre la línea sólida del lecho"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo distinguir algas de peces pegados al fondo",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al leer una sonda es confundir un manto de algas o hierba sumergida con un banco de peces o con fango suelto. Las algas crecen adheridas al sustrato y tienen una densidad intermedia, por lo que forman columnas o mechones verticales que nacen directamente de la línea del fondo y presentan bordes dentados.",
+        "Para salir de dudas, fíjate en dos detalles: primero, si existe una línea más intensa justo debajo de esos penachos, esa es la base real de arena o roca sobre la que crece la vegetación. Segundo, en modo DownScan o ClearVü (455/800 kHz), la vegetación muestra textura de tallos y hojas, mientras que los peces pegados al fondo aparecen como puntos brillantes separados por un milímetro de agua oscura respecto al lecho."
+      ]
+    },
+    {
+      "heading": "Ajustes recomendados de frecuencia, ganancia y velocidad de desplazamiento",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres aprovechar la lectura de dureza, elige la frecuencia adecuada según la profundidad. En menos de 20 metros, trabaja con 200 kHz (o CHIRP alto) porque su cono más estrecho evita promediar una zona demasiado grande y marca al instante dónde empieza una piedra aislada. Si utilizas 50 u 83 kHz en poca agua, el cono ancho mezclará arena y roca en el mismo píxel y suavizará la transición.",
+        "Ajusta la velocidad de desplazamiento de la pantalla (scroll speed) para que coincida con la velocidad real de tu kayak o embarcación; una pantalla demasiado lenta comprime los cabezos rocosos en simples rayas, y una demasiado rápida estira el fango y te hace perder la referencia espacial."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no veo el segundo eco cuando pesco a más de 30 metros de profundidad?",
+      "answer": "El doble rebote pierde energía en cada trayecto por la columna de agua. A partir de 25 o 30 metros, especialmente si hay termoclina, corriente con sedimento o un poco de oleaje en superficie que dispersa el rebote, el segundo eco suele desaparecer incluso sobre roca dura. En esas profundidades debes guiarte por la intensidad del color de la línea primaria y la nitidez de su borde superior."
+    },
+    {
+      "question": "¿Qué paleta de color ayuda más a diferenciar roca de fango?",
+      "answer": "Las paletas clásicas con fondo blanco o azul oscuro que asignan rojo, naranja o amarillo intenso a los retornos fuertes y azul o gris a los débiles son las más fáciles de leer de un vistazo. La clave es que el color de máxima dureza contraste claramente con el color intermedio para notar enseguida el paso de arena a piedra."
+    },
+    {
+      "question": "¿La función A-Scope sirve para detectar la dureza del fondo?",
+      "answer": "Sí, el A-Scope muestra en tiempo real una barra vertical en el extremo derecho con el eco instantáneo que hay justo debajo del transductor. Al pasar de fango a roca, verás que esa barra se ensancha hacia los lados en el pico del fondo y cambia al color de máxima intensidad antes incluso de que el historial avance."
+    },
+    {
+      "question": "¿Puedo distinguir roca de arena con una sonda lanzable desde la orilla?",
+      "answer": "Sí, siempre que mantengas una recogida lenta y constante sin tirones. Modelos con haz estrecho de alta frecuencia muestran una línea roja o naranja fina sobre piedra y grava, y una banda más gruesa y tenue sobre limo. Evita recoger demasiado rápido porque el ángulo inclinado del transductor distorsiona el grosor real del eco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sondas-detectores-peces-orilla-kayak-barco",
+    "garmin-striker-vivid-4cv-5cv-sonda-analisis",
+    "mejores-sondas-pesca-portatiles-lanzables-movil",
+    "mejores-sondas-pesca-gps-chirp-kayak-barco"
+  ]
+}

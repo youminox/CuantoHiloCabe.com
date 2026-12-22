@@ -1,0 +1,265 @@
+{
+  "id": 201,
+  "slug": "mejores-senuelos-savage-gear-depredadores",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "senuelos-de-pesca",
+  "title": "Mejores señuelos Savage Gear (Sandeel, Gravity Pencil, Cannibal)",
+  "metaDescription": "Los escaneos 3D más realistas de Savage Gear en Amazon para lubina, lucio y black bass: Gravity Pencil, Sandeel V2, Cannibal Shad y 3D Suicide Duck.",
+  "primaryKeyword": "mejores senuelos savage gear amazon",
+  "secondaryKeywords": [
+    "senuelos pesca mar rio",
+    "minnows vinilos eging",
+    "pesca depredadores",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Savage Gear Gravity Pencil",
+    "Savage Gear Sandeel V2",
+    "Savage Gear Cannibal Shad",
+    "Savage Gear 3D Suicide Duck"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Señuelos duros, vinilos y superficie 3D",
+    "diameterOrSize": "5 cm – 18 cm",
+    "capacityOrAction": "8 g – 45 g (Mar y agua dulce)",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning costero, rockfishing y predator"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "10 min de lectura",
+  "wordCount": 2041,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores señuelos de Savage Gear combinan escaneos 3D reales con pesos equilibrados para lanzar lejos: el Gravity Pencil destaca en spinning de lubina con viento, el Sandeel V2 imita al lanzón con una natación letal en fondos mixtos, el Cannibal Shad es el vinilo todoterreno para lucio y black bass, y el 3D Suicide Duck provoca ataques explosivos en superficie.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores señuelos Savage Gear en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo de señuelo",
+      "Tallas / Pesos clave",
+      "Especies objetivo",
+      "Mejor escenario"
+    ],
+    "rows": [
+      [
+        "Savage Gear Gravity Pencil",
+        "Lipless / Pencil hundido",
+        "5 cm (8 g) a 7,5 cm (25 g)",
+        "Lubina, jurel, palometa, anjova",
+        "Playas, espigones y viento frontal"
+      ],
+      [
+        "Savage Gear Sandeel V2",
+        "Vinilo lanzón con cabeza plomada",
+        "11 cm (22 g) a 15,5 cm (46 g)",
+        "Lubina, abadejo, corvina, dentón",
+        "Corrientes, rompientes y pesca vertical"
+      ],
+      [
+        "Savage Gear Cannibal Shad",
+        "Vinilo paddle tail clásico",
+        "6,8 cm a 15 cm (sin plomar)",
+        "Lucio, black bass, lucioperca, siluro",
+        "Embalses, ríos y lagunas con vegetación"
+      ],
+      [
+        "Savage Gear 3D Suicide Duck",
+        "Señuelo de superficie 3D",
+        "10,5 cm (28 g) y 15 cm (70 g)",
+        "Lucio, black bass grande, siluro",
+        "Aguas someras, nenúfares y orillas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Savage Gear Gravity Pencil",
+      "badge": "🏆 Mejor para Spinning con Viento",
+      "bestFor": "Alcanzar grandes distancias desde playa o espigón tras lubinas, jureles y túnidos costeros",
+      "gearType": "Pencil hundido aerodinámico",
+      "diameterOrWeight": "50–75 mm / 8–25 g",
+      "capacityOrSpec": "Hundimiento horizontal con balanceo (VMS) + sonajero",
+      "priceRange": "10–15 € / $",
+      "keySpecs": [
+        "Cuerpo compacto de alta densidad para lances extremos",
+        "Sistema VMS (Vivid Movement System) que vibra en caída libre",
+        "Sonajero interno de tungsteno discreto pero efectivo",
+        "Anzuelos triples SGY UAR anticorrosión ultraafilados"
+      ],
+      "pros": [
+        "Corta el viento lateral y frontal mejor que un minnow convencional",
+        "Permite pescar en cualquier capa de agua según el tiempo de caída",
+        "Acabados holográficos y UV muy resistentes al roce"
+      ],
+      "cons": [
+        "Al ser hundido requiere atención en zonas muy someras para no enrocar",
+        "No tiene babero, por lo que necesita toques de puntera o cambios de ritmo"
+      ],
+      "analysis": "El Savage Gear Gravity Pencil se ha convertido en un fijo de las cajas de spinning marino en España y Latinoamérica. Su diseño estilizado sin babero concentra el lastre en un perfil muy estrecho, logrando lances sorprendentes incluso en tallas pequeñas como 5 cm (8 g) o 6,5 cm (18 g). Lo que realmente marca la diferencia frente a otros pencils hundidos es su caída horizontal: cuando detienes la recogida, el señuelo desciende cabeceando suavemente de lado a lado, imitando a un pececillo herido. Ese instante de pausa suele desencadenar la picada de lubinas recelosas o robalos que siguen el señuelo sin decidirse. Funciona igual de bien con recogida lineal rápida para pajareras de jurel y bacoreta, o con pequeños tirones de jerking cerca del fondo.",
+      "queryES": "Savage Gear Gravity Pencil",
+      "queryUS": "Savage Gear Gravity Pencil lure"
+    },
+    {
+      "name": "Savage Gear Sandeel V2",
+      "badge": "🥇 Rey del Spinning Costero y Corrientes",
+      "bestFor": "Imitar lanzones y agujas en espuma, canales de arena y bajos rocosos",
+      "gearType": "Vinilo montado con cabeza plomada",
+      "diameterOrWeight": "11–15,5 cm / 22–46 g",
+      "capacityOrSpec": "Cuerpo PVC blando + sonajero de cristal + cola paddle vibrante",
+      "priceRange": "9–14 € / $ (pack con cuerpo repuesto)",
+      "keySpecs": [
+        "Cabeza jig diseñada para ascenso rápido y caída en arco",
+        "Cámara interna para sonajero de cristal extraíble",
+        "Anzuelo forjado de alta resistencia con sujeción Pro Peg",
+        "Incluye cuerpo de repuesto en la mayoría de blísteres"
+      ],
+      "pros": [
+        "Natación hiperrealista incluso a velocidades de recogida muy lentas",
+        "El sonajero de cristal añade atractivo en aguas turbias o nocturnas",
+        "Muy estable en corrientes fuertes de estuario o acantilado"
+      ],
+      "cons": [
+        "Los dientes de anjovas o barracudas dañan rápido la cola blanda",
+        "Conviene fijar el cuerpo con una gota de pegamento para vinilos"
+      ],
+      "analysis": "La segunda generación del Savage Gear Sandeel perfecciona uno de los vinilos más pescadores de la costa atlántica y mediterránea. La unión entre cabeza y cuerpo se ha estilizado para eliminar turbulencias, y su cola en pala genera una vibración cerrada que activa a lubinas, corvinas y abadejos desde lejos. Uno de sus mayores aciertos es la ranura interna donde aloja un pequeño sonajero de cristal: en condiciones de poca luz o espuma blanca, ese clic sutil ayuda al depredador a localizar el engaño. En pesos de 22 g a 33 g trabaja de maravilla en playas y escolleras, mientras que los modelos de 46 g permiten bajar rápido a 15–25 metros en embarcación o kayak.",
+      "queryES": "Savage Gear Sandeel V2",
+      "queryUS": "Savage Gear Sandeel V2 soft lure"
+    },
+    {
+      "name": "Savage Gear Cannibal Shad",
+      "badge": "💎 Mejor Vinilo Polivalente Agua Dulce",
+      "bestFor": "Pesca de lucio, black bass, lucioperca y perca con cabeza plomada o montaje Texas",
+      "gearType": "Vinilo paddle tail sin plomar",
+      "diameterOrWeight": "6,8 cm / 8 cm / 10 cm / 12,5 cm / 15 cm",
+      "capacityOrSpec": "PVC flexible con acción en caída y recogida lenta",
+      "priceRange": "7–12 € / $ (pack múltiple)",
+      "keySpecs": [
+        "Cola ancha de gran desplazamiento de agua",
+        "Boca y lomo preparados para cabezas jig estándar",
+        "Amplia carta de colores naturales y flúor (Firetiger, Roach, Perch)",
+        "Excelente relación cantidad-precio por blíster"
+      ],
+      "pros": [
+        "Nada desde el primer milímetro de caída, incluso con plomos ligeros",
+        "Sirve tanto para jigging vertical como para lance y recogida lineal",
+        "Muy efectivo en aguas tomadas gracias a sus colores de alto contraste"
+      ],
+      "cons": [
+        "Sin ranura inferior marcada para montaje antienganche Texas puro",
+        "Material blando que se rasga tras varias capturas de lucio"
+      ],
+      "analysis": "El Savage Gear Cannibal Shad es un clásico moderno de la pesca en embalses y ríos. A diferencia de otros shads más rígidos que necesitan mucho peso o recogidas rápidas para activar la cola, el Cannibal posee un compuesto de PVC muy elástico que empieza a colear en cuanto toca el agua, incluso montado con una cabeza plomada de 5 o 7 gramos. En tallas de 8 y 10 cm es demoledor con black bass y luciopercas en taludes y cortados; en 12,5 y 15 cm se convierte en un bocado irresistible para grandes lucios en otoño e invierno. Su relación precio por unidad lo hace ideal para pescar en zonas con riesgo de enganche sin miedo a perder el señuelo.",
+      "queryES": "Savage Gear Cannibal Shad",
+      "queryUS": "Savage Gear Cannibal Shad swimbait"
+    },
+    {
+      "name": "Savage Gear 3D Suicide Duck",
+      "badge": "🔥 Más Espectacular en Superficie",
+      "bestFor": "Ataques explosivos de lucio y grandes depredadores en zonas someras y vegetación",
+      "gearType": "Topwater 3D imitación pato",
+      "diameterOrWeight": "10,5 cm (28 g) / 15 cm (70 g)",
+      "capacityOrSpec": "Patas giratorias con chapoteo + 2 triples (opción antienganche)",
+      "priceRange": "15–22 € / $",
+      "keySpecs": [
+        "Escaneo 3D realista de un patito con cuerpo hueco resistente",
+        "Dos puntos de anclaje: en el pico (natación normal) o en el pecho (pose asustada)",
+        "Patas rotatorias que dejan rastro de burbujas en la superficie",
+        "Triples emplumados desmontables para pescar entre algas"
+      ],
+      "pros": [
+        "Genera picadas brutales imposibles de olvidar",
+        "El anclaje superior permite librar algas con bastante eficacia",
+        "Lanza muy bien gracias a su peso concentrado en el abdomen"
+      ],
+      "cons": [
+        "La talla de 15 cm (70 g) exige equipo de casting pesado",
+        "Tasa de clavada algo menor que un paseante convencional si el pez falla el primer bocado"
+      ],
+      "analysis": "Pocos señuelos de superficie despiertan tanta curiosidad y agresividad en el lucio como el Savage Gear 3D Suicide Duck. Basado en un escaneo tridimensional real, sus patas blandas giran al recoger creando un chapoteo rítmico y una estela de burbujas que imita a la perfección a una cría de ave acuática nadando sobre aguas someras. Incluye dos argollas de sujeción: si atas la línea en el pico, navega con perfil bajo y discreto; si la atas en el pecho, adopta una postura erguida de huida con mayor salpicadura. En la talla de 10,5 cm (28 g) puedes manejarlo con una caña de spinning MH estándar, convirtiéndolo en una alternativa divertida y muy productiva al amanecer sobre praderas de algueros.",
+      "queryES": "Savage Gear 3D Suicide Duck",
+      "queryUS": "Savage Gear 3D Suicide Duck topwater"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué diferencia a Savage Gear frente a otras marcas de señuelos",
+      "level": 2,
+      "paragraphs": [
+        "La firma danesa Savage Gear ganó prestigio internacional al introducir el escaneo 3D directo sobre peces, anfibios y aves reales para diseñar sus moldes. Lejos de quedarse en una simple cuestión estética, ese realismo anatómico se combina con pesos internos calibrados y materiales seleccionados según el comportamiento de cada presa.",
+        "Otro punto fuerte es la especialización por escenarios: mientras muchas marcas generalistas se centran solo en el bass americano, Savage Gear desarrolla señuelos específicos para el spinning europeo y latinoamericano en costa fría o templada, como lanzones, agujas, sepias y peces pasto de estuario, además de una gama potentísima para lucio y siluro."
+      ],
+      "bullets": [
+        "Anzuelos triples SGY UAR con recubrimiento anticorrosión aptos para agua salada.",
+        "Packs con cuerpos de repuesto en vinilos plomados como el Sandeel V2.",
+        "Amplia disponibilidad de tallas para adaptar el engaño desde rockfishing hasta pesca pesada."
+      ]
+    },
+    {
+      "heading": "Cómo elegir el señuelo Savage Gear adecuado según tu especie",
+      "level": 2,
+      "paragraphs": [
+        "Para lubina y robalo en costa abierta, la dupla formada por Gravity Pencil y Sandeel V2 cubre prácticamente el 80 % de las situaciones. El Gravity Pencil brilla cuando necesitas alcanzar bancos alejados, pescar sobre escalones de arena con viento lateral o tentar peces activos en capas medias. El Sandeel V2 toma el relevo cuando el pez está pegado al fondo o en canales de corriente fuerte.",
+        "En agua dulce, si buscas lucio, black bass o lucioperca en embalses y ríos lentos, el Cannibal Shad es la apuesta más segura por versatilidad y coste. Reserva el 3D Suicide Duck para jornadas cálidas, mañanas de verano o primavera sobre zonas de poca profundidad donde los depredadores patrullan buscando presas en superficie."
+      ],
+      "callout": {
+        "label": "Truco para alargar la vida del Sandeel V2",
+        "text": "Antes de estrenar el vinilo, aplica una gota mínima de cianocrilato en el cuello de la cabeza plomada antes de deslizar el cuerpo de PVC. Evitarás que se baje tras cada lance fuerte o mordida fallida."
+      }
+    },
+    {
+      "heading": "Colores clave para agua clara vs agua tomada",
+      "level": 2,
+      "paragraphs": [
+        "En aguas cristalinas de playa o embalses con mucha presión de pesca, los tonos naturales y translúcidos de Savage Gear ofrecen un acabado muy convincente. Colores como Blue Sardine, Sayoris o Roach reproducen brillos laterales sutiles sin resultar artificiales bajo sol directo.",
+        "Cuando el agua baja turbia tras lluvias, hay espuma densa o pescas al amanecer, conviene pasar a libreas de alto contraste o con carga UV. El clásico Firetiger en Cannibal Shad y los acabados White Pearl o Lemon Back en Sandeel V2 permiten que el depredador detecte la silueta a mayor distancia."
+      ]
+    },
+    {
+      "heading": "Montajes y líneas recomendadas para sacarles partido",
+      "level": 2,
+      "paragraphs": [
+        "Con el Gravity Pencil y el Sandeel V2 en talla media (18–25 g), un trenzado de 8 hebras PE #1.0–#1.2 rematado con un bajo de fluorocarbono de 0,30 a 0,35 mm maximiza la distancia de lance y la sensibilidad en la caída. Evita grapas sobredimensionadas en el Gravity Pencil para no alterar su balanceo horizontal.",
+        "Si utilizas el Cannibal Shad en aguas con lucios o el 3D Suicide Duck, es imprescindible intercalar un terminal de fluorocarbono grueso (0,70–0,90 mm) o acero fino flexible para evitar cortes limpios en la picada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para comprar señuelos Savage Gear sin equivocarte",
+    "paragraphs": [
+      "Antes de añadir modelos al carrito, comprueba siempre el peso exacto de la talla que estás eligiendo y compáralo con la acción real de tu caña. Muchos pescadores compran por error la versión de 15 cm del Suicide Duck (70 g) o el Sandeel V2 de 46 g para cañas estándar de 10–30 g, sobrecargando el blank desde el primer lance.",
+      "Si quieres montar una caja inicial equilibrada con presupuesto contenido, empieza por un Gravity Pencil de 6,5 cm (18 g) en color natural, un blíster de Sandeel V2 de 22 g en tono perlado o sardina, y un pack mixto de Cannibal Shad de 10 cm. Con esos tres modelos cubres superficie media, fondo costero y depredadores de agua dulce todo el año."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor señuelo Savage Gear para pescar lubina?",
+      "answer": "El Savage Gear Gravity Pencil (18–25 g) para lances largos con viento y el Sandeel V2 (22–33 g) para trabajar corrientes y fondos arenosos o rocosos son los dos más efectivos para lubina y robalo."
+    },
+    {
+      "question": "¿Los señuelos Savage Gear sirven para agua salada sin oxidarse rápido?",
+      "answer": "Sí, modelos marinos como el Gravity Pencil y el Sandeel V2 montan anzuelos anticorrosión SGY UAR pensados para el salitre, aunque siempre conviene endulzarlos con agua dulce tras cada jornada."
+    },
+    {
+      "question": "¿Qué peso de Cannibal Shad necesito según la profundidad?",
+      "answer": "El Cannibal Shad viene sin plomar; combínalo con cabezas jig de 5–7 g para profundidades de 1 a 3 metros, 10–14 g para 4 a 7 metros, y 18–25 g si pescas en corrientes o taludes profundos."
+    },
+    {
+      "question": "¿Con qué caña se lanza el Savage Gear 3D Suicide Duck?",
+      "answer": "La versión de 10,5 cm pesa 28 g y se lanza cómodamente con una caña de spinning o casting Medium-Heavy (15–45 g). La versión grande de 15 cm (70 g) requiere equipo específico de big bait o casting pesado."
+    }
+  ],
+  "relatedSlugs": [
+    "que-color-senuelo-elegir-agua-clara-turbia-luz",
+    "tecnica-walk-the-dog-paseantes-superficie",
+    "jerking-twitching-minnows-como-dar-vida-senuelo",
+    "como-pescar-calamares-sepia-eging-paso-a-paso"
+  ]
+}

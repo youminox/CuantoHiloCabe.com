@@ -1,0 +1,201 @@
+{
+  "id": 62,
+  "slug": "como-interpretar-sonda-pesca-arcos-fondo-termoclina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "detectores-de-peces-y-sondas",
+  "title": "Cómo interpretar una sonda de pesca: arcos, fondo y termoclina",
+  "metaDescription": "Aprende a leer la pantalla de tu sonda real (sin iconos artificiales): diferencia entre roca dura, fango, algas, bancos de pasto y arcos de depredadores.",
+  "primaryKeyword": "como interpretar una sonda de pesca arcos peces",
+  "secondaryKeywords": [
+    "sonda pesca gps chirp",
+    "detector peces orilla kayak",
+    "transductor batimetria",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Striker Vivid 4cv",
+    "Deeper PRO+ 2"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Sonda tradicional 2D / CHIRP (77/200 kHz o 83/200 kHz)",
+    "diameterOrSize": "Pantalla 4\"–7\" o smartphone Wi-Fi",
+    "capacityOrAction": "Lectura de dureza, arcos, pasto y termoclina",
+    "environment": "Agua dulce y mar (orilla, pato, kayak y embarcación)",
+    "modality": "Vertical, Jigging, Curricán y Spinning desde embarcación"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1535,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Para interpretar una sonda de pesca en bruto, desactiva el modo Fish ID (iconos de peces) y lee los ecos reales. Los depredadores activos forman arcos gruesos en forma de U invertida al cruzar el cono acústico; los bancos de pez pasto aparecen como nubes densas; el fondo duro muestra una línea gruesa y brillante (a menudo con doble eco); y la termoclina se dibuja como una franja horizontal moteada a media agua.",
+  "products": [
+    {
+      "name": "Garmin Striker Vivid 4cv",
+      "badge": "🏆 Sonda Compacta para Kayak y Pato",
+      "bestFor": "Leer arcos CHIRP reales y dureza del fondo sin gastar de más",
+      "gearType": "Sonda GPS con tecnología CHIRP tradicional y ClearVü",
+      "diameterOrWeight": "Pantalla de 4,3 pulgadas legible a plena luz solar",
+      "capacityOrSpec": "Transductor GT20-TM incluido + GPS de alta sensibilidad",
+      "priceRange": "170–220 € / $",
+      "keySpecs": [
+        "7 nuevas paletas de color de alto contraste para distinguir ecos",
+        "CHIRP tradicional para arcos nítidos y separación de blancos",
+        "ClearVü de alta frecuencia para ver ramas y estructuras reales",
+        "GPS integrado con Quickdraw Contours para crear tus propios mapas"
+      ],
+      "pros": [
+        "Arcos muy definidos incluso con peces pegados al fondo",
+        "Permite grabar batimetrías de hasta 800.000 hectáreas",
+        "Consumo eléctrico muy contenido para baterías de kayak"
+      ],
+      "cons": [
+        "Pantalla de 4\" justa si la divides en dos vistas simultáneas",
+        "No admite tarjetas cartográficas comerciales (usa mapas propios)"
+      ],
+      "analysis": "La Garmin Striker Vivid 4cv es una de las mejores escuelas para aprender a interpretar una sonda de pesca sin distracciones. Sus nuevas paletas de color de alto contraste facilitan diferenciar de un vistazo si un eco débil pertenece a vegetación blanda o si el retorno rojo/amarillo intenso corresponde a un depredador de buen tamaño suspendido bajo un banco de alburnos. Además, al incluir vista ClearVü y GPS para marcar waypoints sobre piedras aisladas, te permite volver exactamente al punto donde viste los arcos.",
+      "queryES": "Garmin Striker Vivid 4cv sonda pesca",
+      "queryUS": "Garmin Striker Vivid 4cv Fishfinder"
+    },
+    {
+      "name": "Deeper PRO+ 2",
+      "badge": "📱 Sonda Lanzable desde Orilla",
+      "bestFor": "Localizar escalones, termoclina y peces desde la costa sin barco",
+      "gearType": "Sonda inalámbrica lanzable de triple haz (CHIRP/3 frecuencias)",
+      "diameterOrWeight": "90 gramos, diámetro 65 mm, alcance Wi-Fi hasta 100 m",
+      "capacityOrSpec": "Frecuencias 100 kHz, 240 kHz y 675 kHz + GPS integrado",
+      "priceRange": "200–250 € / $",
+      "keySpecs": [
+        "Tres ángulos de cono (47°, 20° y 7°) para explorar o afinar",
+        "Separación de objetivos de hasta 1 cm en haz estrecho",
+        "Crea mapas batimétricos directamente desde la orilla",
+        "Batería de hasta 9 horas de autonomía real"
+      ],
+      "pros": [
+        "No requiere instalación ni batería externa",
+        "Muestra arcos reales, dureza del fondo y vegetación en el móvil",
+        "Ideal para carpfishing, spinning de orilla y pato"
+      ],
+      "cons": [
+        "La lectura depende de una recogida lenta y uniforme con la caña",
+        "Consume batería del teléfono si no llevas powerbank"
+      ],
+      "analysis": "Si pescas desde orilla y crees que interpretar arcos es solo cosa de embarcaciones, la Deeper PRO+ 2 cambia las reglas. Al recogerla despacio con una caña resistente, su haz de 20 grados y el modo detallado de la aplicación muestran con claridad los escalones de profundidad, las zonas de grava frente al fango y los arcos de carpas o depredadores suspendidos en la columna de agua. Su haz estrecho de 675 kHz resulta especialmente útil para separar peces que descansan muy cerca del sustrato.",
+      "queryES": "Deeper PRO+ 2 sonda pesca",
+      "queryUS": "Deeper PRO+ 2 Smart Sonar"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué debes desactivar los iconos de peces (Fish ID)",
+      "level": 2,
+      "paragraphs": [
+        "El primer error de casi cualquier pescador al estrenar sonda es activar el modo Fish ID, esa función que dibuja siluetas de pececitos en la pantalla. Aunque parezca intuitiva, resulta engañosa: el algoritmo suele convertir burbujas de gas, ramas flotantes, algas sueltas o ruido eléctrico del motor en iconos de peces inexistentes.",
+        "Interpretar la lectura en bruto (raw sonar) lleva apenas un par de jornadas y te da información infinitamente más valiosa. En pantalla verás ecos reales cuya forma, grosor y color te dicen el tamaño aproximado del pez, su posición dentro del cono del transductor y si está activo cazando o inmovilizado junto al fondo."
+      ],
+      "bullets": [
+        "Arco completo (U invertida): el pez cruzó el centro del cono de extremo a extremo.",
+        "Medio arco o línea inclinada: el pez entró solo por el borde del cono o estaba ascendiendo.",
+        "Línea gruesa y continua: ocurre cuando pescas parado (en vertical) y el pez permanece bajo el barco."
+      ]
+    },
+    {
+      "heading": "Cómo leer la dureza del fondo y las estructuras",
+      "level": 2,
+      "paragraphs": [
+        "Antes de buscar peces, aprende a leer el suelo. La sonda te indica de qué material está hecho el fondo mediante el grosor y el color de la línea inferior. La señal acústica rebota con mucha fuerza en roca, grava compacta o madera dura, dibujando una franja estrecha pero de color muy intenso (rojo, amarillo brillante o naranja, según la paleta) y, en aguas someras, un segundo eco paralelo más abajo.",
+        "Por el contrario, el fango blando, el limo o las hojas en descomposición absorben parte de la energía acústica. El resultado en pantalla es una línea más ancha, difusa y de colores apagados (azul, verde oscuro o marrón). Localizar la transición exacta donde el fango pasa a grava dura suele marcar el punto caliente donde se reúnen los depredadores."
+      ],
+      "table": {
+        "headers": [
+          "Elemento en pantalla",
+          "Aspecto visual en sonda 2D",
+          "Significado real bajo el agua"
+        ],
+        "rows": [
+          [
+            "Roca o grava compacta",
+            "Línea fina, color muy intenso y posible doble eco",
+            "Fondo duro; excelente zona de caza y paso"
+          ],
+          [
+            "Fango o limo blando",
+            "Franja ancha, bordes difusos y tono apagado",
+            "Fondo blando; menos atractivo salvo para carpa o siluro"
+          ],
+          [
+            "Algas o pradera sumergida",
+            "Manchas verticales irregulares pegadas al fondo",
+            "Vegetación; refugio de alevines y black bass"
+          ],
+          [
+            "Nube densa a media agua",
+            "Masa compacta amarilla/roja o azul moteada",
+            "Banco de pez pasto (alburno, boga, sardina)"
+          ],
+          [
+            "Franja horizontal continua",
+            "Banda de ruido fino a profundidad constante",
+            "Termoclina (cambio brusco de temperatura)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "La termoclina: el techo y el suelo de oxígeno en verano",
+      "level": 2,
+      "paragraphs": [
+        "En embalses y lagos profundos durante los meses cálidos, el agua se divide en capas térmicas con distinta densidad. La franja donde el agua superficial templada y oxigenada se encuentra de golpe con el agua profunda fría y pobre en oxígeno se llama termoclina. En la sonda aparece como una banda horizontal moteada de ruido suave que recorre toda la pantalla a una profundidad estable, por ejemplo a 8 metros.",
+        "Detectar la termoclina ahorra horas de lances vacíos. Por debajo de esa línea apenas suele haber oxígeno suficiente para que los depredadores permanezcan activos mucho tiempo, de modo que la gran mayoría del pez pasto y de los depredadores se concentrará justo por encima de ella o en los cortados de orilla que intersectan esa cota."
+      ],
+      "callout": {
+        "label": "Ajuste rápido de sensibilidad para ver la termoclina",
+        "text": "Si sospechas que hay termoclina pero la pantalla aparece totalmente limpia, sube la sensibilidad (ganancia) manualmente un 10 % o 15 % hasta que aparezca un ligero punteado en la columna de agua. Así revelarás la capa térmica sin saturar el resto de ecos."
+      }
+    },
+    {
+      "heading": "Trucos de configuración para no perder detalle",
+      "level": 2,
+      "paragraphs": [
+        "El modo automático de fábrica viene pensado para que la pantalla parezca limpia en cualquier situación, pero muchas veces recorta tanto la sensibilidad que borra la termoclina o los señuelos en pesca vertical. Acostúmbrate a ajustar la ganancia en manual justo por debajo del punto donde el exceso de ruido ensucia la imagen.",
+        "También conviene revisar la velocidad de desplazamiento (scroll speed) de la pantalla. Si navegas lento en pato o kayak y el desplazamiento está al máximo, los arcos saldrán muy estirados y planos; si vas a curricán rápido con desplazamiento lento, los verás comprimidos como rayas verticales. Igualar el ritmo de pantalla a tu velocidad de avance devuelve la forma clásica de arco limpio."
+      ],
+      "bullets": [
+        "Usa 200 kHz o CHIRP alto en aguas someras para mayor definición y separación de blancos.",
+        "Cambia a 77/83 kHz o CHIRP medio si buscas cubrir más ancho de fondo a media profundidad.",
+        "Activa el zoom dividido (split zoom) en el último tercio inferior para ver peces pegados al suelo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué a veces veo líneas rectas en lugar de arcos de peces?",
+      "answer": "Los arcos solo se forman cuando el pez y el barco se mueven uno respecto al otro cruzando el cono del transductor. Si estás completamente quieto pescando en vertical sobre un pez inmóvil, el eco se dibujará como una línea horizontal continua en pantalla."
+    },
+    {
+      "question": "¿Un arco más grande significa siempre un pez más grande?",
+      "answer": "No necesariamente. La longitud horizontal del arco depende del tiempo que el pez pasa dentro del cono (un pez lento o un barco lento genera arcos muy largos). Para estimar el tamaño real fíjate sobre todo en el grosor vertical del arco y en la intensidad de su color central."
+    },
+    {
+      "question": "¿Puedo ver mi propio jig o vinilo en la pantalla de la sonda?",
+      "answer": "Sí, en pesca vertical con la embarcación parada sobre el cono del transductor. Si bajas un jig o un vinilo con cabeza plomada de 10 o 14 g justo bajo la barca, verás su trazo bajar en tiempo real y podrás provocar la picada viendo cómo otro eco sube desde el fondo hacia tu señuelo."
+    },
+    {
+      "question": "¿Cómo distingo una rama sumergida de un pez suspendido junto a ella?",
+      "answer": "La madera o las ramas ancladas dibujan trazos inclinados conectados al fondo y mantienen exactamente la misma forma si das otra pasada. Un pez suspendido suele separarse ligeramente de la estructura, tiene forma de arco más compacto y cambia de posición entre pasadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sondas-detectores-peces-orilla-kayak-barco",
+    "garmin-striker-vivid-4cv-5cv-sonda-analisis",
+    "mejores-sondas-pesca-portatiles-lanzables-movil",
+    "que-es-tecnologia-chirp-clearvu-down-side-imaging"
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": 136,
+  "slug": "iconos-peces-fish-id-vs-arcos-reales-sonda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "detectores-de-peces-y-sondas",
+  "title": "Por qué debes desactivar los iconos de peces (Fish ID) en tu sonda",
+  "metaDescription": "El modo Fish ID confunde burbujas y ramas con peces: aprende por qué los arcos reales en bruto revelan tamaño, profundidad y movimiento del pez.",
+  "primaryKeyword": "iconos de peces fish id vs arcos sonda",
+  "secondaryKeywords": [
+    "sonda pesca gps chirp",
+    "detector peces orilla kayak",
+    "transductor batimetria",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Striker Vivid 4cv",
+    "Deeper CHIRP+ 2"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Sondas 2D / CHIRP (Configuración de pantalla)",
+    "diameterOrSize": "Frecuencias 77 / 83 / 200 kHz y CHIRP",
+    "capacityOrAction": "Modo Arco Raw vs Fish ID",
+    "environment": "Mar y agua dulce",
+    "modality": "Kayak, pato, embarcación y orilla"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1550,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes desactivar el modo Fish ID porque el algoritmo de la sonda convierte cualquier eco suspendido —como burbujas de aire, ramas sumergidas, algas sueltas o la termoclina— en un dibujo de pez falso. Trabajar con los arcos reales (datos en bruto) te permite distinguir si se trata de un pez grande por el grosor de la señal, saber si se mueve y detectar depredadores pegados al fondo.",
+  "products": [
+    {
+      "name": "Garmin Striker Vivid 4cv (con transductor GT20-TM)",
+      "badge": "🏆 Mejor Sonda CHIRP para Leer Arcos",
+      "bestFor": "Pescadores de kayak y barca que quieren interpretar arcos reales con claridad",
+      "gearType": "Sonda GPS con CHIRP tradicional y ClearVü",
+      "diameterOrWeight": "Pantalla 4,3\" / 7 paletas de color de alto contraste",
+      "capacityOrSpec": "CHIRP 77/200 kHz + ClearVü 455/800 kHz / GPS integrado",
+      "priceRange": "185–230 € / $",
+      "keySpecs": [
+        "Paletas Vivid de alto contraste que resaltan la densidad del arco",
+        "Tecnología CHIRP real para separar peces del lecho y estructuras",
+        "Modo ClearVü complementario para confirmar si un eco es rama o pez",
+        "Cartografía Quickdraw Contours integrada sin suscripciones"
+      ],
+      "pros": [
+        "Dibuja arcos limpios y gruesos incluso en aguas con algo de turbidez",
+        "Permite dividir la pantalla (CHIRP 2D + ClearVü) para contrastar cada señal",
+        "Excelente visibilidad bajo el sol directo en kayak o consola abierta"
+      ],
+      "cons": [
+        "Requiere batería externa de 12V no incluida en la caja",
+        "No admite tarjetas cartográficas BlueChart ni Navionics"
+      ],
+      "analysis": "La Garmin Striker Vivid 4cv demuestra al instante por qué merece la pena apagar el Fish ID desde el primer día. Sus siete paletas de colores de alto contraste codifican la intensidad del retorno del sonar: un blanco duro y grande como la vejiga natatoria de una corvina o un lucio aparece con un núcleo rojo o amarillo brillante rodeado de un borde azul o naranja, formando un arco inconfundible. Además, al incorporar ClearVü en el mismo transductor GT20-TM, si ves un retorno dudoso en la pantalla 2D puedes comprobar en el acto si se trata de un árbol sumergido o de un pez real suspendido.",
+      "queryES": "Garmin Striker Vivid 4cv sonda",
+      "queryUS": "Garmin Striker Vivid 4cv fishfinder"
+    },
+    {
+      "name": "Deeper CHIRP+ 2",
+      "badge": "📱 Mejor Lanzable con Arcos Reales",
+      "bestFor": "Orilla, carpfishing y kayak ligero sin cables ni batería externa",
+      "gearType": "Sonda inalámbrica CHIRP de triple frecuencia",
+      "diameterOrWeight": "92 g / Diámetro 65 mm",
+      "capacityOrSpec": "CHIRP estrecho 675 kHz (7°), medio 240 kHz (20°), ancho 100 kHz (47°)",
+      "priceRange": "290–350 € / $",
+      "keySpecs": [
+        "Separación de objetivos de hasta 1 cm en haz estrecho",
+        "Modo Raw detallado en la app Fish Deeper con control de sensibilidad",
+        "Autonomía de hasta 15 horas y carga rápida por USB-C",
+        "GPS integrado para generar mapas batimétricos desde la orilla"
+      ],
+      "pros": [
+        "Única sonda lanzable capaz de dibujar arcos y líneas verticales nítidas",
+        "El haz de 7° elimina el ruido lateral y muestra peces pegados al fondo",
+        "Sin instalación ni cables en el pato o kayak"
+      ],
+      "cons": [
+        "Precio elevado frente a detectores sencillos",
+        "Consume batería del teléfono móvil durante la sesión"
+      ],
+      "analysis": "En la mayoría de sondas lanzables baratas el Fish ID es casi inevitable por la baja resolución de su haz único. El Deeper CHIRP+ 2 cambia las reglas gracias a su triple frecuencia CHIRP y su haz estrecho de 7 grados a 675 kHz. Al desactivar los iconos de peces en la app Fish Deeper y activar la vista detallada en bruto, puedes distinguir arcos perfectos cuando recoges lento desde la orilla o ver cómo sube un depredador verticalmente hacia tu señuelo si pescas desde pato o kayak.",
+      "queryES": "Deeper CHIRP+ 2 sonda",
+      "queryUS": "Deeper CHIRP+ 2 fish finder"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es realmente el modo Fish ID y por qué engaña",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las sondas del mercado traen activada de fábrica una función llamada Fish ID (o símbolos de peces), que sustituye la información acústica real por pequeños dibujos de peces grandes, medianos o pequeños acompañados a veces de un número de profundidad. Sobre el papel parece la forma más cómoda de leer la pantalla sin complicaciones.",
+        "El problema es que un transductor no tiene una cámara: solo emite pulsos sonoros y mide cuánto tardan en rebotar y con qué fuerza regresan. El software del Fish ID aplica una regla matemática básica: si detecta un eco flotando entre la superficie y el fondo dentro de cierto rango de intensidad, dibuja un pez. Por eso convierte en peces las burbujas de metano del fango, las partículas en suspensión, la espuma de una hélice, las hojas flotantes o la copa de un árbol sumergido."
+      ],
+      "bullets": [
+        "Falsos positivos constantes: algas sueltas, burbujas y ramas aparecen como peces.",
+        "Falsos negativos críticos: un depredador grande pegado a menos de 20 cm del fondo suele mezclarse con el eco del lecho y el Fish ID lo ignora.",
+        "Pérdida de información direccional: un icono no te dice si el pez está quieto, subiendo hacia tu señuelo o huyendo."
+      ]
+    },
+    {
+      "heading": "Por qué se forma un arco en la sonda (y qué te dice su forma)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando desactivas el Fish ID y trabajas en modo Raw (arcos reales), un pez que atraviesa el cono del transductor no dibuja un pez, sino una media luna o arco invertido. La explicación es puramente geométrica: el haz del sonar tiene forma de cono, por lo que es más ancho abajo que arriba.",
+        "Cuando un pez entra por el borde exterior del cono, está ligeramente más lejos del transductor que cuando pasa justo por el centro vertical. Al salir por el borde opuesto, vuelve a estar más lejos. Esa variación de distancia (más lejos – más cerca – más lejos) es la que dibuja la curva ascendente y descendente del arco en el historial de la pantalla."
+      ],
+      "table": {
+        "headers": [
+          "Forma de la señal en modo Raw",
+          "Significado real bajo el agua",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Arco completo y simétrico",
+            "Pez nadando a través del cono en movimiento continuo",
+            "Lanza o deja caer el señuelo a esa profundidad exacta"
+          ],
+          [
+            "Línea horizontal gruesa (espagueti)",
+            "Pez quieto bajo la barca o ambos moviéndose a la par",
+            "Pesca vertical inmediata justo encima de la marca"
+          ],
+          [
+            "Medio arco ascendente",
+            "Pez entrando al cono y subiendo hacia el señuelo",
+            "Prepárate para la picada y mantén el ritmo o pausa breve"
+          ],
+          [
+            "Nube densa de puntos/rayas finas",
+            "Cardumen de peces pasto (alburnos, bogas, sardinas)",
+            "Busca arcos gruesos en los bordes o debajo del banco"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo leer el tamaño real del pez en un arco",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes creen que un arco muy largo horizontalmente equivale a un pez gigante. Error frecuente: la longitud horizontal de un arco depende sobre todo del tiempo que el pez permanece dentro del cono (es decir, de tu velocidad de navegación y de la velocidad de desplazamiento de la pantalla), no del tamaño del animal.",
+        "El verdadero indicador del tamaño del pez es el grosor vertical del arco y la intensidad de su color central. La mayor parte del eco en un pez proviene de su vejiga natatoria llena de aire: cuanto más grande es el pez, más ancho y brillante (rojo o amarillo intenso según la paleta) será el trazo vertical del arco."
+      ],
+      "callout": {
+        "label": "Configuración rápida para ver arcos perfectos",
+        "text": "1) Desactiva Fish ID y alarmas de peces. 2) Ajusta la velocidad de desplazamiento de pantalla (Scroll Speed) al máximo o a juego con tu velocidad de barco. 3) Sube la sensibilidad hasta que aparezca un ligero ruido de puntitos en pantalla y bájala un 5-10 % hasta limpiar el fondo: ahí es donde los arcos se ven más nítidos."
+      }
+    },
+    {
+      "heading": "La única excepción en la que el Fish ID puede ser útil",
+      "level": 2,
+      "paragraphs": [
+        "Solo existe un escenario en el que activar el Fish ID resulta razonable: cuando navegas a cierta velocidad (por encima de 6-8 nudos) o vas remando concentrado sin poder mirar la pantalla con atención, y únicamente quieres una alerta sonora aproximada si pasas sobre un gran banco de peces pasto a media agua.",
+        "Incluso en ese caso, conviene volver al modo de arcos reales en cuanto reduzcas la marcha para explorar la postura. En pocas salidas tu ojo se acostumbrará a distinguir al instante una rama rígida (que suele dar una línea recta oblicua o un eco irregular sin arco limpio) de un depredador activo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué en mi sonda solo veo rayas rectas y no arcos bonitos?",
+      "answer": "Si estás pescando parado (fondeado, en pato quieto o lanzando desde orilla con una sonda fija), los peces que están quietos bajo el transductor dibujarán líneas horizontales o trazos ondulados en lugar de arcos. El arco perfecto solo se forma cuando hay movimiento relativo entre la barca y el pez."
+    },
+    {
+      "question": "¿Influye la frecuencia (83 kHz vs 200 kHz) en la forma de los arcos?",
+      "answer": "Sí, mucho. Con 83 kHz o frecuencias bajas el cono es ancho (unos 60°), por lo que el pez pasa más tiempo dentro del haz y dibuja arcos más largos y visibles. Con 200 kHz el cono es estrecho (unos 20°), dando trazos más cortos pero ubicados exactamente debajo de la embarcación."
+    },
+    {
+      "question": "¿El modo Fish ID reduce la precisión de la sonda?",
+      "answer": "No cambia la física del transductor, pero oculta la información en bruto que necesitas para tomar decisiones. Al sustituir un arco grueso junto al fondo o una nube de pasto por iconos genéricos, pierdes la capacidad de saber si hay un depredador real o simples burbujas."
+    },
+    {
+      "question": "¿A qué velocidad debo ir para ver arcos bien definidos?",
+      "answer": "La velocidad óptima para leer arcos clásicos de libro en una sonda 2D o CHIRP es entre 2 y 5 km/h (1 a 3 nudos), ajustando la velocidad de desplazamiento de la pantalla en modo rápido o ultra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sondas-detectores-peces-orilla-kayak-barco",
+    "garmin-striker-vivid-4cv-5cv-sonda-analisis",
+    "mejores-sondas-pesca-portatiles-lanzables-movil",
+    "mejores-sondas-pesca-gps-chirp-kayak-barco"
+  ]
+}

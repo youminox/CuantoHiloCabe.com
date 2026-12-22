@@ -1,0 +1,209 @@
+{
+  "id": 64,
+  "slug": "frecuencias-sonda-pesca-50-77-200-455-800-khz",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "detectores-de-peces-y-sondas",
+  "title": "Frecuencias de sonda (50/77, 200, 455 y 800 kHz): cuál elegir",
+  "metaDescription": "Cómo influye la frecuencia en la amplitud del cono, el detalle de estructuras y el alcance en aguas someras de 3 metros frente a fondos marinos de 100 metros.",
+  "primaryKeyword": "frecuencias sonda pesca 77 khz 200 khz 455 khz",
+  "secondaryKeywords": [
+    "sonda pesca gps chirp",
+    "detector peces orilla kayak",
+    "transductor batimetria",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Striker Vivid 4cv",
+    "Lowrance Eagle 5 SplitShot"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Transductor CHIRP / DownScan",
+    "diameterOrSize": "50–800 kHz",
+    "capacityOrAction": "Conos de 15° a 60° / 2–300 m",
+    "environment": "Mar y agua dulce",
+    "modality": "Kayak, embarcación y orilla"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1605,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las frecuencias bajas (50/77/83 kHz) generan conos anchos de hasta 45°–60° y alcanzan grandes profundidades (más de 100 metros), pero con menor definición. Las frecuencias medias-altas (200 kHz) ofrecen un cono estrecho (~20°) ideal para identificar peces pegados al fondo entre 3 y 40 metros. Por su parte, 455 y 800 kHz se usan en sondas de escaneo (ClearVü/DownScan) para dibujar ramas, rocas y pecios con nitidez fotográfica en aguas someras.",
+  "products": [
+    {
+      "name": "Garmin Striker Vivid 4cv",
+      "badge": "🎯 Mejor Sonda Dual CHIRP + ClearVü",
+      "bestFor": "Kayak, pato y pequeñas embarcaciones hasta 60 m",
+      "gearType": "Sonda GPS con transductor GT20-TM",
+      "diameterOrWeight": "Pantalla 4,3\" / 0,3 kg",
+      "capacityOrSpec": "CHIRP 77/200 kHz + ClearVü 455/800 kHz",
+      "priceRange": "175–210 € / $",
+      "keySpecs": [
+        "Sonda tradicional CHIRP 77/200 kHz (conos de 45° y 15°)",
+        "ClearVü de alta definición en 455 kHz y 800 kHz",
+        "GPS integrado de alta sensibilidad con Quickdraw Contours",
+        "Potencia de transmisión de 500 W RMS"
+      ],
+      "pros": [
+        "Permite dividir la pantalla para ver 200 kHz y 455 kHz a la vez",
+        "Paletas Vivid de alto contraste legibles bajo sol directo",
+        "Crea mapas batimétricos propios de 30 cm en tiempo real"
+      ],
+      "cons": [
+        "No admite tarjetas cartográficas externas (solo memoria interna)",
+        "Tamaño de 4,3 pulgadas algo justo para dividir en tres vistas"
+      ],
+      "analysis": "La Garmin Striker Vivid 4cv destaca porque combina en un solo transductor GT20-TM las dos familias de frecuencias que necesita cualquier pescador de agua dulce o costa: CHIRP tradicional en 77/200 kHz para localizar arcos de depredadores como black bass, lucioperca o lubina, y ClearVü en 455/800 kHz para distinguir si una mancha en el fondo es un cardumen de alburnos o un árbol sumergido. En embalses de 5 a 25 metros, trabajar con 200 kHz y 455 kHz en pantalla dividida evita lanzar señuelos a ciegas sobre ramas.",
+      "queryES": "Garmin Striker Vivid 4cv transductor GT20",
+      "queryUS": "Garmin Striker Vivid 4cv GT20 transducer"
+    },
+    {
+      "name": "Lowrance Eagle 5 SplitShot",
+      "badge": "🌊 Mejor Pantalla Panorámica 5 Pulgadas",
+      "bestFor": "Pesca desde barca, kayak amplio y embalses profundos",
+      "gearType": "Sonda GPS SplitShot HD",
+      "diameterOrWeight": "Pantalla IPS 5\" / 0,45 kg",
+      "capacityOrSpec": "CHIRP Alto/Medio (200/83 kHz) + DownScan 455/800 kHz",
+      "priceRange": "280–340 € / $",
+      "keySpecs": [
+        "Transductor SplitShot HD con autoajuste automático de ganancia",
+        "CHIRP tradicional gran angular + DownScan Imaging",
+        "Función FishReveal que superpone arcos CHIRP sobre DownScan",
+        "Ranura microSD para cartografía C-MAP y batimetrías"
+      ],
+      "pros": [
+        "FishReveal facilita muchísimo interpretar peces pegados a estructuras",
+        "Pantalla IPS visible incluso con gafas polarizadas",
+        "Conectores de bloqueo rápido aptos para desmontar en kayak"
+      ],
+      "cons": [
+        "Precio superior al de una unidad básica de 4 pulgadas",
+        "No incluye SideScan (para escaneo lateral hace falta TripleShot)"
+      ],
+      "analysis": "El Lowrance Eagle 5 SplitShot resuelve la duda eterna entre usar 200 kHz o 455/800 kHz gracias a su tecnología FishReveal: superpone los arcos de color generados por el haz CHIRP de 200 kHz directamente sobre la imagen de estructura de 455 u 800 kHz. Así no tienes que alternar vistas ni adivinar si ese punto brillante junto a una piedra es una corvina, una dorada o simple sedimento duro. Su pantalla IPS de 5 pulgadas marca la diferencia cuando pescas de pie en kayak o bajo sol intenso.",
+      "queryES": "Lowrance Eagle 5 SplitShot sonda pesca",
+      "queryUS": "Lowrance Eagle 5 SplitShot fishfinder"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La física básica: alcance frente a definición y amplitud de cono",
+      "level": 2,
+      "paragraphs": [
+        "Cada pulso acústico que emite el transductor viaja por el agua hasta chocar contra la vejiga natatoria de los peces o el lecho. Las frecuencias bajas (50, 77 y 83 kHz) tienen longitudes de onda largas que sufren poca atenuación, por lo que penetran más metros en el mar y dibujan un cono ancho, de entre 45° y 60°. Esto te permite barrer mucha superficie de fondo en cada pasada, aunque los detalles finos se difuminan.",
+        "Por el contrario, las frecuencias altas (200, 455 y 800 kHz) emiten ondas muy cortas y rápidas que rebotan con precisión milimétrica en objetos pequeños, pero pierden energía pronto. En 200 kHz el cono se estrecha a unos 15°–20°, concentrando la lectura justo debajo del kayak o la embarcación, mientras que en 455 y 800 kHz el haz adopta forma de cuchilla ultrafina para escanear estructuras."
+      ],
+      "bullets": [
+        "Cono ancho (45°–60° a 50/77/83 kHz): cubre un círculo de unos 10 m de diámetro a 10 m de profundidad.",
+        "Cono estrecho (15°–20° a 200 kHz): cubre apenas 3,5 m de diámetro a 10 m de profundidad, con mucha mayor precisión.",
+        "Haz de escaneo (455/800 kHz): haz transversal muy fino que no dibuja arcos clásicos, sino siluetas reales de ramas, escalones y bancos de pez pasto."
+      ]
+    },
+    {
+      "heading": "Comparativa técnica de frecuencias: cuándo usar cada una",
+      "level": 2,
+      "paragraphs": [
+        "Elegir una frecuencia u otra no depende de cuál sea «mejor» sobre el papel, sino de la profundidad del pesquero, la turbidez del agua y si buscas localizar peces suspendidos o descifrar un fondo rocoso. La siguiente tabla resume el comportamiento real de cada banda en agua dulce y mar."
+      ],
+      "table": {
+        "headers": [
+          "Frecuencia",
+          "Ángulo de cono típico",
+          "Profundidad óptima",
+          "Uso principal en pesca"
+        ],
+        "rows": [
+          [
+            "50 kHz",
+            "40°–45°",
+            "40 a 300+ m",
+            "Pesca de gran fondo en mar, jigging profundo, termoclinas hondas"
+          ],
+          [
+            "77 / 83 kHz",
+            "45°–60°",
+            "5 a 80 m",
+            "Búsqueda amplia en embalses, pesca vertical siguiendo el señuelo"
+          ],
+          [
+            "200 kHz",
+            "15°–20°",
+            "2 a 45 m",
+            "Separación de blancos pegados al fondo, aguas someras, pesca a la caída"
+          ],
+          [
+            "455 kHz (Down/Side)",
+            "Haz fino 1,5° × 50°",
+            "2 a 35 m",
+            "Escaneo general de estructuras, pilares, cortados y cobertura lateral"
+          ],
+          [
+            "800 kHz (Down/Side)",
+            "Haz ultrafino 0,8° × 35°",
+            "1,5 a 15 m",
+            "Máximo detalle fotográfico en poca agua (árboles, juncos, pecios)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Aguas someras de 3 metros frente a fondos marinos de 100 metros",
+      "level": 2,
+      "paragraphs": [
+        "En aguas someras de 2 a 6 metros —como las orillas de embalses para black bass, zonas de cañizo para lucio o rías para lubina—, usar 50 o 77 kHz suele saturar la pantalla por rebotes múltiples entre el fondo y la superficie. Aquí brillan los 200 kHz en sonda tradicional (o un haz estrecho CHIRP Alto) combinados con 800 kHz en DownScan/ClearVü para ver cada rama y diferenciar peces solitarios junto a piedras.",
+        "Cuando sales a mar abierto y superas los 60 o 100 metros buscando pargos, dentones o meros a jigging, 800 kHz directamente deja de llegar al fondo y 200 kHz empieza a perder señal si hay corriente o burbujas bajo el casco. En ese escenario debes cambiar a 50 kHz (en transductores marinos de 50/200 kHz) o a CHIRP Bajo/Medio para mantener una lectura limpia del relieve y de la actividad pelágica."
+      ],
+      "callout": {
+        "label": "Consejo práctico de pantalla dividida",
+        "text": "En pesqueros de 5 a 25 metros, configura la pantalla partida con 200 kHz a la izquierda y 455 kHz (DownScan) a la derecha. Si ves un bulto sólido en 200 kHz, comprueba la derecha: si aparecen ramas definidas, es un árbol; si ves puntos suspendidos alrededor, son peces activos."
+      }
+    },
+    {
+      "heading": "Qué aporta la tecnología CHIRP frente a una frecuencia fija",
+      "level": 2,
+      "paragraphs": [
+        "Una sonda tradicional de frecuencia fija emite un único pulso en, por ejemplo, 200 kHz exactos. En cambio, un transductor CHIRP barre de forma continua un rango de frecuencias en cada pulso (por ejemplo, de 150 a 240 kHz en CHIRP Alto, o de 65 a 95 kHz en CHIRP Medio). Ese barrido aporta mucha más energía al agua sin perder nitidez.",
+        "El beneficio inmediato para el pescador es la separación de blancos: donde una sonda convencional de 200 kHz dibuja una mancha única si hay tres luciopercas juntas a 12 metros, el CHIRP Alto separa tres arcos nítidos. Además, reduce el ruido eléctrico del motor y te permite leer tu vinilo o jig cayendo hacia el fondo con total claridad."
+      ]
+    },
+    {
+      "heading": "Errores habituales al configurar la frecuencia en tu sonda",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente es dejar siempre la sonda en 800 kHz porque «tiene más resolución» cuando se pesca a 20 o 30 metros en aguas turbias o con algas en suspensión. En aguas cargadas de sedimento, las frecuencias muy altas rebotan en las partículas y llenan la pantalla de nieve; bajar a 455 kHz en escaneo o a 77/83 kHz en tradicional limpia al instante la imagen.",
+        "Otro error común al pescar en vertical con jig o vinilo desde kayak es usar solo 200 kHz con cono de 15° cuando hay algo de deriva: en cuanto el señuelo se desvía medio metro por la corriente, desaparece del cono. Cambiar puntualmente a 77 u 83 kHz amplía el haz y te permite seguir viendo tanto tu plomo como la subida del depredador."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor frecuencia todo terreno para embalses y lagos?",
+      "answer": "La combinación de 200 kHz en sonda tradicional (o CHIRP Alto) junto con 455 kHz en ClearVü/DownScan es la más versátil entre 3 y 30 metros. Te da buena lectura de arcos de peces sin perder el detalle de ramas, piedras y escalones del fondo."
+    },
+    {
+      "question": "¿Por qué mi sonda no marca bien el fondo a 800 kHz?",
+      "answer": "A 800 kHz la onda acústica es tan corta que el agua la absorbe rápidamente, limitando su alcance útil a unos 12–15 metros, y aún menos si hay algas o burbujas. Si pasas de esa profundidad, cambia a 455 kHz en escaneo o a 200 kHz en modo tradicional."
+    },
+    {
+      "question": "¿Sirve 50 kHz para pescar desde orilla o en aguas de menos de 10 metros?",
+      "answer": "No es recomendable. A 50 kHz el pulso tiene demasiada potencia y un cono muy abierto, lo que provoca múltiples rebotes entre el fondo y la superficie en aguas someras. Para menos de 10 metros utiliza siempre 200 kHz, 455 kHz o 800 kHz."
+    },
+    {
+      "question": "¿Qué frecuencia detecta mejor la termoclina en verano?",
+      "answer": "Las frecuencias medias y bajas (77, 83 o 50 kHz) con la sensibilidad ligeramente alta son las que mejor dibujan la banda horizontal de la termoclina, ya que captan con facilidad el cambio de densidad del agua y el plancton acumulado en esa capa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sondas-detectores-peces-orilla-kayak-barco",
+    "garmin-striker-vivid-4cv-5cv-sonda-analisis",
+    "mejores-sondas-pesca-portatiles-lanzables-movil",
+    "como-interpretar-sonda-pesca-arcos-fondo-termoclina"
+  ]
+}

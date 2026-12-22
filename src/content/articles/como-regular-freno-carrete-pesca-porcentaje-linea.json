@@ -1,0 +1,210 @@
+{
+  "id": 43,
+  "slug": "como-regular-freno-carrete-pesca-porcentaje-linea",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-de-pesca",
+  "title": "Cómo regular el freno del carrete: regla del 25%–33% de la línea",
+  "metaDescription": "Aprende a calibrar el freno delantero o trasero con una báscula digital según la resistencia real de tu sedal para clavar firme sin partir en arrancadas.",
+  "primaryKeyword": "como regular el freno del carrete de pesca",
+  "secondaryKeywords": [
+    "carrete spinning surfcasting",
+    "capacidad hilo bobina",
+    "freno agua salada",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Rapala Digital Scale 25 kg",
+    "Penn Battle IV"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Calibración de freno (Drag)",
+    "diameterOrSize": "25 % – 33 % de la rotura del sedal",
+    "capacityOrAction": "Control con báscula digital",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning, surfcasting, jigging y embarcación"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1527,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para regular correctamente el freno del carrete de pesca aplica la regla del 25 % al 33 %: ajusta la resistencia de salida de hilo entre un cuarto y un tercio de la carga de rotura real del sedal o del bajo de línea más fino. Mídelo pasando el hilo por todas las anillas de la caña y tirando con una báscula digital.",
+  "products": [
+    {
+      "name": "Rapala Digital Scale 25 kg",
+      "badge": "⚖️ Herramienta de Calibración",
+      "bestFor": "Medir la tensión exacta de freno en kilogramos o libras",
+      "gearType": "Báscula digital de pesca hasta 25 kg",
+      "diameterOrWeight": "Compacta, pantalla LCD retroiluminada",
+      "capacityOrSpec": "Precisión en kg/lb | Memoria de peso y tara",
+      "priceRange": "25–35 € / $",
+      "keySpecs": [
+        "Rango de medición hasta 25 kg (55 lb)",
+        "Gancho de acero inoxidable resistente a la corrosión",
+        "Función tara y retención de pico de carga",
+        "Lectura en kilogramos y libras con un botón"
+      ],
+      "pros": [
+        "Elimina el ajuste a ojo que provoca roturas de nudos en la clavada",
+        "Sirve tanto para calibrar carretes como para pesar capturas",
+        "Cabe en cualquier mochila o caja de señuelos"
+      ],
+      "cons": [
+        "Conviene aclarar el gancho metálico tras usarla cerca del mar",
+        "Requiere pila estándar de repuesto en salidas largas"
+      ],
+      "analysis": "Calibrar el freno tirando con la mano directamente de la bobina engaña muchísimo, porque no tiene en cuenta la fricción de las anillas ni la curvatura real de la caña. Una báscula digital como la Rapala Digital Scale 25 kg transforma un ajuste subjetivo en un dato repetible. Solo tienes que montar la caña completa, pasar el sedal por todas las anillas, atar un lazo al gancho de la báscula y pedir a un compañero que sujete la báscula mientras tú levantas la caña en ángulo de combate (unos 45 grados) y tiras de forma constante hasta que la bobina empiece a ceder hilo. Al leer exactamente 1,5 kg o 3,0 kg en pantalla sabrás que estás dentro del margen seguro del 25 %–33 % de tu bajo de línea.",
+      "queryES": "Rapala Digital Scale 25 kg bascula pesca",
+      "queryUS": "Rapala High Contrast Digital Scale 50 lb"
+    },
+    {
+      "name": "Penn Battle IV",
+      "badge": "🛡️ Freno de Carbono HT-100",
+      "bestFor": "Combates en agua salada con frenos constantes sin tirones",
+      "gearType": "Carrete spinning marino con discos HT-100",
+      "diameterOrWeight": "275–780 g (tallas 1000 a 10000)",
+      "capacityOrSpec": "Freno máximo 6,8 kg a 13,6 kg según talla",
+      "priceRange": "120–165 € / $",
+      "keySpecs": [
+        "Discos de freno de fibra de carbono HT-100 sellados",
+        "Cuerpo y placas laterales totalmente metálicos",
+        "Engranajes CNC Gear resistentes a cargas altas",
+        "Sellado Hydro Armor contra entrada de agua"
+      ],
+      "pros": [
+        "Freno progresivo que no se agarrota tras carreras largas",
+        "Mantiene la presión calibrada incluso cuando se calienta",
+        "Soporta líneas trenzadas de 20 a 50 lb sin deformar el chasis"
+      ],
+      "cons": [
+        "Más pesado que carretes de carbono para spinning ultraligero",
+        "En talla 4000 en adelante requiere caña equilibrada"
+      ],
+      "analysis": "De nada sirve calcular el 25 % exacto de tu línea si los discos de freno del carrete dan tirones en el arranque (efecto stick-slip) o pierden suavidad cuando un bonito o una corvina saca 40 metros seguidos. El Penn Battle IV destaca precisamente por montar arandelas de fibra de carbono HT-100 selladas dentro de la bobina, que disipan el calor y mantienen una curva de fricción lineal desde el primer clic. En una talla 4000 cargada con trenzado de 20 lb (9 kg) y bajo de fluorocarbono de 0,35 mm (unos 8 kg de rotura real), puedes tarar el freno en 2,2 kg con total tranquilidad sabiendo que la bobina arrancará suave ante cualquier arrancada brusca cerca de las rocas.",
+      "queryES": "Penn Battle IV carrete spinning",
+      "queryUS": "Penn Battle IV spinning reel"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué se usa la regla del 25 % al 33 % y no el 50 %",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un pez clava y arranca a máxima velocidad, la tensión que soporta la línea no es estática: se suman la inercia de la carrera, la resistencia del agua sobre la comba del sedal y el ángulo de la caña. Además, cualquier nudo de unión (FG, Albright, Palomar) reduce la resistencia nominal del hilo entre un 10 % y un 25 %.",
+        "Ajustar el freno al 25 % (para líneas finas o pesca cerca de obstáculos) o al 33 % (para equipos medios y altos) de la resistencia del elemento más débil de tu montaje garantiza un margen de seguridad vital. Con este tarado puedes clavar con firmeza sin que patine la bobina en vacío, pero el freno cederá antes de que parta el nudo o se doble el anzuelo."
+      ],
+      "callout": {
+        "label": "Cuidado con el punto más débil",
+        "text": "Calcula siempre el porcentaje sobre el elemento de menor resistencia real: si usas trenzado de 15 kg (33 lb) pero tu bajo de fluorocarbono aguanta 7 kg, tu freno debe tararse entre 1,7 kg y 2,3 kg, nunca sobre los 15 kg del trenzado."
+      }
+    },
+    {
+      "heading": "Cómo calibrar el freno paso a paso con una báscula",
+      "level": 2,
+      "paragraphs": [
+        "El método fiable para no fallar consiste en medir el conjunto completo caña-carrete-anillas, porque el rozamiento del sedal por las anillas cuando la caña flexiona añade entre un 15 % y un 30 % extra de resistencia respecto a tirar directamente desde la bobina."
+      ],
+      "bullets": [
+        "1. Monta el carrete en la caña y pasa el hilo principal más el bajo por todas las anillas.",
+        "2. Ata el extremo al gancho de la báscula digital (o sujétalo con un emerillón resistente).",
+        "3. Pide a alguien que sostenga la báscula mientras tú retrocedes unos metros y elevas la caña a 45 grados.",
+        "4. Tira de forma suave y continua hacia atrás sin dar tirones secos; observa el valor máximo cuando la bobina empieza a soltar hilo.",
+        "5. Gira la estrella o el tapón delantero (1/4 de vuelta cada vez) hasta clavar el peso objetivo entre el 25 % y el 33 %."
+      ]
+    },
+    {
+      "heading": "Tabla de referencia rápida de freno según línea y bajo",
+      "level": 2,
+      "paragraphs": [
+        "Si no tienes a mano los datos exactos de rotura de tu montaje, esta tabla orientativa te da los rangos de freno recomendados en kilogramos según el diámetro habitual de bajo o línea principal:"
+      ],
+      "table": {
+        "headers": [
+          "Modalidad",
+          "Bajo / Línea más débil",
+          "Rotura estimada",
+          "Freno inicial (25%–33%)"
+        ],
+        "rows": [
+          [
+            "Rockfishing / Trucha",
+            "0,14–0,18 mm",
+            "2,0–3,0 kg",
+            "0,5–0,9 kg"
+          ],
+          [
+            "Spinning ligero / Black bass",
+            "0,22–0,26 mm",
+            "4,0–5,5 kg",
+            "1,0–1,7 kg"
+          ],
+          [
+            "Spinning lubina / robalo",
+            "0,30–0,35 mm",
+            "6,5–9,0 kg",
+            "1,8–2,8 kg"
+          ],
+          [
+            "Surfcasting fino",
+            "0,18 mm + puente",
+            "3,5 kg (en lance)",
+            "1,2–1,8 kg (combate)"
+          ],
+          [
+            "Jigging medio / Embarcación",
+            "0,45–0,55 mm",
+            "12–18 kg",
+            "3,5–5,5 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué ocurre cuando la bobina se vacía en una carrera larga",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle físico que pocos pescadores tienen en cuenta es el efecto palanca del diámetro de bobina. Cuando la bobina está llena, el hilo sale desde el radio exterior máximo y ejerce mucha palanca sobre los discos de freno. Si un pez grande saca la mitad del sedal de la bobina, el diámetro efectivo disminuye drásticamente.",
+        "Al reducirse el radio, la fuerza real necesaria para hacer girar la bobina puede aumentar entre un 30 % y un 50 % sin que hayas tocado el tapón. Por eso, en combates largos con atunes, dorados o grandes corvinas, conviene aflojar ligeramente el freno un par de clics si ves que el carrete ya ha soltado más de 80 o 100 metros."
+      ]
+    },
+    {
+      "heading": "Freno delantero vs freno trasero y mantenimiento de los discos",
+      "level": 2,
+      "paragraphs": [
+        "Los carretes de freno delantero (Front Drag) alojan discos de mayor diámetro dentro de la propia bobina, lo que ofrece una disipación térmica superior y un ajuste mucho más preciso que el freno trasero. Si pescas especies combativas con trenzado, el freno delantero es siempre la opción recomendada.",
+        "Al terminar cada jornada, acostúmbrate a dejar el freno prácticamente abierto mientras guardas el carrete en casa. Mantener los discos comprimidos al máximo durante semanas aplasta las arandelas de fieltro o grasa de los de carbono, provocando un arranque brusco y desigual en tu próxima salida."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El freno máximo anunciado en la caja del carrete es el que debo usar?",
+      "answer": "No. El 'Max Drag' (por ejemplo, 10 kg o 12 kg) indica la presión máxima a la que los discos bloquean la bobina antes de dañar el eje o la corona. En pesca real rara vez se usa más del 30 %–40 % de ese máximo; su utilidad es indicar que el freno trabajará holgado y sin calentarse a 2 o 3 kg."
+    },
+    {
+      "question": "¿Cómo regulo el freno si no tengo báscula digital?",
+      "answer": "Como alternativa de campo, pasa la línea por las anillas, ata una botella de agua llena de 1 litro (1 kg) o 2 litros (2 kg) y levántala suavemente con la caña a 45 grados. Ajusta el tapón hasta que el freno ceda hilo justo cuando la botella despega del suelo."
+    },
+    {
+      "question": "¿Debo usar el freno igual con monofilamento que con trenzado?",
+      "answer": "Con trenzado es aún más crítico no pasarse del 25 %–30 %, porque al no tener elasticidad transmite de golpe cualquier cabezazo al nudo y a la boca del pez. El monofilamento perdona algo más los errores gracias a su estiramiento de entre el 15 % y el 25 %."
+    },
+    {
+      "question": "¿Se puede apretar el freno durante el combate?",
+      "answer": "Sí, pero hazlo siempre en pequeños cuartos de vuelta cuando el pez frene su carrera, nunca en plena arrancada máxima. Y recuerda aflojar un par de clics si el pez se acerca al barco o a la orilla con la caña muy flexionada, donde queda poca línea para amortiguar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carretes-spinning-calidad-precio",
+    "mejores-carretes-surfcasting-lance-largo",
+    "shimano-fx-sienna-carrete-analisis-capacidad",
+    "daiwa-ninja-lt-carrete-analisis-opiniones"
+  ]
+}

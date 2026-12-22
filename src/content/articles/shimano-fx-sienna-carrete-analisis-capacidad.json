@@ -1,0 +1,286 @@
+{
+  "id": 6,
+  "slug": "shimano-fx-sienna-carrete-analisis-capacidad",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "carretes-de-pesca",
+  "title": "Shimano FX y Sienna (1000–4000): análisis y capacidad real",
+  "metaDescription": "Análisis completo de los carretes de entrada más vendidos de Amazon: Shimano FX y Sienna FG con tabla real de metros de hilo por talla y diferencias.",
+  "primaryKeyword": "shimano fx sienna analisis capacidad hilo",
+  "secondaryKeywords": [
+    "carrete spinning surfcasting",
+    "capacidad hilo bobina",
+    "freno agua salada",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Shimano FX 2500 / 4000",
+    "Shimano Sienna FG",
+    "Daiwa Crossfire LT",
+    "Shimano Catana FE"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Carretes spinning gama de entrada",
+    "diameterOrSize": "Tallas 1000 / 2500 / 3000 / 4000",
+    "capacityOrAction": "140–240 m de 0,25 mm | Freno 3–8,5 kg",
+    "environment": "Agua dulce y mar ocasional",
+    "modality": "Spinning ligero, flotador y fondo ligero"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "10 min de lectura",
+  "wordCount": 1961,
+  "requiresImage": true,
+  "image": "/images/articles/shimano-fx-sienna-carrete-analisis-capacidad.webp",
+  "imageAlt": "Carrete compacto de spinning negro y plata montado en una caña con mango de corcho junto a un río claro de truchas",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Shimano FX y Shimano Sienna FG comparten chasis y capacidades de hilo idénticas en cada talla (160 m de 0,25 mm en talla 2500 y 180 m de 0,30 mm en talla 4000), pero el Sienna FG añade un rodamiento extra (3+1 frente a 2+1), mejor suavidad bajo tensión y acabados superiores por apenas 8 a 12 euros más. Si buscas el mínimo precio absoluto, el FX cumple; si vas a lanzar señuelos con frecuencia, merece la pena el Sienna FG o dar el salto al Catana FE.",
+  "comparisonTable": {
+    "caption": "Comparativa de Shimano FX y Sienna FG frente a sus rivales directos de entrada",
+    "headers": [
+      "Modelo",
+      "Rodamientos",
+      "Peso (talla 2500)",
+      "Capacidad (talla 2500)",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Shimano FX (FC)",
+        "2+1",
+        "250 g",
+        "0,25 mm / 160 m",
+        "22–32 € / $"
+      ],
+      [
+        "Shimano Sienna FG",
+        "3+1",
+        "250 g",
+        "0,25 mm / 160 m",
+        "30–42 € / $"
+      ],
+      [
+        "Daiwa Crossfire LT",
+        "3+1",
+        "225 g",
+        "0,20 mm / 150 m",
+        "32–45 € / $"
+      ],
+      [
+        "Shimano Catana FE",
+        "3+1",
+        "260 g",
+        "0,25 mm / 160 m",
+        "45–58 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shimano FX 2500 / 4000",
+      "badge": "💶 Más Barato de Shimano",
+      "bestFor": "Iniciación, pesca recreativa ocasional, flotador y fondo ligero",
+      "gearType": "Carrete spinning gama básica AR-C",
+      "diameterOrWeight": "Tallas 1000 a 4000 (205 g – 320 g)",
+      "capacityOrSpec": "2500: 0,25 mm / 160 m | 4000: 0,30 mm / 180 m",
+      "priceRange": "22–32 € / $",
+      "keySpecs": [
+        "Bobina de aluminio AR-C con labio biselado para lances limpios",
+        "Sistema de bobinado Varispeed que evita que el hilo se monte",
+        "2 rodamientos a bolas + 1 de rodillos (antiretroceso)",
+        "Freno delantero de 4 kg (2500) y 8,5 kg (4000)"
+      ],
+      "pros": [
+        "Precio imbatible con garantía mecánica de Shimano",
+        "Bobina de aluminio real en lugar de plástico barato",
+        "Capacidad de hilo muy equilibrada para monofilamentos de 0,20–0,30 mm"
+      ],
+      "cons": [
+        "Al contar solo con 2+1 rodamientos, muestra algo más de juego en la manivela",
+        "Sin sellado marino: exige endulzado inmediato si toca agua salada"
+      ],
+      "analysis": "Shimano FX (en su generación FX FC) demuestra que no hace falta gastar mucho para tener un carrete funcional con bobina metálica AR-C. A diferencia de los combos genéricos sin marca que se atascan al primer lance, el FX integra el sistema de oscilación Varispeed de Shimano para repartir el monofilamento de forma ordenada. En talla 2500 pesa 250 gramos, tiene un ratio 5.0:1 (71 cm por vuelta) y aloja 160 metros de nylon 0,25 mm o unos 220 metros de 0,20 mm, suficiente para trucha en río, carpa pequeña o spinning ocasional en puerto. Si subes a la talla 4000 (320 g, 5.2:1, 82 cm por vuelta), la capacidad pasa a 180 metros de 0,30 mm y el freno alcanza los 8,5 kg, permitiéndote pescar a fondo ligero desde espigón o con flotador corrido.",
+      "queryES": "Shimano FX carrete",
+      "queryUS": "Shimano FX spinning reel"
+    },
+    {
+      "name": "Shimano Sienna FG",
+      "badge": "🏆 Mejor Calidad-Precio",
+      "bestFor": "Spinning ligero frecuente en río, embalse y puerto tranquilo",
+      "gearType": "Carrete spinning entrada mejorado",
+      "diameterOrWeight": "Tallas 500 a 4000 (195 g – 320 g)",
+      "capacityOrSpec": "2500: 0,25 mm / 160 m | C3000: 0,25 mm / 210 m",
+      "priceRange": "30–42 € / $",
+      "keySpecs": [
+        "3 rodamientos a bolas + 1 de rodillos para un giro más fino",
+        "Bobina de aluminio AR-C y tecnología Varispeed",
+        "Disponible en versiones con bobina profunda y compacta (C3000)",
+        "Estética negra/roja muy cuidada y equilibrio sólido"
+      ],
+      "pros": [
+        "El rodamiento extra aporta suavidad real frente al FX al recoger señuelos",
+        "Misma capacidad de hilo versátil en toda la gama 1000–4000",
+        "Excelente primer carrete para niños o pescadores que lanzan todo el día"
+      ],
+      "cons": [
+        "Freno de 4 kg en talla 2500, algo justo para grandes depredadores",
+        "Manivela clásica con botón de plegado rápido en lugar de roscada"
+      ],
+      "analysis": "El Shimano Sienna FG es el hermano refinado del FX y uno de los carretes más vendidos de Amazon a nivel mundial. Comparte las dimensiones exteriores, el peso y las capacidades de bobina exactas del FX, pero añade un tercer rodamiento de bolas que reduce la fricción interna en el eje y la manivela. Esa pequeña diferencia mecánica se nota mucho cuando pasas cuatro horas recogiendo cucharillas en un río truchero o pequeños vinilos para black bass. Además, el Sienna FG se comercializa en talla C3000 (250 g, cuerpo 2500 con bobina para 210 m de 0,25 mm) y en versiones con trenzado precargado en algunos packs de Amazon USA. Por menos de 40 euros, ofrece una fiabilidad difícil de superar.",
+      "queryES": "Shimano Sienna FG",
+      "queryUS": "Shimano Sienna FG spinning reel"
+    },
+    {
+      "name": "Daiwa Crossfire LT",
+      "badge": "🪶 Alternativa Ligera",
+      "bestFor": "Spinning ultraligero y ligero con líneas finas",
+      "gearType": "Carrete spinning LT de entrada",
+      "diameterOrWeight": "Tallas 1000 a 5000 (215 g – 295 g)",
+      "capacityOrSpec": "2500: 0,20 mm / 150 m | Freno ATD 10 kg",
+      "priceRange": "32–45 € / $",
+      "keySpecs": [
+        "Cuerpo LT (Light & Tough) 25 g más ligero que el Sienna 2500",
+        "Freno ATD de hasta 10 kg en talla 2500–3000",
+        "Bobina ABS de aluminio de perfil menos profundo",
+        "3+1 rodamientos y engranaje Tough Digigear"
+      ],
+      "pros": [
+        "Freno mucho más potente y progresivo que el del FX/Sienna en talla 2500",
+        "Bobina más superficial: ahorras hilo al cargar trenzado fino",
+        "Ligereza notable en mano"
+      ],
+      "cons": [
+        "Acabado de cuerpo en ABS algo más sobrio",
+        "Menor disponibilidad de piezas de repuesto económicas que Shimano"
+      ],
+      "analysis": "Si comparas el Shimano Sienna FG directamente con el Daiwa Crossfire LT, la batalla se decide en dos detalles: peso y freno. El Crossfire LT talla 2500 pesa 225 gramos (25 g menos que el Sienna) y declara 10 kg de freno ATD frente a los 4 kg del Sienna 2500. Además, su bobina admite 150 metros de 0,20 mm en lugar de 160 metros de 0,25 mm, lo que resulta más práctico si vas a montar directamente trenzado fino PE #0.8 o #1.0.",
+      "queryES": "Daiwa Crossfire LT",
+      "queryUS": "Daiwa Crossfire LT spinning reel"
+    },
+    {
+      "name": "Shimano Catana FE",
+      "badge": "⬆️ El Siguiente Escalón",
+      "bestFor": "Pescadores que buscan mayor suavidad y estética G-Free",
+      "gearType": "Carrete spinning G-Free Body",
+      "diameterOrWeight": "Tallas 1000 a 4000 (215 g – 320 g)",
+      "capacityOrSpec": "2500: 0,25 mm / 160 m | Freno 4–8,5 kg",
+      "priceRange": "45–58 € / $",
+      "keySpecs": [
+        "Cuerpo G-Free que mejora el balance en cañas largas",
+        "Bobina AR-C y tecnología Varispeed II",
+        "3+1 rodamientos de calidad superior al Sienna",
+        "Disponible en versiones HG de recogida rápida"
+      ],
+      "pros": [
+        "Sensación de giro más compacta y sin vibraciones",
+        "Versiones HG muy útiles para spinning en costa",
+        "Excelente puente entre el Sienna y el Sedona FJ"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el Shimano FX",
+        "Mismo límite de freno de 4 kg en talla 2500"
+      ],
+      "analysis": "Shimano Catana FE toma el relevo justo por encima del Sienna FG aportando el cuerpo G-Free (que acerca el centro de gravedad hacia la mano) y versiones de ratio rápido HG en las tallas populares. Mantiene las mismas capacidades de hilo que el FX y el Sienna, por lo que cualquier bobina cargada o cálculo de metros te servirá igual, pero con una fluidez de recogida más pulida.",
+      "queryES": "Shimano Catana FE",
+      "queryUS": "Shimano Catana FE spinning reel"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tabla real de capacidad de hilo del Shimano FX y Sienna (1000 a 4000)",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el Shimano FX como el Shimano Sienna FG comparten exactamente las mismas dimensiones de bobina AR-C en cada talla. Esto facilita muchísimo el cálculo de metros al comprar monofilamento o trenzado en Amazon, sabiendo de antemano si necesitas una bobina de 150 metros o una de 300 metros para no quedarte corto.",
+        "Ten en cuenta que los datos de fábrica están medidos con nylon cilíndrico calibrado. Si vas a bobinar trenzado (como PowerPro o Daiwa J-Braid), recuerda que su diámetro efectivo en bobina ocupa algo más de volumen que el declarado en etiqueta y conviene colocar siempre una base de nylon económico para evitar que el trenzado resbale."
+      ],
+      "table": {
+        "headers": [
+          "Talla FX / Sienna",
+          "Peso y Ratio",
+          "Capacidad Nylon (mm / m)",
+          "Capacidad Trenzado orientativa"
+        ],
+        "rows": [
+          [
+            "1000",
+            "205 g | 5.0:1 (66 cm)",
+            "0,18 / 170 · 0,20 / 140 · 0,25 / 90",
+            "PE #0.8 (0,13 mm) ~ 150 m"
+          ],
+          [
+            "2500",
+            "250 g | 5.0:1 (71 cm)",
+            "0,20 / 240 · 0,25 / 160 · 0,30 / 110",
+            "PE #1.2 (0,16 mm) ~ 170 m"
+          ],
+          [
+            "C3000 (Sienna)",
+            "250 g | 5.0:1 (71 cm)",
+            "0,25 / 210 · 0,30 / 130 · 0,35 / 100",
+            "PE #1.5 (0,19 mm) ~ 180 m"
+          ],
+          [
+            "4000",
+            "320 g | 5.2:1 (82 cm)",
+            "0,25 / 260 · 0,30 / 180 · 0,35 / 130",
+            "PE #2.0 (0,23 mm) ~ 200 m"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Diferencias mecánicas reales entre Shimano FX y Sienna FG",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista, el FX y el Sienna FG parecen el mismo carrete pintado con distinto esquema de color (plata y negro en el FX; negro y rojo en el Sienna). Ambos comparten el chasis de grafito XT-7, el rotor, la bobina AR-C de aluminio y el sistema de oscilación Varispeed que ordena el hilo de forma cruzada.",
+        "La diferencia crítica está en el interior: el Sienna FG monta un rodamiento adicional a bolas (3+1 frente a 2+1 en el FX) apoyando el eje principal, lo que reduce el juego lateral de la manivela y suaviza el giro cuando recoges señuelos con resistencia en el agua, como cucharillas del número 3 o crankbaits pequeños."
+      ],
+      "callout": {
+        "label": "Truco para cargar trenzado en el FX o Sienna",
+        "text": "Ni el FX ni el Sienna traen banda de goma antideslizante en la bobina. Antes de cargar trenzado, da 15 o 20 vueltas con un monofilamento de nylon de 0,22 mm bien apretado y átalo al trenzado con un nudo Albright o Uni-to-Uni."
+      }
+    },
+    {
+      "heading": "¿Aguantan el agua salada el Shimano FX y el Sienna FG?",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos carretes están diseñados pensando principalmente en agua dulce (ríos, lagos y pantanos), pueden utilizarse en puertos, escolleras tranquilas o playas en jornadas ocasionales siempre que extremes el cuidado posterior. Al carecer de juntas selladas Coreprotect, el salitre puede penetrar con facilidad en el rodamiento del guiahilos y en los casquillos del cuerpo.",
+        "Para alargar su vida útil en costa, nunca apoyes el carrete sobre la arena, limpia el cuerpo y la bobina con un paño humedecido en agua dulce al volver a casa y aplica una gota de aceite fino para carretes en el rodillo del guiahilos tras cada dos o tres salidas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué talla y modelo comprar entre FX, Sienna y sus rivales",
+    "paragraphs": [
+      "Si estás montando una caña económica para niños, para pescar a corcho en pantano o como equipo ocasional de vacaciones, el Shimano FX en talla 2500 o 4000 cumple de sobra por menos de 30 euros. Para spinning de trucha en arroyos o rockfishing muy ligero, elige la talla 1000 con nylon de 0,18 mm o trenzado PE #0.6.",
+      "Si vas a practicar spinning de forma habitual cada fin de semana, invierte los 10 euros adicionales que cuesta el Shimano Sienna FG (idealmente en talla 2500 o C3000) o considera el Daiwa Crossfire LT si buscas un freno más potente y menor peso. Para pesca en mar de forma continua, conviene subir al escalón del Shimano Nasci FC."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es mejor, Shimano FX o Shimano Sienna FG?",
+      "answer": "El Shimano Sienna FG es mejor porque incorpora 3+1 rodamientos frente a los 2+1 del FX, ofreciendo una recogida más fluida, menor holgura en la manivela y mayor durabilidad bajo uso frecuente de señuelos, manteniendo exactamente el mismo peso y capacidad de hilo por una diferencia de precio mínima."
+    },
+    {
+      "question": "¿Cuánto hilo de 0,25 mm cabe en un Shimano Sienna 2500?",
+      "answer": "En la bobina estándar del Shimano Sienna FG 2500 (y del FX 2500) caben exactamente 160 metros de monofilamento de 0,25 mm, o bien 240 metros de 0,20 mm. Si eliges la talla C3000, la capacidad sube hasta 210 metros de 0,25 mm manteniendo el mismo cuerpo compacto de 250 gramos."
+    },
+    {
+      "question": "¿Sirve el Shimano FX 4000 para surfcasting?",
+      "answer": "El Shimano FX 4000 no está diseñado para surfcasting de lance largo con plomos de 100–120 gramos; su freno (8,5 kg) y engranaje están pensados para spinning medio, pesca a fondo ligero con plomos de 30–60 g o flotador en espigón. Para surfcasting desde playa necesitas tallas 8000–14000 con bobina cónica."
+    },
+    {
+      "question": "¿Traen bobina de repuesto el Shimano FX y el Sienna FG?",
+      "answer": "Por norma general, ni el Shimano FX ni el Shimano Sienna FG incluyen bobina de repuesto en la caja estándar de Amazon, entregándose únicamente con una bobina de aluminio instalada."
+    }
+  ],
+  "relatedSlugs": [
+    "tamanos-carretes-pesca-1000-2500-4000-8000-guia",
+    "que-significan-letras-carretes-shimano-daiwa-c-s-hg-xg",
+    "como-regular-freno-carrete-pesca-porcentaje-linea",
+    "ratio-recogida-tmv-carrete-lento-vs-rapido"
+  ]
+}

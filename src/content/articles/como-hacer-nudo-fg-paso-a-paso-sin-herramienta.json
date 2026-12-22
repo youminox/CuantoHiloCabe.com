@@ -1,0 +1,193 @@
+{
+  "id": 126,
+  "slug": "como-hacer-nudo-fg-paso-a-paso-sin-herramienta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hilos-y-lineas-de-pesca",
+  "title": "Cómo hacer el nudo FG paso a paso (el más fino para anillas)",
+  "metaDescription": "Tutorial detallado para atar trenzado y fluorocarbono con el nudo FG al 95% de resistencia, cuántas pasadas dar según calibre y cómo rematarlo sin deslizamiento.",
+  "primaryKeyword": "como hacer nudo fg paso a paso",
+  "secondaryKeywords": [
+    "capacidad bobina carrete",
+    "hilo trenzado pe mm",
+    "fluorocarbono bajo linea",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Daiichi Seiko Knot Assist 2.0",
+    "Seaguar Red Label"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Unión trenzado PE + fluorocarbono/nylon",
+    "diameterOrSize": "PE #0.6 a PE #6.0 / Bajo 0,18 a 1,00 mm",
+    "capacityOrAction": "Hasta 95 % de resistencia lineal",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning, jigging, eging y surfcasting"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1355,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El nudo FG une hilo trenzado con un bajo de fluorocarbono o nylon mediante un trenzado cruzado en forma de trampa china, sin doblar el fluorocarbono en el punto de tracción. Mantiene hasta el 95 % de la resistencia de la línea y genera un perfil cilindrico ultrafino que atraviesa las microanillas de las cañas sin golpear al lanzar.",
+  "products": [
+    {
+      "name": "Daiichi Seiko Knot Assist 2.0",
+      "badge": "🏆 Mejor Herramienta Nudo FG",
+      "bestFor": "Atar nudos FG perfectos con viento, frío o en embarcación",
+      "gearType": "Tensor portátil para nudo FG",
+      "diameterOrWeight": "105 mm plegado / 50 g",
+      "capacityOrSpec": "Compatible con PE #0.3 a #6.0 y bajos hasta 70 lb",
+      "priceRange": "32–44 € / $",
+      "keySpecs": [
+        "Brazo tensor de carbono reforzado con mordazas de goma",
+        "Mantiene tensión constante en el trenzado sin usar los dientes",
+        "Diseño plegable que cabe en cualquier bolsillo de chaleco",
+        "Acelera el trenzado cruzado a menos de 45 segundos"
+      ],
+      "pros": [
+        "Logra espiras totalmente uniformes y apretadas a la primera",
+        "Evita cortes en los dedos o tensión irregular en embarcación en movimiento",
+        "Funciona igual de bien con trenzados ultrafinos de rockfishing"
+      ],
+      "cons": [
+        "Precio elevado frente a hacerlo manualmente con práctica",
+        "Requiere recordar llevarlo encima si pescas desde orilla"
+      ],
+      "analysis": "Aunque el nudo FG puede hacerse sin accesorios, el Daiichi Seiko Knot Assist 2.0 es el estándar profesional para quienes pescan con bajos largos o necesitan rehacer el montaje de noche y con viento. Su brazo elástico sujeta el trenzado bajo tensión constante, permitiendo que te concentres únicamente en cruzar el fluorocarbono de un lado a otro con una cadencia limpia y sin deslizamientos.",
+      "queryES": "Daiichi Seiko Knot Assist 2.0",
+      "queryUS": "Daiichi Seiko Knot Assist 2.0"
+    },
+    {
+      "name": "Seaguar Red Label",
+      "badge": "🎯 Fluorocarbono Referencia",
+      "bestFor": "Bajos de línea resistentes a la abrasión para spinning y bass",
+      "gearType": "Fluorocarbono 100 % PVDF",
+      "diameterOrWeight": "0,20 mm a 0,52 mm",
+      "capacityOrSpec": "Alta densidad para morder bien las espiras del FG",
+      "priceRange": "14–22 € / $",
+      "keySpecs": [
+        "100 % fluorocarbono con índice de refracción cercano al agua",
+        "Dureza superficial equilibrada para que el trenzado muerda sin patinar",
+        "Excelente resistencia al roce contra rocas y estructuras",
+        "Disponible en bobinas de 180 metros (200 yd)"
+      ],
+      "pros": [
+        "Permite apretar el nudo FG con total seguridad gracias a su rigidez justa",
+        "Muy fiable frente a dientes pequeños de lubina, trucha o black bass",
+        "Precio competitivo para cambiar el bajo con frecuencia"
+      ],
+      "cons": [
+        "Más rígido que un nylon para nudos directos al señuelo en diámetros gruesos",
+        "No incluye banda elástica sujeta-hilo en algunos formatos antiguos"
+      ],
+      "analysis": "El Seaguar Red Label combina muy bien con el nudo FG porque su superficie de fluorocarbono puro tiene la firmeza justa para que las espiras del trenzado se claven al tensar, evitando que el bajo resbale hacia fuera en el primer lance.",
+      "queryES": "Seaguar Red Label fluorocarbono",
+      "queryUS": "Seaguar Red Label fluorocarbon"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el nudo FG supera al Albright o al Uni-to-Uni",
+      "level": 2,
+      "paragraphs": [
+        "En nudos clásicos como el Albright, el Blood o el doble Uni, el fluorocarbono debe doblarse formando un bucle de 180 grados alrededor del cual se enrolla el trenzado. Ese doblez crea un escalón grueso que golpea contra la cerámica de las anillas en cada lance, restando metros y acelerando el desgaste del trenzado.",
+        "El nudo FG elimina ese bucle por completo. El fluorocarbono permanece totalmente recto mientras las espiras cruzadas del trenzado lo abrazan desde fuera. Cuando tiras de ambos extremos, el trenzado se estrecha y muerde microscópicamente la superficie del fluorocarbono: cuanta más fuerza hace el pez, más aprieta el agarre."
+      ]
+    },
+    {
+      "heading": "Paso a paso para hacer el nudo FG sin herramienta",
+      "level": 2,
+      "paragraphs": [
+        "La clave para atar el FG a mano en la orilla es mantener el trenzado tenso en todo momento. Puedes lograrlo sujetando la línea que viene de la caña con los dientes (con suavidad, solo para tensar) o enrollando cuatro vueltas en el dedo meñique mientras la caña descansa apoyada en el suelo o en un cañero."
+      ],
+      "bullets": [
+        "1. Tensa el trenzado: deja unos 25 cm de trenzado libre hacia un lado y mantén tensa la línea principal que va al carrete.",
+        "2. Primer cruce: coloca el extremo del fluorocarbono en perpendicular sobre el trenzado, dejando unos 10 cm de sobrante.",
+        "3. Trenzado alterno: pasa el fluorocarbono por debajo del trenzado desde la izquierda hacia la derecha y vuelve por encima; después haz lo mismo desde la derecha hacia la izquierda. Eso cuenta como un par (2 pasadas).",
+        "4. Completa las pasadas: repite el cruce alterno entre 16 y 24 veces según el grosor de tu línea, manteniendo las espiras juntas y sin montar unas encima de otras.",
+        "5. Primer medio nudo de bloqueo: suelta la tensión y haz un medio nudo simple con el cabo del trenzado abrazando tanto la línea principal como el sobrante del fluorocarbono.",
+        "6. El apretado crítico: humedece el nudo con saliva y tira con fuerza y progresividad del trenzado principal y del fluorocarbono principal (envuelve el hilo en un trapo o guante para no cortarte). Verás cómo el nudo se oscurece al clavarse.",
+        "7. Remate final (Rizzuto o medios nudos): haz 3 o 4 medios nudos alternos solo sobre el trenzado principal, corta el sobrante de fluorocarbono dejando 1-2 mm (puedes quemar ligeramente la punta con mechero haciendo un pequeño hongo de tope) y remata con otros 4 medios nudos con el trenzado antes de cortar al ras."
+      ]
+    },
+    {
+      "heading": "Cuántas pasadas dar según el diámetro de trenzado y fluorocarbono",
+      "level": 2,
+      "paragraphs": [
+        "Dar demasiadas vueltas con un fluorocarbono muy grueso vuelve el nudo largo e innecesariamente rígido; dar pocas vueltas con un trenzado fino hace que el nudo patine bajo tensión. Ajusta el número de pasadas totales (cada cruce izquierda + derecha suma 2 pasadas) según la combinación de calibres."
+      ],
+      "table": {
+        "headers": [
+          "Calibre Trenzado (PE)",
+          "Calibre Fluorocarbono",
+          "Pasadas totales recomendadas"
+        ],
+        "rows": [
+          [
+            "PE #0.4 – #0.8 (Ultraligero / Eging)",
+            "0,18 mm – 0,25 mm",
+            "20 a 24 pasadas"
+          ],
+          [
+            "PE #1.0 – #1.5 (Spinning medio)",
+            "0,28 mm – 0,40 mm",
+            "16 a 20 pasadas"
+          ],
+          [
+            "PE #2.0 – #3.0 (Spinning pesado)",
+            "0,45 mm – 0,60 mm",
+            "14 a 16 pasadas"
+          ],
+          [
+            "PE #4.0 – #6.0 (Jigging / Popping)",
+            "0,70 mm – 1,00 mm",
+            "12 a 14 pasadas"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Cómo saber si el nudo FG está bien apretado",
+        "text": "Un nudo FG bien ejecutado cambia ligeramente de tono al tensarlo: el trenzado se vuelve translúcido y oscuro porque se incrusta en el fluorocarbono. Si al tirar fuerte el fluorocarbono se mueve aunque sea un milímetro antes de bloquearse, deséchalo y repite el apretado antes de lanzar."
+      }
+    },
+    {
+      "heading": "Errores comunes que hacen fallar el nudo FG",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual ocurre al intentar apretar el nudo sin haber hecho el primer medio nudo de bloqueo: las espiras se destensan y el fluorocarbono sale disparado. El segundo error es no lubricar las líneas antes de apretar en seco, lo que genera fricción térmica que debilita el polietileno del trenzado.",
+        "Por último, nunca cortes el sobrante de fluorocarbono completamente al ras sin dejar un milímetro o sin hacer el pequeño tope térmico con el mechero si pescas con bajos muy rígidos de más de 0,50 mm."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El nudo FG funciona también con monofilamento de nylon en lugar de fluorocarbono?",
+      "answer": "Sí, funciona perfectamente con monofilamento de nylon para hacer puentes de surfcasting o bajos elásticos. De hecho, al ser el nylon ligeramente más blando que el fluorocarbono, el trenzado se clava con mucha facilidad al apretar."
+    },
+    {
+      "question": "¿Por qué se me desliza el fluorocarbono cuando tiro del nudo FG?",
+      "answer": "Ocurre por falta de tensión durante el trenzado alterno o por no apretar lo suficiente después del primer medio nudo de bloqueo. Asegúrate de tirar con fuerza usando un trapo o guantes hasta que las espiras muerdan el bajo."
+    },
+    {
+      "question": "¿Puedo pasar el nudo FG por las anillas de la caña al lanzar?",
+      "answer": "Sí, esa es precisamente su mayor ventaja. Al quedar recto y fino, puedes usar bajos de fluorocarbono largos (de 1,5 a 2,5 metros) y recoger el nudo dentro de la caña o incluso en la bobina del carrete sin riesgo de enganches en las anillas."
+    },
+    {
+      "question": "¿Es obligatorio quemar la punta del fluorocarbono con un mechero?",
+      "answer": "No es obligatorio en calibres finos (0,20 a 0,35 mm) si rematas con suficientes medios nudos por encima del corte. En bajos gruesos de más de 0,50 mm, crear una bolita mínima con la llama aporta un seguro mecánico extra frente a tirones extremos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hilos-trenzados-pesca",
+    "mejores-fluorocarbonos-pesca-bajos-linea",
+    "powerpro-spectra-super-8-slick-v2-analisis",
+    "mejores-hilos-monofilamento-nylon-pesca"
+  ]
+}

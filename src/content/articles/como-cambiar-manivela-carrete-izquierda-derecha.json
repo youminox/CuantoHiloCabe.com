@@ -1,0 +1,220 @@
+{
+  "id": 156,
+  "slug": "como-cambiar-manivela-carrete-izquierda-derecha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "carretes-de-pesca",
+  "title": "Cómo cambiar la manivela de un carrete de spinning a zurdo o diestro",
+  "metaDescription": "Guía rápida para invertir el lado de recogida en carretes con tornillo pasante y de manivela roscada directa sin dañar la rosca del eje.",
+  "primaryKeyword": "como cambiar manivela carrete izquierda derecha",
+  "secondaryKeywords": [
+    "carrete spinning surfcasting",
+    "capacidad hilo bobina",
+    "freno agua salada",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Shimano FX",
+    "Shimano Sahara FJ"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Carrete de spinning / surfcasting",
+    "diameterOrSize": "Tallas 1000 a 14000",
+    "capacityOrAction": "Manivela ambidiestra (L/R)",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning, surfcasting y boloñesa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "9 min de lectura",
+  "wordCount": 1747,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar la manivela de un carrete de spinning de izquierda a derecha (o viceversa), identifica primero su sistema de fijación: si lleva un tapón en el lado opuesto al brazo, desenróscalo, extrae la manivela, cámbiala de lado y vuelve a apretar el tornillo pasante. Si es de rosca directa a la corona, gira la manivela hacia atrás sujetando el rotor, pásala al otro lado y recoloca el tapón protector.",
+  "products": [
+    {
+      "name": "Shimano FX",
+      "badge": "🏆 Mejor para iniciarse",
+      "bestFor": "Pescadores que buscan un carrete económico con tornillo pasante sencillo de invertir",
+      "gearType": "Carrete de spinning (tornillo pasante)",
+      "diameterOrWeight": "250 g (talla 2500)",
+      "capacityOrSpec": "0,25 mm / 160 m | Ratio 5.0:1 | Freno 4 kg",
+      "priceRange": "22–32 € / $",
+      "keySpecs": [
+        "Cuerpo XT-7 ligero con tapón lateral roscado",
+        "Bobina AR-C de aluminio forjado en frío",
+        "2+1 rodamientos blindados",
+        "Cambio de manivela en menos de 30 segundos"
+      ],
+      "pros": [
+        "Sistema de tornillo pasante muy intuitivo para principiantes",
+        "Arandela metálica resistente en el tapón lateral",
+        "Excelente relación calidad-precio para agua dulce y mar suave"
+      ],
+      "cons": [
+        "Ligera holgura en el eje hexagonal tras muchas jornadas intensas",
+        "No incluye bobina extra de repuesto"
+      ],
+      "analysis": "El Shimano FX es la referencia más clara para entender el sistema tradicional de eje hexagonal con tornillo pasante. Al desenroscar el tapón plástico del lateral derecho, liberas el tornillo largo que atraviesa la corona de fundición y permite extraer la manivela por el lado opuesto. Su montaje ambidiestro es completamente simétrico, por lo que tanto si lanzas con la derecha y recoges con la izquierda como al revés, el carrete mantiene exactamente el mismo equilibrio y suavidad de giro. Con capacidades como 0,25 mm / 160 m en talla 2500 o 0,30 mm / 180 m en talla 4000, resulta ideal para aprender a mantener limpio el eje y engrasar ligeramente el cuadradillo antes de cada temporada.",
+      "queryES": "carrete Shimano FX 2500 4000",
+      "queryUS": "Shimano FX spinning reel"
+    },
+    {
+      "name": "Shimano Sahara FJ",
+      "badge": "⚙️ Mejor manivela roscada directa",
+      "bestFor": "Pescadores de spinning medio que exigen cero holguras en la manivela",
+      "gearType": "Carrete de spinning (rosca directa / screw-in)",
+      "diameterOrWeight": "240 g (talla 2500)",
+      "capacityOrSpec": "0,25 mm / 160 m | Ratio 5.0:1 | Freno 9 kg",
+      "priceRange": "75–95 € / $",
+      "keySpecs": [
+        "Manivela roscada directamente al engranaje principal",
+        "Engranaje Hagane forjado en frío y SilentDrive",
+        "4+1 rodamientos con freno delantero de 9 kg",
+        "Rosca inversa en un lado y estándar en el opuesto"
+      ],
+      "pros": [
+        "Elimina por completo el juego o claqueteo al clavar",
+        "Transmisión más directa de la fuerza en combates largos",
+        "Tapón lateral estanco con junta tórica de goma"
+      ],
+      "cons": [
+        "Requiere atención al sentido de giro para no trasroscar la corona",
+        "Precio superior a los modelos de tornillo pasante"
+      ],
+      "analysis": "El Shimano Sahara FJ da el salto al sistema screw-in (manivela roscada directamente sobre el eje hueco de la corona). A diferencia de los carretes de gama de entrada, no lleva tornillo pasante ni eje hexagonal: el brazo de la manivela dispone de un espárrago mecanizado con dos roscas independientes (una a derechas y otra a izquierdas) o un eje reversible según la generación. Esto elimina el típico juego de la manivela cuando trabajas señuelos de superficie o jigs pesados. Además, su freno de 9 kg en talla 2500 y 11 kg en talla 4000 lo convierten en una herramienta muy sólida para lubina, robalo, trucha grande o black bass.",
+      "queryES": "carrete Shimano Sahara FJ 2500 4000",
+      "queryUS": "Shimano Sahara FJ spinning reel"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué casi todos los carretes de spinning son ambidiestros",
+      "level": 2,
+      "paragraphs": [
+        "De fábrica, la gran mayoría de carretes de spinning y surfcasting salen montados con la manivela en el lado izquierdo. Aunque pueda parecer extraño para alguien diestro, la ergonomía del spinning moderno está pensada para sujetar la caña con el brazo hábil —el derecho en un diestro— para clavar, bombear el pez y animar paseantes o vinilos con precisión, mientras la mano izquierda se limita a recoger hilo.",
+        "Sin embargo, muchos pescadores que vienen de la pesca con flotador, del surfcasting clásico o de carretes de casting prefieren recoger con la mano derecha o simplemente se sienten más cómodos cambiando el brazo. Por ello, los fabricantes diseñan el cuerpo del carrete con una corona hueca simétrica que admite el montaje indistinto a izquierda o derecha en menos de dos minutos."
+      ],
+      "bullets": [
+        "Diestro estándar en spinning: caña en mano derecha, manivela en lado izquierdo.",
+        "Zurdo estándar en spinning: caña en mano izquierda, manivela en lado derecho.",
+        "Excepción importante: los carretes de baitcasting y curricán de tambor giratorio NO son reversibles; debes comprar la versión Left (LH) o Right (RH) específica."
+      ]
+    },
+    {
+      "heading": "Diferencias entre manivela de tornillo pasante y rosca directa",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aplicar fuerza sobre la manivela, debes identificar qué sistema monta tu carrete. Forzar una manivela de rosca directa creyendo que lleva tornillo pasante —o girar al revés un espárrago de aluminio— es la causa número uno de roscas pasadas en carretes nuevos."
+      ],
+      "table": {
+        "headers": [
+          "Característica",
+          "Sistema de tornillo pasante (hexagonal)",
+          "Sistema de rosca directa (screw-in)"
+        ],
+        "rows": [
+          [
+            "Gama habitual",
+            "Iniciación y gama media-baja (< 60 €)",
+            "Gama media-alta y alta (> 70 €)"
+          ],
+          [
+            "Pieza en el lado opuesto",
+            "Tapón plástico o metálico unido a un tornillo largo",
+            "Tapón protector corto roscado al cuerpo"
+          ],
+          [
+            "Cómo se suelta la manivela",
+            "Desenroscando el tapón del lado contrario",
+            "Girando la manivela hacia atrás sujetando el rotor"
+          ],
+          [
+            "Holgura en recogida",
+            "Ligero juego tras meses de uso",
+            "Cero holgura; acople sólido a la corona"
+          ],
+          [
+            "Riesgo al cambiar de lado",
+            "Perder la arandela fina de nylon del tapón",
+            "Trasroscar el aluminio si entra torcido"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Paso a paso en carretes con tornillo pasante",
+      "level": 2,
+      "paragraphs": [
+        "Este mecanismo está presente en modelos muy populares como el Shimano FX, Daiwa Crossfire o la mayoría de carretes de surfcasting económicos. El eje central de la manivela es una barra de sección hexagonal que atraviesa la corona de lado a lado y queda fijada por un tornillo opuesto."
+      ],
+      "bullets": [
+        "1. Sujeta la manivela con una mano y gira en sentido antihorario el tapón situado en el lado contrario del cuerpo del carrete.",
+        "2. Retira el tapón completo (verás que lleva un tornillo largo solidario) y comprueba que no se caiga la pequeña arandela plástica o metálica que evita que se afloje.",
+        "3. Tira suavemente de la manivela hacia fuera. Si lleva tiempo sin abrirse y tiene salitre, aplica una gota de aceite ligero y mueve el brazo arriba y abajo sin forzar.",
+        "4. Limpia el eje hexagonal con un paño seco, aplica una película mínima de grasa marina en el cuadradillo e introdúcelo por el lado contrario.",
+        "5. Encaja el tornillo pasante por el nuevo lado libre y apriétalo firme con los dedos hasta que no quede juego lateral, sin usar alicates."
+      ],
+      "callout": {
+        "label": "Consejo de mantenimiento",
+        "text": "Si tu carrete de tornillo pasante tiene un ligero juego al recoger, nunca aprietes el tapón con herramientas. Revisa si falta la arandela de ajuste junto a la base de la manivela o añade una arandela fina de acero calibrada para eliminar la holgura sin dañar el cuerpo de grafito."
+      }
+    },
+    {
+      "heading": "Paso a paso en carretes de manivela roscada directa (screw-in)",
+      "level": 2,
+      "paragraphs": [
+        "En carretes como Shimano Sahara FJ, Ultegra, Daiwa Fuego LT o Penn Battle III/IV, la manivela se enrosca directamente dentro del eje hueco del engranaje principal. Para soltarla no debes buscar un tornillo pasante, sino desenroscar el propio brazo de la manivela.",
+        "Ten muy presente que el sentido de rosca cambia según el lado: en el lado izquierdo, la manivela se aprieta girando hacia delante (en el sentido de recogida) y se afloja girando hacia atrás. En el lado derecho ocurre exactamente lo mismo respecto al sentido de recogida: siempre aprieta al recoger y afloja al girar hacia atrás, porque los fabricantes usan rosca izquierda en un lado y rosca derecha en el otro para que nunca se suelte mientras peleas un pez."
+      ],
+      "bullets": [
+        "1. Activa el antirretroceso si tu carrete tiene palanca, o simplemente sujeta firmemente el rotor con una mano para que no gire.",
+        "2. Con la otra mano, gira la manivela en el sentido contrario al de recogida normal (hacia atrás). En un par de vueltas quedará suelta.",
+        "3. Desenrosca el tapón protector del lado opuesto del cuerpo (suele tener una pequeña junta tórica de goma).",
+        "4. Introduce el espárrago de la manivela en el nuevo lado completamente recto y gira hacia delante (sentido de recogida). Si notas resistencia en la primera vuelta, detente y vuelve a alinear la rosca.",
+        "5. Coloca el tapón protector en el lado que ha quedado libre para impedir la entrada de agua salada y arena al interior de la corona."
+      ]
+    },
+    {
+      "heading": "Errores frecuentes que dañan la corona o las roscas",
+      "level": 2,
+      "paragraphs": [
+        "El aluminio mecanizado de las manivelas screw-in y las coronas de aleación de zinc o aluminio son mucho más blandos que el acero inoxidable. Un mal gesto al cambiar la manivela de lado puede dejar el carrete inutilizable antes de estrenarlo."
+      ],
+      "bullets": [
+        "Olvidar la junta tórica del tapón opuesto: si pescas en el mar sin esa goma, el salitre entrará directo al rodamiento principal del engranaje.",
+        "Forzar un espárrago cruzado: la rosca debe entrar suave con dos dedos durante las primeras 3 o 4 vueltas. Si se traba al inicio, está entrando torcida.",
+        "Apretar el tornillo pasante en exceso: el tapón suele tener rosca plástica o cuerpo de aluminio fino; un exceso de par parte la cabeza del tornillo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no puedo cambiar la manivela de lado en mi carrete de casting?",
+      "answer": "Los carretes de baitcasting y curricán tienen una mecánica asimétrica con el devanador, el embrague de estrella y la leva de liberación en posiciones fijas. No son ambidiestros: debes elegir al comprar la versión LH (manivela izquierda) o RH (manivela derecha)."
+    },
+    {
+      "question": "¿Qué hago si el tapón del lado opuesto está bloqueado por el salitre?",
+      "answer": "No uses alicates metálicos directamente sobre el plástico porque lo marcarás o partirás. Enjuaga la zona con agua tibia dulce durante un par de minutos, aplica una gota de aceite penetrante en la unión y utiliza un trozo de cámara de bicicleta o goma para mejorar el agarre con los dedos."
+    },
+    {
+      "question": "¿Es normal que el eje de la manivela roscada tenga dos roscas distintas?",
+      "answer": "Sí, en muchos carretes de rosca directa el espárrago es de doble paso (una rosca fina y otra más ancha, o una a derechas y otra a izquierdas) para que siempre se apriete al recoger, independientemente de si la montas en el lado izquierdo o en el derecho."
+    },
+    {
+      "question": "¿Conviene poner fijatornillos en la manivela al cambiarla de lado?",
+      "answer": "No es recomendable usar fijatornillos químicos en carretes de pesca porque dificultan el mantenimiento y pueden atacar plásticos del cuerpo. Basta con mantener la rosca limpia, aplicar una mínima película de grasa marina y apretar firme con la mano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-carretes-spinning-calidad-precio",
+    "mejores-carretes-surfcasting-lance-largo",
+    "shimano-fx-sienna-carrete-analisis-capacidad",
+    "daiwa-ninja-lt-carrete-analisis-opiniones"
+  ]
+}

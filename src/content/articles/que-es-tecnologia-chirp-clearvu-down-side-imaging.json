@@ -1,0 +1,189 @@
+{
+  "id": 63,
+  "slug": "que-es-tecnologia-chirp-clearvu-down-side-imaging",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "detectores-de-peces-y-sondas",
+  "title": "CHIRP, ClearVü, Down Imaging y Side Imaging explicados fácil",
+  "metaDescription": "Qué tecnología de escaneo necesitas realmente según pesques en orilla, kayak o barco, y por qué CHIRP separa peces pegados al fondo con mayor nitidez.",
+  "primaryKeyword": "que es chirp clearvu down imaging side imaging",
+  "secondaryKeywords": [
+    "sonda pesca gps chirp",
+    "detector peces orilla kayak",
+    "transductor batimetria",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Striker Vivid 5cv",
+    "Garmin Striker Vivid 7sv"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Sonda CHIRP + Escaneo Down (ClearVü) y Lateral (SideVü)",
+    "diameterOrSize": "Pantallas de 5\" a 7\" con transductor GT20 / GT52",
+    "capacityOrAction": "Separación de blancos y mapeo lateral hasta 40–60 m",
+    "environment": "Agua dulce y mar (kayak, pato y embarcación)",
+    "modality": "Búsqueda de estructuras, Jigging, Spinning y Curricán"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1278,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "CHIRP es la evolución del sonar 2D tradicional: barre múltiples frecuencias continuas para dibujar arcos más nítidos y separar peces pegados al fondo. ClearVü (Garmin) y Down Imaging (Humminbird/Lowrance) proyectan un haz fino de alta frecuencia hacia abajo con detalle fotográfico de ramas y rocas. Side Imaging (o SideVü) añade haces laterales para escanear hasta 40–60 metros a ambos lados del barco o kayak.",
+  "products": [
+    {
+      "name": "Garmin Striker Vivid 5cv",
+      "badge": "🏆 Equilibrio para Kayak y Barca Ligera",
+      "bestFor": "Pescadores que buscan CHIRP 2D + ClearVü vertical en pantalla cómoda",
+      "gearType": "Sonda GPS de 5 pulgadas con CHIRP tradicional y ClearVü",
+      "diameterOrWeight": "Pantalla WVGA 5\" (800 x 480 px), transductor GT20-TM",
+      "capacityOrSpec": "CHIRP 77/200 kHz + ClearVü 455/800 kHz + Quickdraw Contours",
+      "priceRange": "280–340 € / $",
+      "keySpecs": [
+        "Pantalla dividida cómoda para ver 2D CHIRP y ClearVü a la vez",
+        "GPS integrado para marcar árboles sumergidos y piedras",
+        "Creación de mapas batimétricos propios con líneas cada 30 cm",
+        "7 paletas Vivid de alto contraste bajo sol directo"
+      ],
+      "pros": [
+        "Excelente equilibrio entre precio, consumo y tamaño de pantalla",
+        "Muestra con claridad las ramas de árboles donde el 2D solo ve manchas",
+        "Fácil de instalar en kayak o embarcación auxiliar"
+      ],
+      "cons": [
+        "No incluye escaneo lateral (SideVü)",
+        "Sin conectividad Wi-Fi para sincronizar con ActiveCaptain"
+      ],
+      "analysis": "La Garmin Striker Vivid 5cv es la puerta de entrada ideal para aprovechar la combinación de CHIRP tradicional y ClearVü sin disparar el presupuesto ni cargar baterías enormes. Sus 5 pulgadas permiten dividir la pantalla en dos mitades legibles: a la izquierda buscas los arcos gruesos de depredadores con el sonar CHIRP, y a la derecha confirmas al instante en la vista ClearVü si esa mancha del fondo es un arbusto sumergido, una piedra cuadrada o un banco compacto de pez pasto.",
+      "queryES": "Garmin Striker Vivid 5cv sonda pesca",
+      "queryUS": "Garmin Striker Vivid 5cv Fishfinder"
+    },
+    {
+      "name": "Garmin Striker Vivid 7sv",
+      "badge": "💎 Vista Lateral Completa (SideVü)",
+      "bestFor": "Escanear grandes embalses y localizar estructuras a izquierda y derecha",
+      "gearType": "Sonda GPS 7\" con CHIRP, ClearVü y SideVü + Wi-Fi",
+      "diameterOrWeight": "Pantalla 7\" (800 x 480 px), transductor GT52HW-TM",
+      "capacityOrSpec": "Escaneo lateral hasta 50–60 m por banda + ActiveCaptain",
+      "priceRange": "460–550 € / $",
+      "keySpecs": [
+        "Incluye los tres modos: CHIRP tradicional, ClearVü y SideVü",
+        "Transductor GT52HW-TM de alto rendimiento para agua dulce",
+        "Conectividad Wi-Fi integrada para compartir mapas y rutas",
+        "Pantalla ancha imprescindible para interpretar el barrido lateral"
+      ],
+      "pros": [
+        "Multiplica por diez el área explorada en cada pasada",
+        "Permite ver árboles o peces sin pasarles justo por encima y asustarlos",
+        "Incluye Wi-Fi para actualizar software y descargar batimetrías"
+      ],
+      "cons": [
+        "Transductor más largo, requiere soporte robusto en kayak",
+        "Mayor consumo de batería que los modelos de 4\" y 5\""
+      ],
+      "analysis": "Cuando das el salto a una pantalla de 7 pulgadas como la Garmin Striker Vivid 7sv, el SideVü (Side Imaging) cambia por completo tu forma de pescar. En lugar de navegar a ciegas esperando pasar justo encima de una piedra aislada, avanzas en línea recta y ves en pantalla una radiografía de 30 metros a tu izquierda y 30 metros a tu derecha. Si detectas un tronco caído o un banco de peces a 20 metros del kayak, solo tienes que marcar un waypoint sobre la imagen y lanzar hacia allí sin espantarlos con el casco.",
+      "queryES": "Garmin Striker Vivid 7sv sonda pesca",
+      "queryUS": "Garmin Striker Vivid 7sv Fishfinder"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es la tecnología CHIRP y por qué supera al sonar 2D clásico",
+      "level": 2,
+      "paragraphs": [
+        "Un sonar 2D convencional emite pulsos en una única frecuencia fija, por ejemplo 200 kHz. Es rápido y fiable, pero cuando dos peces nadan muy juntos o un depredador descansa pegado a una roca, la sonda antigua suele fundirlos en una sola mancha gruesa.",
+        "La tecnología CHIRP (Compressed High-Intensity Radiated Pulse) envía en cada disparo un barrido continuo de frecuencias —por ejemplo de 150 a 240 kHz— en lugar de un único tono. Al recibir mucha más información acústica de vuelta, el procesador separa objetivos separados por apenas un par de centímetros, dibuja arcos mucho más limpios y reduce el ruido eléctrico en la pantalla."
+      ],
+      "bullets": [
+        "Mejor separación de blancos: distingue peces individuales dentro de un banco de pasto.",
+        "Lectura pegada al fondo: identifica depredadores tumbados justo sobre la grava.",
+        "Menor interferencia: mantiene arcos definidos incluso a velocidad de navegación moderada."
+      ]
+    },
+    {
+      "heading": "ClearVü y Down Imaging: fotografía acústica bajo el casco",
+      "level": 2,
+      "paragraphs": [
+        "ClearVü (nombre comercial de Garmin) y Down Imaging o DownScan (términos usados por Humminbird y Lowrance) cumplen exactamente la misma función: escanean directamente debajo de la embarcación usando frecuencias muy altas (455 kHz u 800 kHz) con un haz estrecho en forma de abanico fino.",
+        "A diferencia del cono ancho del CHIRP, aquí no verás arcos grandes de peces; verás el contorno casi fotográfico de las ramas de un árbol, los pilares de un puente, escalones de piedra y pequeños puntos brillantes que representan peces. Es el complemento perfecto para confirmar qué hay debajo cuando el 2D muestra una mancha dudosa."
+      ],
+      "callout": {
+        "label": "Por qué no debes usar solo ClearVü para buscar peces",
+        "text": "Al tener un haz muy estrecho de proa a popa y más estrecho que el 2D en profundidad, en ClearVü los peces aparecen como puntitos pequeños fáciles de pasar por alto. Úsalo siempre en pantalla dividida junto al CHIRP 2D: el CHIRP detecta los peces y el ClearVü te explica en qué estructura están."
+      }
+    },
+    {
+      "heading": "Side Imaging / SideVü: el radar lateral que ahorra horas",
+      "level": 2,
+      "paragraphs": [
+        "Side Imaging (Humminbird), StructureScan (Lowrance) o SideVü (Garmin) proyectan dos haces de alta frecuencia hacia los costados, barriendo el fondo desde debajo del barco hasta 30 o 60 metros a izquierda y derecha.",
+        "La pantalla se divide por una línea central vertical que representa el recorrido de tu embarcación, flanqueada por una franja oscura que corresponde a la columna de agua. A partir de ahí se despliega el relieve del fondo a ambos lados, proyectando sombras oscuras detrás de rocas, troncos o peces suspendidos. Midiendo la longitud de esa sombra puedes calcular incluso a qué altura del fondo está suspendido un banco."
+      ]
+    },
+    {
+      "heading": "Comparativa práctica: qué tecnología elegir según tu embarcación",
+      "level": 2,
+      "paragraphs": [
+        "No todo el mundo necesita gastar dinero en un equipo con escaneo lateral. La elección inteligente depende del tamaño de tu pantalla, de dónde pesques y de si te desplazas con motor, remos o desde la orilla."
+      ],
+      "table": {
+        "headers": [
+          "Tecnología",
+          "Qué muestra mejor",
+          "Pantalla mínima ideal",
+          "Recomendado para..."
+        ],
+        "rows": [
+          [
+            "CHIRP 2D tradicional",
+            "Arcos de peces, termoclina y dureza del fondo",
+            "4\" – 5\"",
+            "Orilla (sondas lanzables), pato y kayak ligero"
+          ],
+          [
+            "ClearVü / Down Imaging",
+            "Detalle nítido de ramas, rocas y puentes",
+            "5\"",
+            "Kayak de pesca y barcas en embalses con cobertura"
+          ],
+          [
+            "Side Imaging / SideVü",
+            "Estructuras y bancos a 30–50 m por cada lado",
+            "7\" o superior",
+            "Barcas a motor y kayaks de gran eslora"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es lo mismo ClearVü que Down Imaging?",
+      "answer": "Sí, a efectos prácticos son la misma tecnología de escaneo vertical de alta frecuencia. Cada fabricante usa su propia marca comercial: Garmin lo llama ClearVü, Humminbird lo denomina Down Imaging y Lowrance lo comercializa como DownScan."
+    },
+    {
+      "question": "¿Merece la pena comprar Side Imaging en una pantalla de 5 pulgadas?",
+      "answer": "No es recomendable. Al dividir una pantalla de 5 pulgadas entre el lado izquierdo, el lado derecho y la columna de agua, las estructuras se ven diminutas y cuesta distinguir los peces. Para aprovechar bien el Side Imaging conviene partir de 7 pulgadas."
+    },
+    {
+      "question": "¿Funciona el Side Imaging si estoy parado en el mismo sitio?",
+      "answer": "No correctamente. Tanto el Down Imaging como el Side Imaging necesitan un desplazamiento constante (ideal entre 3 y 8 km/h) para ir construyendo la imagen línea a línea. Si te quedas inmóvil, la pantalla dibujará rayas horizontales estiradas."
+    },
+    {
+      "question": "¿Necesito CHIRP si pesco principalmente desde orilla?",
+      "answer": "En sondas portátiles lanzables como las Deeper de última generación, el CHIRP aporta una gran ventaja en orilla porque separa mucho mejor los peces pegados al suelo y permite leer el fondo con claridad incluso en lances cortos desde espigones o playas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sondas-detectores-peces-orilla-kayak-barco",
+    "garmin-striker-vivid-4cv-5cv-sonda-analisis",
+    "mejores-sondas-pesca-portatiles-lanzables-movil",
+    "como-interpretar-sonda-pesca-arcos-fondo-termoclina"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": 122,
+  "slug": "como-ajustar-sensibilidad-ganancia-ruido-sonda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "detectores-de-peces-y-sondas",
+  "title": "Cómo ajustar sensibilidad, colorline y filtro de ruido en tu sonda",
+  "metaDescription": "Elimina interferencias en superficie y falsos ecos de burbujas dejando la ganancia justa para ver incluso el descenso vertical de tu vinilo o jig.",
+  "primaryKeyword": "como ajustar sensibilidad ganancia ruido sonda pesca",
+  "secondaryKeywords": [
+    "sonda pesca gps chirp",
+    "detector peces orilla kayak",
+    "transductor batimetria",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Striker Vivid 5cv",
+    "Lowrance HOOK Reveal 5"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Sonda de pesca tradicional / CHIRP (Garmin, Lowrance, Deeper)",
+    "diameterOrSize": "Ajuste manual de Ganancia (65–85 %), Colorline y Filtro de Ruido",
+    "capacityOrAction": "Optimizado para detectar arcos reales, termoclinas y jigs en caída",
+    "environment": "Mar y agua dulce",
+    "modality": "Kayak, barco, pato y pesca vertical"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1361,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ajustar correctamente tu sonda, desactiva el modo automático y sube la sensibilidad (ganancia) hasta que aparezca una ligera lluvia de puntitos en la columna de agua, y luego bájala un 5–10 % hasta que el fondo quede limpio y veas caer tu jig o plomo. Usa el filtro de ruido superficial solo en nivel «Bajo» para limpiar burbujas sin borrar peces cerca de la superficie, y ajusta el Colorline (Grayline) para distinguir fondos duros de roca frente a fango blando.",
+  "products": [
+    {
+      "name": "Garmin Striker Vivid 5cv",
+      "badge": "🏆 Referencia en claridad de ajuste",
+      "bestFor": "Kayak y embarcación ligera buscando paletas de alto contraste y control manual fácil",
+      "gearType": "Sonda GPS de 5 pulgadas con transductor GT20-TM (CHIRP + ClearVü)",
+      "diameterOrWeight": "500 g | Pantalla 5\" (800×480 px)",
+      "capacityOrSpec": "CHIRP tradicional + ClearVü 455/800 kHz | GPS Quickdraw Contours",
+      "priceRange": "320–390 € / $",
+      "keySpecs": [
+        "7 paletas Vivid de alto contraste para distinguir arcos de peces del fondo",
+        "Control rápido de Ganancia y Claridad de Superficie desde la barra lateral",
+        "Transductor GT20-TM incluido para lectura nítida tradicional y de estructura",
+        "GPS integrado de alta sensibilidad para marcar piedras y crear mapas propios"
+      ],
+      "pros": [
+        "Menú muy intuitivo para pasar de ganancia automática a ajuste manual en 2 clics",
+        "Excelente separación de ecos en aguas con partículas en suspensión",
+        "Visible bajo sol directo sin reflejos molestos"
+      ],
+      "cons": [
+        "No admite tarjetas cartográficas comerciales (usa mapas Quickdraw propios)",
+        "Requiere batería externa de 12V"
+      ],
+      "analysis": "La Garmin Striker Vivid 5cv es una de las mejores escuelas para aprender a exprimir los ajustes manuales de una sonda sin perderse en menús complejos. Sus siete paletas de colores Vivid multiplican el contraste entre los ecos débiles (plancton, burbujas, ruido) y los ecos sólidos (vejigas natatorias de peces, piedras duras o un jig metálico). Ajustando la ganancia de forma manual alrededor del 70–78 % y manteniendo la claridad de superficie en «Baja», permite seguir perfectamente un vinilo plomado de 15 gramos bajando hacia un cardumen de luciopercas o lubinas.",
+      "queryES": "Garmin Striker Vivid 5cv sonda pesca",
+      "queryUS": "Garmin Striker Vivid 5cv fishfinder"
+    },
+    {
+      "name": "Lowrance HOOK Reveal 5",
+      "badge": "💡 Gran control de Colorline y FishReveal",
+      "bestFor": "Pescadores de depredadores que combinan DownScan con arcos CHIRP clásicos",
+      "gearType": "Sonda Plotter de 5 pulgadas con tecnología FishReveal",
+      "diameterOrWeight": "520 g | Pantalla SolarMAX 5\"",
+      "capacityOrSpec": "CHIRP 200 kHz + DownScan 455/800 kHz | Ranura microSD",
+      "priceRange": "340–420 € / $",
+      "keySpecs": [
+        "Función FishReveal que superpone los arcos CHIRP sobre la imagen fotográfica DownScan",
+        "Ajuste independiente de Colorline para leer dureza de fondo",
+        "Ajuste automático inteligente Autotuning que sirve de base para afinar en manual",
+        "Compatible con cartografía C-MAP y Navionics vía microSD"
+      ],
+      "pros": [
+        "Lectura muy clara de peces escondidos dentro de árboles o algas gracias a FishReveal",
+        "Pantalla SolarMAX legible incluso con gafas polarizadas",
+        "Permite cargar cartas náuticas detalladas"
+      ],
+      "cons": [
+        "El menú de sensibilidad y Colorline requiere algo más de práctica inicial que Garmin",
+        "Consumo ligeramente mayor con el brillo al máximo"
+      ],
+      "analysis": "En la gama Lowrance, el ajuste de Colorline es una de las herramientas más potentes para interpretar el lecho marino o de embalse. La Lowrance HOOK Reveal 5 combina esa lectura clásica con la vista FishReveal, que proyecta los arcos brillantes de los peces directamente encima de la imagen de alta definición DownScan. Si dejas la sensibilidad en automático todo el día, la sonda tiende a sobre-filtrar en aguas turbias; al pasar a modo manual y subir ligeramente la ganancia junto al Colorline, destapan detalles de estructuras y peces suspensos que pasan desapercibidos de fábrica.",
+      "queryES": "Lowrance HOOK Reveal 5 sonda",
+      "queryUS": "Lowrance HOOK Reveal 5 fishfinder"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué debes abandonar el modo «Ganancia Automática»",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las sondas salen de fábrica configuradas en ganancia o sensibilidad automática. Ese modo está pensado para que un principiante vea una pantalla limpia y bonita sin ruidos, pero tiene un coste oculto: para evitar mostrar motas en el agua, el algoritmo recorta la potencia de recepción cuando hay algas, polen o corriente.",
+        "El resultado es que pierdes los ecos más sutiles, como peces pequeños de pasto, la línea de la termoclina o la caída vertical de tu señuelo. Pasar a sensibilidad manual te devuelve el control total en menos de treinta segundos."
+      ]
+    },
+    {
+      "heading": "Método de 3 pasos para calibrar la sensibilidad (ganancia) perfecta",
+      "level": 2,
+      "paragraphs": [
+        "Cada masa de agua tiene una densidad distinta de partículas en suspensión, por lo que no existe un porcentaje único válido para todo el año. Sigue este procedimiento rápido cada vez que cambies de zona o de profundidad:"
+      ],
+      "bullets": [
+        "Paso 1: Cambia la sensibilidad de «Auto» a «Manual» y súbela poco a poco (normalmente entre el 75 % y el 88 %) hasta que la pantalla se llene de un punteado fino de interferencias (como nieve suave).",
+        "Paso 2: Baja la ganancia despacio en tramos del 2–3 % hasta que ese punteado casi desaparezca, dejando solo unos pocos puntitos aislados. Ese es el umbral exacto de máxima sensibilidad útil para esa agua.",
+        "Paso 3 (prueba del jig): Deja caer un plomo o vinilo verticalmente bajo el transductor. Si ves una línea diagonal o vertical limpia bajando en la pantalla, el ajuste es perfecto."
+      ],
+      "callout": {
+        "label": "Regla rápida sobre el «ruido ligero»",
+        "text": "Una pantalla 100 % azul o blanca impoluta casi siempre significa que llevas la sensibilidad demasiado baja. Ver un par de motas aisladas en la columna de agua es señal de que tu sonda está escuchando todo lo que pasa debajo."
+      }
+    },
+    {
+      "heading": "Colorline / Grayline: cómo leer la dureza del fondo",
+      "level": 2,
+      "paragraphs": [
+        "El ajuste de Colorline (llamado Grayline en equipos antiguos o contraste de fondo en otras marcas) no cambia la potencia del pulso, sino cómo la pantalla colorea la intensidad del rebote en el lecho. Su función es decirte si estás pescando sobre fango blando, arena compacta o roca viva.",
+        "Cuando el Colorline está bien calibrado (habitualmente entre el 65 % y el 75 %), una banda fina y oscura o de color apagado indica un fondo blando de limo o fango que absorbe la señal. Por el contrario, una banda gruesa y de color brillante intenso (amarillo vivo, rojo o blanco según la paleta) delata piedra dura, grava o un escalón rocoso donde suelen apostarse depredadores."
+      ]
+    },
+    {
+      "heading": "Filtro de ruido y claridad de superficie sin perder peces",
+      "level": 2,
+      "paragraphs": [
+        "Los dos primeros metros bajo el casco o bajo una sonda portátil suelen llenarse de ecos causados por burbujas de la hélice, olas o algas flotantes. Para limpiarlo existen dos controles que conviene manejar con extrema prudencia: el «Filtro de ruido» (Noise Reject) y la «Claridad de superficie» (Surface Clutter).",
+        "La tabla siguiente resume cómo configurarlos según el estado del agua sin cegar la sonda:"
+      ],
+      "table": {
+        "headers": [
+          "Parámetro",
+          "Aguas calmas / limpias",
+          "Agua turbia o con oleaje",
+          "Riesgo si lo subes al máximo"
+        ],
+        "rows": [
+          [
+            "Ganancia / Sensibilidad",
+            "Manual (70 – 82 %)",
+            "Manual (62 – 74 %)",
+            "Satura la pantalla de nieve y oculta arcos"
+          ],
+          [
+            "Claridad de superficie",
+            "Desactivada o Baja",
+            "Media",
+            "Borra peces reales en los 2 primeros metros"
+          ],
+          [
+            "Filtro de ruido (Noise)",
+            "Desactivado o Bajo",
+            "Bajo o Medio",
+            "Elimina ecos de jigs y señuelos pequeños"
+          ],
+          [
+            "Velocidad de desplazamiento",
+            "Media / Rápida (1x–2x)",
+            "Rápida (para pesca vertical)",
+            "Deforma los arcos si no coincide con tu deriva"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué aparecen rayas verticales o interferencias cuando arranco el motor eléctrico?",
+      "answer": "Es ruido electromagnético provocado por el variador de velocidad del motor eléctrico o por compartir la misma batería entre el motor y la sonda. Usa una batería independiente para la sonda o sube un punto el filtro de ruido."
+    },
+    {
+      "question": "¿Cómo sé si una mancha cerca del fondo es un pez o una piedra?",
+      "answer": "Observa el color del eco y la separación respecto al suelo: los peces con vejiga natatoria suelen devolver un arco o trazo con centro de color intenso separado del fondo. Si la mancha sale pegada y del mismo color que el lecho, suele ser una roca o tocón."
+    },
+    {
+      "question": "¿Debo desactivar siempre el «Fish ID» (iconos de pececitos)?",
+      "answer": "Sí. Los iconos automáticos de peces confunden burbujas, ramas flotantes y algas con capturas reales. Aprender a leer arcos sin procesar te dará información mucho más fiable sobre el tamaño y la posición real del pez."
+    },
+    {
+      "question": "¿Qué velocidad de pantalla (Scroll Speed) conviene usar en kayak?",
+      "answer": "Para remar o derivar lento en kayak (2–4 km/h), una velocidad media o 1x dibuja arcos bien proporcionados. Si pescas en vertical fondeado buscando ver tu vinilo subir y bajar, súbela al máximo para tener respuesta instantánea."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sondas-detectores-peces-orilla-kayak-barco",
+    "garmin-striker-vivid-4cv-5cv-sonda-analisis",
+    "mejores-sondas-pesca-portatiles-lanzables-movil",
+    "mejores-sondas-pesca-gps-chirp-kayak-barco"
+  ]
+}

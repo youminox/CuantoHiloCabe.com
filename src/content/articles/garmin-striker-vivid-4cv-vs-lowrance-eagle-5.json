@@ -1,0 +1,208 @@
+{
+  "id": 273,
+  "slug": "garmin-striker-vivid-4cv-vs-lowrance-eagle-5",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "detectores-de-peces-y-sondas",
+  "title": "Garmin Striker Vivid 4cv vs Lowrance Eagle / HOOK Reveal",
+  "metaDescription": "Comparamos pantalla, ClearVü vs DownScan/FishReveal, facilidad de montaje en kayak y precio en Amazon entre Garmin y Lowrance.",
+  "primaryKeyword": "garmin striker vivid 4cv vs lowrance eagle",
+  "secondaryKeywords": [
+    "sonda pesca gps chirp",
+    "detector peces orilla kayak",
+    "transductor batimetria",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Striker Vivid 4cv",
+    "Lowrance Eagle 5 SplitShot"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Sondas GPS CHIRP con escaneo vertical",
+    "diameterOrSize": "Pantallas 4,3\" vs 5,0\" | 12V DC",
+    "capacityOrAction": "ClearVü (Garmin) vs DownScan + FishReveal (Lowrance)",
+    "environment": "Embalses, ríos y mar costero",
+    "modality": "Kayak, pato y embarcación ligera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1622,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Garmin Striker Vivid 4cv gana en compacidad, facilidad de uso en kayak y creación rápida de batimetrías Quickdraw Contours a menor precio. La Lowrance Eagle 5 SplitShot ofrece una pantalla de 5 pulgadas mucho más legible de pie, tecnología FishReveal (que superpone arcos CHIRP sobre DownScan) y soporte para cartas náuticas en ranura microSD.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Garmin Striker Vivid 4cv vs Lowrance Eagle 5 SplitShot",
+    "headers": [
+      "Especificación",
+      "Garmin Striker Vivid 4cv",
+      "Lowrance Eagle 5 SplitShot"
+    ],
+    "rows": [
+      [
+        "Tamaño y formato de pantalla",
+        "4,3 pulgadas vertical (272 x 480 px)",
+        "5,0 pulgadas horizontal IPS (800 x 480 px)"
+      ],
+      [
+        "Transductor incluido",
+        "GT20-TM (CHIRP tradicional + ClearVü)",
+        "SplitShot HD (CHIRP gran angular + DownScan)"
+      ],
+      [
+        "Tecnología de identificación",
+        "Paletas Vivid (7 colores de alto contraste)",
+        "FishReveal (arcos CHIRP sobre estructura DownScan)"
+      ],
+      [
+        "Cartografía y batimetría",
+        "GPS plotter sin mapas + Quickdraw Contours (2M acres)",
+        "Genesis Live + ranura microSD (C-MAP / Navionics)"
+      ],
+      [
+        "Consumo eléctrico típico",
+        "~0,40 A (muy bajo, ideal batería 7–10 Ah)",
+        "~0,55 A (batería recomendada 10–12 Ah)"
+      ],
+      [
+        "Precio habitual en Amazon",
+        "180 – 230 € / $",
+        "290 – 360 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Garmin Striker Vivid 4cv",
+      "badge": "🛶 Mejor para Kayak y Presupuesto Ajustado",
+      "bestFor": "Kayaks, patos (float tubes), barcas neumáticas y pescadores que buscan simplicidad",
+      "gearType": "Sonda GPS CHIRP con ClearVü y creación de batimetrías",
+      "diameterOrWeight": "Pantalla 4,3\" (9,8 x 17,4 x 4,5 cm) | 0,3 kg",
+      "capacityOrSpec": "Transductor GT20-TM (77/200 kHz + 455/800 kHz ClearVü) + GPS integrado",
+      "priceRange": "180–230 € / $",
+      "keySpecs": [
+        "7 paletas de colores Vivid de alto contraste para distinguir fondo duro de peces",
+        "Software Quickdraw Contours integrado para dibujar tus propios mapas cada 30 cm",
+        "GPS de alta sensibilidad para marcar waypoints de piedras, cortados y árboles",
+        "Consumo mínimo que aguanta todo el fin de semana con una batería de litio de 7–10 Ah"
+      ],
+      "pros": [
+        "Tamaño compacto que no estorba al remar ni ocupa espacio en la consola del kayak",
+        "Menús intuitivos que dominas en diez minutos sin perder tiempo calibrando",
+        "Excelente relación prestaciones-precio con transductor ClearVü incluido"
+      ],
+      "cons": [
+        "Pantalla vertical estrecha: al dividir la vista en CHIRP + ClearVü se ve algo pequeña",
+        "No admite tarjetas microSD ni cartas náuticas comerciales (solo puntos GPS y tus curvas)"
+      ],
+      "analysis": "La Garmin Striker Vivid 4cv es la reina indiscutible de los kayaks ligeros y patos de pesca porque ofrece lo esencial con cero complicaciones. Su transductor GT20-TM entrega una lectura limpia tanto en agua dulce somera como en fondos marinos de hasta 100 metros, y las nuevas paletas de colores Vivid facilitan separar el eco de un depredador pegado a una piedra. Aunque no tiene ranura para mapas comerciales, su función Quickdraw Contours compensa con creces en embalses y costas locales: simplemente navegas por tu zona y la sonda dibuja en directo líneas batimétricas cada 30 centímetros, guardando hasta 2 millones de acres en memoria interna.",
+      "queryES": "Garmin Striker Vivid 4cv sonda pesca",
+      "queryUS": "Garmin Striker Vivid 4cv fishfinder"
+    },
+    {
+      "name": "Lowrance Eagle 5 SplitShot",
+      "badge": "🖥️ Mejor Pantalla y Cartografía",
+      "bestFor": "Embarcaciones pequeñas, kayaks de pedales grandes y quienes quieren vista dividida nítida",
+      "gearType": "Sonda GPS Plotter con pantalla IPS, SplitShot HD y FishReveal",
+      "diameterOrWeight": "Pantalla 5,0\" horizontal IPS | 800 x 480 px",
+      "capacityOrSpec": "Transductor SplitShot HD + FishReveal + ranura microSD + Genesis Live",
+      "priceRange": "290–360 € / $",
+      "keySpecs": [
+        "Pantalla IPS de 5 pulgadas con visión perfecta desde cualquier ángulo y con gafas polarizadas",
+        "Tecnología FishReveal que combina arcos de peces CHIRP sobre la imagen realista DownScan",
+        "Autotuning Sonar que ajusta automáticamente la ganancia y sensibilidad según profundidad",
+        "Ranura microSD compatible con cartas náuticas C-MAP y batimetrías en tiempo real Genesis Live"
+      ],
+      "pros": [
+        "La pantalla horizontal de 5\" permite dividir vista tradicional y DownScan con total claridad",
+        "Se ve perfectamente con gafas de sol polarizadas desde cualquier ángulo de la bañera",
+        "Conector twist-lock mejorado mucho más sólido que generaciones anteriores"
+      ],
+      "cons": [
+        "Precio sensiblemente más alto que la Garmin 4cv",
+        "No tiene pantalla táctil (manejo por botones) y consume algo más de batería"
+      ],
+      "analysis": "La Lowrance Eagle 5 SplitShot (sucesora directa de la popular gama HOOK Reveal) juega en un escalón superior en ergonomía visual. El salto de una pantalla vertical de 4,3 pulgadas a un panel IPS horizontal de 5 pulgadas con resolución 800 x 480 píxeles se nota muchísimo cuando pescas de pie en una barca o cuando divides la pantalla para ver al mismo tiempo el sonar CHIRP tradicional, el DownScan y el mapa. Su gran baza diferencial es FishReveal: en lugar de obligarte a interpretar dos ventanas distintas, proyecta los arcos de colores vivos del CHIRP directamente encima de la estructura fotográfica del fondo, haciendo evidente qué árbol sumergido tiene peces activos.",
+      "queryES": "Lowrance Eagle 5 SplitShot sonda",
+      "queryUS": "Lowrance Eagle 5 SplitShot fishfinder"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Pantalla vertical de 4,3\" frente a panel IPS horizontal de 5\"",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia física entre ambos equipos define dónde brilla cada uno. La Garmin Striker Vivid 4cv apuesta por un formato vertical estrecho pensado para ir pegado al cuerpo del pescador en un kayak o pato; en pantalla completa muestra muy bien la columna de agua, pero si activas la pantalla dividida (CHIRP + ClearVü + mapa), cada ventana queda comprimida a pocos centímetros.",
+        "La Lowrance Eagle 5 SplitShot utiliza un panel IPS panorámico de 5 pulgadas con casi el triple de píxeles totales. Al ser tecnología IPS, mantiene el contraste y los colores intactos incluso cuando la miras de lado o llevas gafas polarizadas bajo sol intenso, permitiendo trabajar cómodamente en pantalla partida."
+      ],
+      "bullets": [
+        "Kayak estrecho o pato (distancia ojo-pantalla < 60 cm): la Garmin 4cv es suficiente y estorba menos.",
+        "Barca de aluminio, neumática o kayak ancho (de pie): la Eagle 5 IPS marca una diferencia enorme en lectura."
+      ]
+    },
+    {
+      "heading": "ClearVü de Garmin frente a DownScan + FishReveal de Lowrance",
+      "level": 2,
+      "paragraphs": [
+        "Tanto ClearVü (Garmin) como DownScan (Lowrance) utilizan frecuencias altas de 455/800 kHz para dibujar el fondo con detalle casi fotográfico: ramas, pilares de puentes, escalones de roca y cardúmenes de peces pasto aparecen nítidos en lugar de borrones gruesos. En calidad pura de imagen estructural, ambos transductores rinden a un nivel muy parejo.",
+        "La ventaja práctica de Lowrance reside en FishReveal. En una sonda normal sin esta función, los peces pegados a una copa de árbol apenas se distinguen en DownScan porque son puntitos diminutos, obligándote a mirar la ventana CHIRP al lado. FishReveal fusiona ambos mundos en una sola imagen, resaltando en colores brillantes los arcos con vejiga natatoria justo encima de las ramas."
+      ],
+      "callout": {
+        "label": "Consejo de montaje en kayak",
+        "text": "Si montas el transductor por el interior del casco (in-hull) pegado con silicona o masilla marina, recuerda que el CHIRP tradicional atraviesa bien el polietileno fino, pero las frecuencias altas de ClearVü/DownScan pierden nitidez. Siempre que puedas, usa un brazo abatible lateral o el hueco scupper específico del kayak."
+      }
+    },
+    {
+      "heading": "GPS, cartas náuticas y creación de mapas en tiempo real",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde debes revisar bien cómo pescas. La Garmin Striker Vivid 4cv lleva GPS integrado de alta precisión para guardar puntos de pesca (waypoints), medir velocidad de curricán y grabar tus rutas sobre un fondo en blanco o sobre las líneas batimétricas que tú mismo vas creando con Quickdraw Contours. Sin embargo, no tiene ranura microSD para cargar cartas náuticas de costa.",
+        "La Lowrance Eagle 5 SplitShot incluye tanto el sistema gratuito de batimetría en vivo Genesis Live como una ranura microSD compatible con cartografía comercial C-MAP o Navionics. Si navegas por zonas costeras con bajos peligrosos, rías o grandes embalses donde quieres ver la línea de costa y contornos ya mapeados desde el primer minuto, Lowrance te da esa capacidad."
+      ]
+    },
+    {
+      "heading": "Autonomía eléctrica y facilidad de instalación",
+      "level": 2,
+      "paragraphs": [
+        "En jornadas largas de kayak o pato, el amperaje cuenta. La Garmin 4cv consume en torno a 0,4 amperios a brillo alto, lo que permite alimentar el equipo durante más de 15 horas con una pequeña batería portátil de 7 Ah o 10 Ah que cabe en un bolsillo estanco.",
+        "La Lowrance Eagle 5 consume algo más (alrededor de 0,55–0,65 A debido al tamaño y brillo de su pantalla IPS), por lo que conviene acompañarla de una batería de litio LiFePO4 de 10 o 12 Ah para disfrutar de dos jornadas completas sin sustos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuál comprar según tu embarcación y presupuesto",
+    "paragraphs": [
+      "Elige la Garmin Striker Vivid 4cv si pescas desde pato, kayak ligero o neumática pequeña, si tu presupuesto ronda los 200 euros y si buscas una sonda compacta, fiable y de consumo mínimo que te permita localizar peces y dibujar tus propios mapas de profundidad sin pagar por tarjetas cartográficas.",
+      "Da el salto a la Lowrance Eagle 5 SplitShot (o una HOOK Reveal 5 equivalente en oferta) si pescas desde embarcación, si pasas muchas horas mirando pantallas divididas con sol fuerte o si valoras tener FishReveal para detectar depredadores emboscados entre estructuras y la opción de usar mapas náuticos en microSD."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Garmin Striker Vivid 4cv trae mapas de España o Latinoamérica instalados?",
+      "answer": "No. Incluye GPS para marcar puntos, rutas y crear tus propias curvas de profundidad con Quickdraw Contours, pero no trae cartografía de costa ni admite tarjetas microSD con mapas."
+    },
+    {
+      "question": "¿Hasta qué profundidad leen bien estas dos sondas en el mar?",
+      "answer": "Con sus transductores de serie (GT20-TM y SplitShot HD), ambas marcan el fondo con fiabilidad hasta unos 150–200 metros en CHIRP tradicional de 200/77 kHz, aunque su rango óptimo de detalle para pesca costera y ClearVü/DownScan está entre 2 y 70 metros."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Lowrance HOOK Reveal 5 y la nueva Eagle 5?",
+      "answer": "La serie Lowrance Eagle sustituye a la HOOK Reveal manteniendo el concepto SplitShot + FishReveal, pero mejora notablemente la calidad de pantalla con un panel IPS visible con gafas polarizadas, añade un conector twist-lock más seguro y actualiza el transductor SplitShot HD."
+    },
+    {
+      "question": "¿Qué batería necesito para llevar cualquiera de las dos en un kayak?",
+      "answer": "Una batería de 12V de litio LiFePO4 de entre 7 Ah y 12 Ah con fusible de 3A en el cable positivo. Pesa menos de 1,5 kg, aguanta perfectamente las salpicaduras dentro de una caja estanca y da autonomía de sobra para todo el fin de semana."
+    }
+  ],
+  "relatedSlugs": [
+    "como-interpretar-sonda-pesca-arcos-fondo-termoclina",
+    "que-es-tecnologia-chirp-clearvu-down-side-imaging",
+    "frecuencias-sonda-pesca-50-77-200-455-800-khz",
+    "que-hilo-cana-usar-para-lanzar-sonda-deeper-garmin"
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "id": 37,
+  "slug": "tabla-equivalencias-pe-japones-mm-libras-kilos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hilos-y-lineas-de-pesca",
+  "title": "Tabla de equivalencias de hilo PE japonés (#) a milímetros y libras",
+  "metaDescription": "Guía definitiva para entender la numeración japonesa Gou (PE #0.3 a #8.0), convertirla a milímetros reales, libras y kilos, y evitar errores al comprar línea.",
+  "primaryKeyword": "tabla equivalencias pe japones a mm libras kilos",
+  "secondaryKeywords": [
+    "capacidad bobina carrete",
+    "hilo trenzado pe mm",
+    "fluorocarbono bajo linea",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Shimano Kairiki 8",
+    "Daiwa J-Braid Grand X8"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Trenzado PE (Gou)",
+    "diameterOrSize": "PE #0.3 – #8.0 (0,09 – 0,47 mm)",
+    "capacityOrAction": "Resistencia 6 – 100 lb (2,7 – 45 kg)",
+    "environment": "Mar y agua dulce",
+    "modality": "Spinning, jigging y casting"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "9 min de lectura",
+  "wordCount": 1804,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La numeración japonesa PE (# o Gou) mide la densidad lineal de la fibra —peso por unidad de longitud— y no el diámetro físico directo. Como referencia práctica, un PE #0.6 equivale a unos 0,128 mm (aprox. 10-12 lb), un PE #1.0 ronda los 0,165 mm (16-20 lb) y un PE #2.0 se sitúa cerca de 0,235 mm (30-35 lb). Usar la escala Gou evita sobrellenar la bobina.",
+  "products": [
+    {
+      "name": "Shimano Kairiki 8",
+      "badge": "🏆 Referencia en calibre real",
+      "bestFor": "Spinning técnico en mar y agua dulce",
+      "gearType": "Hilo trenzado de 8 hebras (PE)",
+      "diameterOrWeight": "0,06 mm a 0,33 mm (PE #0.4 a #4.0)",
+      "capacityOrSpec": "Bobinas de 150 m y 300 m",
+      "priceRange": "19–28 € / $",
+      "keySpecs": [
+        "Trenzado VT Construction Method de alta compactación",
+        "Calibre muy fiel a la escala japonesa Gou",
+        "Superficie lisa para reducir fricción en anillas",
+        "Disponible en verde mantis, gris acero y naranja"
+      ],
+      "pros": [
+        "Diámetro real muy contenido frente a trenzados americanos",
+        "Excelente salida de bobina en lances largos",
+        "Nudo estable con fluorocarbono mediante FG o Albright"
+      ],
+      "cons": [
+        "Pierde algo de tinte tras varias jornadas en agua salada",
+        "Sensible al roce directo con roca sin bajo de línea"
+      ],
+      "analysis": "El Shimano Kairiki 8 es una de las líneas más fiables para comprobar cómo funciona la escala PE en la práctica. Frente a trenzados estadounidenses que suelen declarar diámetros inferiores a los reales, el Kairiki mantiene una sección redonda y constante que coincide con las tablas de capacidad de carretes Shimano y Daiwa. En calibre 0,13 mm (aprox. PE #0.8) rinde con solvencia para lubina, robalo o black bass, permitiendo llenar bobinas 2500 y 3000 con 150 metros exactos y una cama mínima de nylon.",
+      "queryES": "Shimano Kairiki 8 hilo trenzado",
+      "queryUS": "Shimano Kairiki 8 braided line"
+    },
+    {
+      "name": "Daiwa J-Braid Grand X8",
+      "badge": "⚡ Mejor resistencia a la abrasión",
+      "bestFor": "Rockfishing, jigging y zonas de estructura",
+      "gearType": "Hilo trenzado Izanas de 8 hebras",
+      "diameterOrWeight": "0,06 mm a 0,42 mm (PE #0.4 a #6.0)",
+      "capacityOrSpec": "Bobinas de 135 m, 270 m y 300 m",
+      "priceRange": "18–32 € / $",
+      "keySpecs": [
+        "Fibra Izanas de polietileno de ultra alto peso molecular",
+        "Mayor cuerpo que la versión estándar para evitar pelucas",
+        "Equivalencia clara en mm, lb y PE en el etiquetado",
+        "Alta resistencia lineal al nudo"
+      ],
+      "pros": [
+        "Resiste mejor el viento lateral sin formar bucles",
+        "Etiquetado transparente entre mercado europeo y americano",
+        "Muy buena relación entre diámetro fino y carga de rotura"
+      ],
+      "cons": [
+        "Ligeramente más rígido en diámetros por debajo de 0,10 mm",
+        "La bobina de 135 m queda justa en carretes 4000"
+      ],
+      "analysis": "El Daiwa J-Braid Grand X8 resuelve el problema habitual de los pescadores que dudan entre comprar por milímetros o por libras. Su trenzado Izanas ofrece un tacto firme que facilita el bobinado uniforme bajo tensión y evita que la línea se clave entre capas cuando trabajas con señuelos pesados o en jigging ligero. En calibres PE #1.0 (0,13 mm declarado en Europa, ~18 lb) y PE #1.5 (0,18 mm, ~26 lb) ofrece un equilibrio sobresaliente para pesca costera y embarcación.",
+      "queryES": "Daiwa J-Braid Grand X8 hilo trenzado",
+      "queryUS": "Daiwa J-Braid Grand X8 braided line"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué significa realmente la numeración PE (#) o Gou japonés",
+      "level": 2,
+      "paragraphs": [
+        "Las siglas PE provienen de Polyethylene (polietileno de ultra alto peso molecular), el material base de los hilos trenzados modernos. A diferencia del monofilamento de nylon o del fluorocarbono —que se extrusionan en un solo filamento cilíndrico cuyo grosor se mide con micrómetro—, un trenzado está formado por 4, 8 o 12 hebras entrelazadas que pueden aplastarse ligeramente según la tensión.",
+        "Por esa razón, la industria pesquera japonesa utiliza la escala Gou (#), heredada de la medición textil de la seda. El estándar establece que un hilo PE #1.0 tiene una masa de aproximadamente 0,022 gramos por metro (200 denier por hebra equivalente en el estándar clásico), lo que en sección redonda se traduce en un diámetro teórico cercano a 0,165 mm. Si duplicas el número Gou a PE #2.0, duplicas el peso de fibra por metro, pero el diámetro no se duplica: crece según la raíz cuadrada del área, pasando a unos 0,235 mm."
+      ],
+      "bullets": [
+        "La escala PE mide densidad de masa por longitud, no grosor óptico.",
+        "Un PE #1.0 equivale teóricamente a 0,165 mm en monofilamento japonés estándar.",
+        "A igual número PE, un trenzado de 8 hebras suele ser más redondo y compacto que uno de 4 hebras."
+      ]
+    },
+    {
+      "heading": "Tabla completa de equivalencias PE japonés a milímetros, libras y kilos",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla recoge las equivalencias estándar japonesas entre número Gou (PE), diámetro teórico en milímetros, resistencia media en libras (lb) y carga de rotura aproximada en kilogramos (kg) para trenzados modernos de 8 hebras. Ten en cuenta que la resistencia en libras varía según la calidad de la fibra (Dyneema, Spectra o Izanas) y la compactación del trenzado."
+      ],
+      "table": {
+        "headers": [
+          "PE (# Gou)",
+          "Diámetro teórico (mm)",
+          "Resistencia media (lb)",
+          "Equivalencia aprox. (kg)",
+          "Uso principal recomendado"
+        ],
+        "rows": [
+          [
+            "PE #0.3",
+            "0,090 mm",
+            "6 – 7 lb",
+            "2,7 – 3,2 kg",
+            "Ajing, trucha ultraligera, microvinilos"
+          ],
+          [
+            "PE #0.4",
+            "0,104 mm",
+            "8 – 9 lb",
+            "3,6 – 4,1 kg",
+            "Rockfishing fino y street fishing"
+          ],
+          [
+            "PE #0.6",
+            "0,128 mm",
+            "10 – 12 lb",
+            "4,5 – 5,4 kg",
+            "Eging, spinning ligero, perca y bass fino"
+          ],
+          [
+            "PE #0.8",
+            "0,148 mm",
+            "14 – 16 lb",
+            "6,3 – 7,2 kg",
+            "Spinning medio-ligero, lubina en ría"
+          ],
+          [
+            "PE #1.0",
+            "0,165 mm",
+            "16 – 20 lb",
+            "7,2 – 9,0 kg",
+            "Spinning polivalente mar y agua dulce"
+          ],
+          [
+            "PE #1.2",
+            "0,185 mm",
+            "20 – 24 lb",
+            "9,0 – 10,8 kg",
+            "Lubina, robalo y bass en cobertura"
+          ],
+          [
+            "PE #1.5",
+            "0,205 mm",
+            "24 – 28 lb",
+            "10,8 – 12,7 kg",
+            "Spinning costa, baila, anjova ligera"
+          ],
+          [
+            "PE #2.0",
+            "0,235 mm",
+            "30 – 35 lb",
+            "13,6 – 15,8 kg",
+            "Shore jigging ligero, dorado y corvina"
+          ],
+          [
+            "PE #2.5",
+            "0,260 mm",
+            "35 – 42 lb",
+            "15,8 – 19,0 kg",
+            "Jigging medio y spinning pesado de costa"
+          ],
+          [
+            "PE #3.0",
+            "0,285 mm",
+            "40 – 50 lb",
+            "18,1 – 22,6 kg",
+            "Slow jigging, palometón y anjova grande"
+          ],
+          [
+            "PE #4.0",
+            "0,330 mm",
+            "55 – 65 lb",
+            "25,0 – 29,5 kg",
+            "Popping ligero, jigging profundo"
+          ],
+          [
+            "PE #5.0",
+            "0,370 mm",
+            "70 – 80 lb",
+            "31,7 – 36,2 kg",
+            "Popping tropical y atún mediano"
+          ],
+          [
+            "PE #6.0",
+            "0,405 mm",
+            "80 – 90 lb",
+            "36,2 – 40,8 kg",
+            "Spinning pesado de atún y GT"
+          ],
+          [
+            "PE #8.0",
+            "0,470 mm",
+            "100 – 120 lb",
+            "45,3 – 54,4 kg",
+            "Popping extremo y pesca de altura"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Regla de oro al mirar bobinas de carrete",
+        "text": "Si tu carrete indica capacidad en formato PE (por ejemplo, PE 1.5 - 200 m), respeta ese número aunque el fabricante europeo de un trenzado ponga '0,16 mm' en la caja. Muchos trenzados vendidos en Europa declaran un diámetro óptico inferior al real para parecer más finos."
+      }
+    },
+    {
+      "heading": "Por qué los milímetros americanos y europeos no coinciden con Japón",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al calcular cuánto hilo cabe en un carrete nace de comparar etiquetas de Estados Unidos, Europa y Japón. En Estados Unidos, las líneas trenzadas se clasifican por resistencia en libras (test lb), y el diámetro en pulgadas o milímetros suele corresponder al equivalente aproximado en monofilamento o a una medición óptica en seco, no al volumen real que ocupa en la bobina.",
+        "Por ejemplo, un trenzado americano etiquetado como 15 lb puede ocupar en el carrete el mismo espacio que un PE #1.5 japonés (0,205 mm reales), aunque en la caja figure un diámetro de 0,15 mm o 0,18 mm. Por eso, cuando llenas un carrete 2500 pensando que entran 200 metros de un 0,16 mm genérico, es habitual que te sobren entre 30 y 50 metros sin poder bobinar."
+      ],
+      "bullets": [
+        "En Japón manda el número PE (#): el volumen en bobina es predecible.",
+        "En EE. UU. manda la resistencia en lb: un 20 lb suele equivaler a PE #1.5 o #2.0 según la marca.",
+        "En Europa muchas marcas indican mm optimistas medidos con poca tensión; añade un 15-20% de margen al calcular la capacidad."
+      ]
+    },
+    {
+      "heading": "Cómo elegir el bajo de línea de fluorocarbono según tu PE",
+      "level": 2,
+      "paragraphs": [
+        "El trenzado PE ofrece sensibilidad directa y lance largo, pero su resistencia a la abrasión contra piedras, conchas o dientes es limitada. Por eso conviene rematar siempre con un bajo de línea (líder) de fluorocarbono o monofilamento de entre 80 cm y 2 metros unido mediante nudo FG, Albright modificado o Uni-to-Uni.",
+        "Para mantener un equilibrio seguro en el nudo y evitar partir la línea madre en un enroque, el bajo de fluorocarbono debe tener una resistencia en libras igual o ligeramente inferior (en torno al 70-90%) a la del trenzado principal. En términos prácticos, si pescas con PE #1.0 (16-20 lb), un fluorocarbono de 0,26 mm a 0,33 mm (10-15 lb) trabajará con total armonía."
+      ]
+    },
+    {
+      "heading": "Errores habituales al convertir PE a kilos y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos pescadores confunden la carga de rotura lineal de la etiqueta con el peso del pez que pueden capturar. Que un PE #1.2 declare 10 kg (22 lb) no significa que debas tarar el freno del carrete a 10 kg ni que no puedas sacar un robalo o una lubina de 6 kg con un PE #0.8.",
+        "En acción de pesca, la caña absorbe gran parte de la tracción y el freno del carrete suele ajustarse entre el 25% y el 33% de la resistencia del hilo más débil del conjunto. Así, con un PE #1.0 de unos 8 kg de rotura, un tarado real de freno de 2 a 2,5 kg permite cansar peces de gran porte sin fatigar el nudo ni abrir anzuelos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A cuántos milímetros equivale exactamente un hilo PE #1.0?",
+      "answer": "En la escala japonesa Gou, un PE #1.0 corresponde a un diámetro teórico de 0,165 mm. En la práctica, según si el trenzado es de 4 u 8 hebras y su recubrimiento, el grosor real oscila entre 0,16 mm y 0,18 mm, con una resistencia media de 16 a 20 lb (7 a 9 kg)."
+    },
+    {
+      "question": "¿Qué PE necesito para un carrete de spinning 2500 o 3000?",
+      "answer": "Para un carrete 2500 o 3000 de spinning ligero o medio, el rango ideal va de PE #0.8 a PE #1.5. Si buscas trucha o black bass fino, elige PE #0.6 o #0.8; para lubina, robalo o pesca polivalente de costa, un PE #1.0 o #1.2 ofrece el mejor equilibrio entre lance y resistencia."
+    },
+    {
+      "question": "¿Por qué en algunas cajas europeas un 0,16 mm aguanta más kilos que un PE #1.0?",
+      "answer": "Porque muchas marcas occidentales miden el diámetro aplastado o declaran la resistencia máxima en condiciones de laboratorio ideales, mientras que el estándar japonés PE mide masa lineal constante. En la bobina, ese supuesto '0,16 mm' suele ocupar el mismo volumen que un PE #1.5 o #2.0 japonés."
+    },
+    {
+      "question": "¿Puedo usar un bajo de fluorocarbono más grueso que mi trenzado PE?",
+      "answer": "En milímetros, el fluorocarbono siempre será más grueso que el trenzado porque a igual diámetro el PE es mucho más resistente. Lo importante es que la resistencia en libras o kilos del fluorocarbono sea igual o algo menor que la del trenzado para que, si enrocas, parta por el bajo y salves la línea principal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hilos-trenzados-pesca",
+    "mejores-fluorocarbonos-pesca-bajos-linea",
+    "powerpro-spectra-super-8-slick-v2-analisis",
+    "mejores-hilos-monofilamento-nylon-pesca"
+  ]
+}

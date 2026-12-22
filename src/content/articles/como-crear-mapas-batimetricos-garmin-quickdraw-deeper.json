@@ -1,0 +1,202 @@
+{
+  "id": 94,
+  "slug": "como-crear-mapas-batimetricos-garmin-quickdraw-deeper",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "detectores-de-peces-y-sondas",
+  "title": "Cómo crear tus propios mapas batimétricos con Quickdraw y Deeper",
+  "metaDescription": "Mapea embalses y zonas costeras inéditas registrando curvas de nivel cada 30 cm para encontrar cortados, cauces sumergidos y terrazas productivas.",
+  "primaryKeyword": "como crear mapas batimetricos garmin quickdraw deeper",
+  "secondaryKeywords": [
+    "sonda pesca gps chirp",
+    "detector peces orilla kayak",
+    "transductor batimetria",
+    "comprar amazon opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Garmin Striker Vivid 4cv",
+    "Deeper CHIRP+ 2"
+  ],
+  "fishingSpecBadge": {
+    "lineOrGearType": "Cartografía batimétrica personal",
+    "diameterOrSize": "Curvas de nivel cada 30 cm (1 ft)",
+    "capacityOrAction": "Velocidad de barrido 3–7 km/h",
+    "environment": "Embalses, lagos, ríos y costa",
+    "modality": "Kayak, pato, embarcación y orilla"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1379,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para crear mapas batimétricos propios con Garmin Quickdraw Contours o Deeper, necesitas una sonda con GPS integrado, activar la función de grabación de contornos y navegar o recoger la sonda de forma continua a entre 3 y 7 km/h realizando pasadas paralelas separadas unos 10–15 metros. Así registrarás curvas de nivel cada 30 cm y detectarás cortados, cauces y mesas sumergidas.",
+  "products": [
+    {
+      "name": "Garmin Striker Vivid 4cv",
+      "badge": "🚤 Mejor Sonda Fija para Kayak y Barco",
+      "bestFor": "Crear mapas Quickdraw Contours en tiempo real con pantalla a color desde kayak o embarcación",
+      "gearType": "Sonda GPS CHIRP + ClearVü (4,3 pulgadas)",
+      "diameterOrWeight": "Transductor GT20-TM incluido",
+      "capacityOrSpec": "Memoria para 800.000 hectáreas en Quickdraw",
+      "priceRange": "210–260 € / $",
+      "keySpecs": [
+        "Software Garmin Quickdraw Contours integrado de serie",
+        "Sonda tradicional CHIRP y escaneo ClearVü de alta definición",
+        "Paletas de 7 colores Vivid para distinguir fondo duro y blando",
+        "Wi-Fi integrado para sincronizar mapas con la app ActiveCaptain"
+      ],
+      "pros": [
+        "Dibuja las curvas de nivel en pantalla al instante mientras navegas",
+        "Consumo eléctrico muy contenido para baterías de 12V 7Ah en kayak",
+        "Excelente relación prestaciones-precio sin necesidad de tarjetas cartográficas"
+      ],
+      "cons": [
+        "Pantalla de 4,3 pulgadas algo justa si divides vista en tres paneles",
+        "No admite cartas náuticas comerciales BlueChart"
+      ],
+      "analysis": "La Garmin Striker Vivid 4cv es la herramienta más accesible para cartografiar embalses enteros desde un kayak o barco pequeño. Su función Quickdraw Contours viene preinstalada de fábrica y no requiere pagar licencias adicionales: basta pulsar 'Iniciar grabación' en el menú para que la pantalla vaya rellenando las líneas batimétricas cada 30 cm en tiempo real. Además, gracias al Wi-Fi integrado y la app ActiveCaptain, puedes descargar mapas compartidos por otros pescadores antes de salir de casa.",
+      "queryES": "Garmin Striker Vivid 4cv sonda pesca",
+      "queryUS": "Garmin Striker Vivid 4cv fishfinder"
+    },
+    {
+      "name": "Deeper CHIRP+ 2",
+      "badge": "🎯 Referencia Lanzable desde Orilla",
+      "bestFor": "Mapear orillas, reculas y puestos de carpfishing sin necesidad de embarcación",
+      "gearType": "Sonda lanzable CHIRP con GPS",
+      "diameterOrWeight": "90 g / Alcance Wi-Fi 100 m",
+      "capacityOrSpec": "Batería hasta 15 horas y mapas en Fish Deeper",
+      "priceRange": "290–340 € / $",
+      "keySpecs": [
+        "Tres haces CHIRP (estrecho 7°, medio 20° y ancho 47°)",
+        "GPS de alta precisión integrado en la esfera",
+        "Plataforma Fish Deeper / Lakebook para revisar mapas en PC",
+        "Modos específicos para orilla, barco y pesca en hielo"
+      ],
+      "pros": [
+        "Permite mapear zonas inaccesibles en barco lanzando desde la orilla",
+        "El haz estrecho de 7° ofrece datos batimétricos muy precisos en cortados",
+        "Autonomía real sobresaliente para todo el fin de semana"
+      ],
+      "cons": [
+        "Requiere suscripción Premium para acceder a todos los mapas globales offline",
+        "Inversión elevada frente a sondas sin CHIRP"
+      ],
+      "analysis": "Si pescas principalmente desde la orilla o en pato, el Deeper CHIRP+ 2 te permite levantar mapas batimétricos de alta precisión sin instalar cables ni baterías externas. Al seleccionar el modo 'Pesca desde la orilla con GPS', cada lance y recogida suave dibuja automáticamente el relieve del fondo en la pantalla del teléfono y lo sincroniza en la nube de Fish Deeper para analizarlo después con calma en el ordenador.",
+      "queryES": "Deeper CHIRP+ 2 sonda lanzable",
+      "queryUS": "Deeper CHIRP+ 2 smart sonar"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es un mapa batimétrico y por qué cambia tu forma de pescar",
+      "level": 2,
+      "paragraphs": [
+        "Un mapa batimétrico es el equivalente acuático a un mapa topográfico de montaña: en lugar de mostrar la altitud del terreno, representa la profundidad del fondo mediante líneas o curvas de nivel (isóbatas) dibujadas habitualmente cada 30 centímetros. Donde ves muchas líneas muy juntas significa que existe un cortado abrupto o un veril pronunciado; donde las líneas aparecen muy separadas tienes una meseta o playa suave.",
+        "En embalses y lagos interiores donde no existen cartas náuticas comerciales —o donde los mapas antiguos no reflejan los cambios de sedimento—, crear tu propia cartografía te permite localizar antiguos cauces de río, terrazas de piedra, entradas de arroyos y puntos de emboscada para lucio, black bass, lucioperca o carpa en cuestión de minutos."
+      ]
+    },
+    {
+      "heading": "Cómo grabar mapas con Garmin Quickdraw Contours paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en sondas de consola como la Garmin Striker Vivid 4cv como en la sonda lanzable Striker Cast GPS, el flujo de trabajo con Quickdraw Contours es gratuito y muy directo:",
+        "En la pantalla de carta o mapa Quickdraw, abre el menú y activa 'Quickdraw Contours > Iniciar grabación'. Verás aparecer un círculo verde alrededor de tu icono de embarcación o de la sonda lanzable, lo que indica que el GPS tiene buena señal y está registrando datos de profundidad en la memoria interna. Si navegas en kayak o barco, mantén una velocidad constante de entre 4 y 7 km/h; si recoges desde la orilla, haz una recogida lenta y uniforme sin tirones para que la bola no cabecee."
+      ],
+      "callout": {
+        "label": "Regla de oro en embalses con nivel variable",
+        "text": "En España y Latinoamérica los embalses suben y bajan varios metros a lo largo del año. Antes de empezar a grabar, configura el 'Desplazamiento de grabación' (Offset) en Quickdraw Contours o anota la cota del embalse ese día; si grabas una zona en agosto y vuelves en invierno con 4 metros más de agua, podrás compensar visualmente las cotas sin mezclar datos erróneos."
+      }
+    },
+    {
+      "heading": "Cómo mapear con Deeper desde orilla o embarcación",
+      "level": 2,
+      "paragraphs": [
+        "Con el ecosistema Deeper (PRO+ 2, CHIRP+ 2 o Striker Cast GPS en Garmin), el procedimiento desde orilla sigue la técnica del abanico. Lanza la sonda lo más lejos posible, espera 3 o 4 segundos a que el GPS fije tu posición exacta sobre la superficie y comienza a recoger muy despacio manteniendo la puntera baja.",
+        "Realiza un primer lance recto a las 12 en punto, un segundo lance ligeramente abierto a la derecha y otro a la izquierda, dejando unos 10 metros de separación entre trayectorias. La aplicación interpolará automáticamente el espacio entre pasadas y rellenará el mapa de color (de tonos claros en aguas someras a azul oscuro en las zonas más profundas)."
+      ]
+    },
+    {
+      "heading": "Parámetros óptimos de escaneo: Garmin Quickdraw vs Deeper",
+      "level": 2,
+      "paragraphs": [
+        "Respetar la velocidad de desplazamiento y la apertura del haz del transductor marca la diferencia entre un mapa lleno de escalones falsos y una batimetría limpia y fiable."
+      ],
+      "table": {
+        "headers": [
+          "Parámetro",
+          "Garmin Quickdraw (Barco/Kayak)",
+          "Garmin Striker Cast GPS (Orilla)",
+          "Deeper CHIRP+ 2 (Orilla/Kayak)"
+        ],
+        "rows": [
+          [
+            "Velocidad ideal",
+            "4 – 8 km/h (máx. 15 km/h)",
+            "Recogida lenta continua (2–4 km/h)",
+            "Recogida lenta (2–5 km/h)"
+          ],
+          [
+            "Separación entre pasadas",
+            "12 – 20 metros según fondo",
+            "8 – 12 metros en abanico",
+            "8 – 15 metros (haz medio 20°)"
+          ],
+          [
+            "Resolución de curvas",
+            "30 cm (1 pie)",
+            "30 cm (1 pie)",
+            "Hasta 30 cm en Lakebook / App"
+          ],
+          [
+            "Uso de comunidad",
+            "ActiveCaptain (descarga gratuita)",
+            "Striker Cast App (comunidad Quickdraw)",
+            "Fish Deeper (mapas globales con plan)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué estructuras buscar en tus nuevos mapas batimétricos",
+      "level": 2,
+      "paragraphs": [
+        "Una vez completado el barrido de una recula o una punta de piedra, dedica unos minutos a interpretar el dibujo antes de ponerte a pescar. Busca los siguientes patrones clave:"
+      ],
+      "bullets": [
+        "Codos del antiguo cauce sumergido: los cambios bruscos de dirección en el lecho del río original concentran corriente, oxígeno y peces pasto.",
+        "Islotes o altos sumergidos (humps): elevaciones aisladas rodeadas de mayor profundidad donde los depredadores acorralan a los bancos de alburnos o bogas.",
+        "Transiciones de pendiente: el punto exacto donde un cortado muy vertical (líneas juntas) pasa a una terraza plana (líneas separadas) suele ser la zona de paso más productiva."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pierde el mapa batimétrico si apago la sonda o cierro la aplicación?",
+      "answer": "No. En Garmin Striker Vivid el mapa se guarda directamente en la memoria interna del equipo, y tanto en Striker Cast GPS como en Deeper los datos quedan almacenados de forma local en tu teléfono y pueden respaldarse en tu cuenta de usuario."
+    },
+    {
+      "question": "¿Cuánto tiempo se tarda en mapear una recula o puesto de pesca desde orilla?",
+      "answer": "Con unos 10 o 12 lances en abanico separados entre 8 y 10 metros puedes cartografiar un área completa de unos 50 x 50 metros en apenas 15 minutos, tiempo suficiente para identificar la caída principal y la profundidad exacta del puesto."
+    },
+    {
+      "question": "¿Es obligatorio compartir mis mapas batimétricos con otros pescadores?",
+      "answer": "No. Tanto Garmin Quickdraw (mediante ActiveCaptain) como Deeper permiten mantener tus escaneos en modo estrictamente privado. Tú decides si quieres subir zonas concretas a la comunidad pública o conservar tus puestos secretos solo en tu dispositivo."
+    },
+    {
+      "question": "¿Qué frecuencia de sonda es mejor para crear mapas batimétricos precisos?",
+      "answer": "Para cartografía de precisión en aguas dulces o costeras poco profundas, conviene usar haces estrechos o frecuencias medias-altas (200 kHz, 240 kHz o 260 kHz), ya que leen exactamente la vertical bajo el transductor sin promediar demasiado los laterales de un cortado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sondas-detectores-peces-orilla-kayak-barco",
+    "garmin-striker-vivid-4cv-5cv-sonda-analisis",
+    "mejores-sondas-pesca-portatiles-lanzables-movil",
+    "mejores-sondas-pesca-gps-chirp-kayak-barco"
+  ]
+}
