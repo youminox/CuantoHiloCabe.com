@@ -87,6 +87,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/carlos-eden-lingan-borja/" className="transition hover:text-[#b8e635]">
+                  Titular y Dirección Editorial
+                </Link>
+              </li>
+              <li>
                 <Link href="/aviso-legal/" className="transition hover:text-[#b8e635]">
                   Aviso Legal y Contacto
                 </Link>
@@ -97,8 +102,14 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-white/55 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN} — Titularidad de {LEGAL_OWNER.name},{" "}
-            {LEGAL_OWNER.address} ({LEGAL_OWNER.email}).
+            © {new Date().getFullYear()} {SITE_DOMAIN}. Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-white underline decoration-[#b8e635] underline-offset-4 hover:text-[#b8e635]"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
           </p>
           <p>Amazon.es (España) · Amazon.com (USA y Latinoamérica)</p>
         </div>
