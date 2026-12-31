@@ -1,5 +1,6 @@
 export const AMAZON_TAG_US = "charlielingan-20";
 export const AMAZON_TAG_ES = "charlielingan-21";
+export const AMAZON_REGION_EVENT = "chc-amazon-region-change";
 
 export type AmazonStoreRegion = "ES" | "US";
 
@@ -170,3 +171,66 @@ export const FEATURED_AMAZON_CATALOG: Record<string, AmazonProductRecommendation
     ctaLabel: "Ver modelos en Amazon",
   },
 };
+
+export const HOME_STAR_PRODUCTS: AmazonProductRecommendation[] = [
+  {
+    id: "star-daiwa-j-braid-x8",
+    badge: "🧵 Trenzado 8x Top Ventas",
+    title: "Daiwa J-Braid Grand X8 — Trenzado 8 Hebras",
+    subtitle:
+      "Perfil redondo ultrasuave en fibras IZANAS para máximo lance en carretes spinning 2500 a 5000 y bobinado sin memoria.",
+    features: [
+      "Disponible en bobinas de 135 m y 300 m (PE #0.6 a #3.0)",
+      "Factor de empaquetamiento 0.94× de gran precisión en bobina",
+      "Alta resistencia a la abrasión en agua dulce y salada",
+    ],
+    queryES: "Daiwa J-Braid Grand X8 hilo trenzado pesca",
+    queryUS: "Daiwa J-Braid Grand X8 braided fishing line",
+    ctaLabel: "Ver calibres en Amazon",
+  },
+  {
+    id: "star-powerpro-spectra",
+    badge: "💪 Trenzado Todoterreno",
+    title: "PowerPro Spectra / Super 8 Slick V2",
+    subtitle:
+      "Referencia mundial en durabilidad frente a rocas, espigones y vegetación densa con relación resistencia/diámetro contrastada.",
+    features: [
+      "Fibras Spectra de altísima tenacidad para spinning, jigging y mar",
+      "Mínima elasticidad para clavadas firmes a larga distancia",
+      "Bobinas comerciales de 135 m, 275 m y 455 m",
+    ],
+    queryES: "PowerPro hilo trenzado pesca",
+    queryUS: "PowerPro Spectra braided fishing line",
+    ctaLabel: "Ver bobinas en Amazon",
+  },
+  {
+    id: "star-seaguar-fluorocarbono",
+    badge: "💎 Fluorocarbono 100%",
+    title: "Seaguar Fluorocarbono 100% — Bajo de Línea",
+    subtitle:
+      "Índice de refracción cercano al agua para invisibilidad real frente a lubina, dorada, trucha y black bass recelosos.",
+    features: [
+      "Hundimiento rápido y alta resistencia a la abrasión en rocas",
+      "Ideal para unir con nudo FG o Albright a tu trenzado principal",
+      "Calibres desde 0,18 mm (finesse) hasta 0,50 mm (spinning pesado)",
+    ],
+    queryES: "Seaguar fluorocarbono hilo pesca",
+    queryUS: "Seaguar InvizX fluorocarbon fishing line",
+    ctaLabel: "Ver diámetros en Amazon",
+  },
+  {
+    id: "star-shimano-stradic",
+    badge: "⚙️ Carrete Spinning Pro",
+    title: "Shimano Stradic FM / Vanford — Spinning de Precisión",
+    subtitle:
+      "Engranajes Hagane y bobinado oscilante uniforme que evita pelucas con trenzados finos en jornadas exigentes de costa y embalse.",
+    features: [
+      "Bobina AR-C optimizada para lances largos con trenzado PE",
+      "Sellado X-Protect contra salitre para uso intensivo en mar",
+      "Tallas 2500, 3000, 4000 y 5000 con freno suave y progresivo",
+    ],
+    queryES: "Shimano Stradic carrete pesca spinning",
+    queryUS: "Shimano Stradic spinning fishing reel",
+    ctaLabel: "Ver tallas en Amazon",
+  },
+];

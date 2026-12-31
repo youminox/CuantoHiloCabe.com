@@ -3,8 +3,7 @@ import Link from "next/link";
 import FishingHero from "@/components/FishingHero";
 import LineCapacityCalculator from "@/components/LineCapacityCalculator";
 import LineMaterialMatrix from "@/components/LineMaterialMatrix";
-import AmazonProductCard from "@/components/AmazonProductCard";
-import { FEATURED_AMAZON_CATALOG } from "@/lib/amazon";
+import AmazonHomeShowcase from "@/components/AmazonHomeShowcase";
 import {
   getFeaturedInformationalArticles,
   getFeaturedTransactionalArticlesWithImages,
@@ -355,23 +354,8 @@ export default function HomePage() {
         </section>
       )}
 
-      {/* 9. SELECCIÓN DESTACADA DE PRODUCTOS EN AMAZON */}
-      <section className="wrap py-10" data-reveal>
-        <span className="eyebrow">Equipamiento Verificado en Amazon</span>
-        <h2 className="mt-2 font-display text-2xl font-extrabold text-[#071b2c] sm:text-3xl">
-          Básicos de referencia para tu próximo equipo
-        </h2>
-        <div className="mt-6 grid gap-6 lg:grid-cols-2">
-          <AmazonProductCard
-            product={FEATURED_AMAZON_CATALOG["hilos-y-lineas-de-pesca"]}
-            cluster="hilos-y-lineas-de-pesca"
-          />
-          <AmazonProductCard
-            product={FEATURED_AMAZON_CATALOG["carretes-de-pesca"]}
-            cluster="carretes-de-pesca"
-          />
-        </div>
-      </section>
+      {/* 9. VITRINA VIVA DE PRODUCTOS ESTRELLA EN AMAZON */}
+      <AmazonHomeShowcase />
 
       {/* 10. PREGUNTAS FRECUENTES DE PORTADA */}
       <section className="wrap py-10 sm:py-14" data-reveal>

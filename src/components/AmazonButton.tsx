@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from "react";
 import {
+  AMAZON_REGION_EVENT,
+  AMAZON_TAG_ES,
   buildAmazonUrl,
   detectUserAmazonRegion,
   type AmazonStoreRegion,
@@ -13,11 +15,27 @@ interface AmazonButtonProps {
   queryUS: string;
   asinES?: string;
   asinUS?: string;
+  liveUrl?: string | null;
   label?: string;
   articleSlug?: string;
   productTitle?: string;
   cluster?: string;
   compact?: boolean;
+  regionOverride?: AmazonStoreRegion;
+  onRegionChange?: (region: AmazonStoreRegion) => void;
+  hideRegionToggle?: boolean;
+}
+
+function ensureEsTag(rawUrl: string): string {
+  try {
+    const parsed = new URL(rawUrl);
+    if (!parsed.searchParams.get("tag")) {
+      parsed.searchParams.set("tag", AMAZON_TAG_ES);
+    }
+    return parsed.toString();
+  } catch {
+    return rawUrl;
+  }
 }
 
 export default function AmazonButton({
@@ -25,19 +43,49 @@ export default function AmazonButton({
   queryUS,
   asinES,
   asinUS,
-  label = "Ver precio en Amazon",
+  liveUrl,
+  label = "Ver en Amazon",
   articleSlug,
   productTitle,
   cluster,
   compact = false,
+  regionOverride,
+  onRegionChange,
+  hideRegionToggle = false,
 }: AmazonButtonProps) {
-  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
+  const [internalRegion, setInternalRegion] = useState<AmazonStoreRegion>("ES");
 
   useEffect(() => {
-    setRegion(detectUserAmazonRegion());
+    setInternalRegion(detectUserAmazonRegion());
+    const onGlobalChange = (ev: Event) => {
+      const next = (ev as CustomEvent<{ region?: AmazonStoreRegion }>).detail?.region;
+      if (next === "ES" || next === "US") {
+        setInternalRegion(next);
+      }
+    };
+    window.addEventListener(AMAZON_REGION_EVENT, onGlobalChange);
+    return () => window.removeEventListener(AMAZON_REGION_EVENT, onGlobalChange);
   }, []);
 
-  const href = buildAmazonUrl({ queryES, queryUS, asinES, asinUS }, region);
+  const region = regionOverride ?? internalRegion;
+
+  const toggleRegion = () => {
+    const next: AmazonStoreRegion = region === "ES" ? "US" : "ES";
+    setInternalRegion(next);
+    if (onRegionChange) {
+      onRegionChange(next);
+    }
+    if (typeof window !== "undefined") {
+      window.dispatchEvent(
+        new CustomEvent(AMAZON_REGION_EVENT, { detail: { region: next } })
+      );
+    }
+  };
+
+  const href =
+    region === "ES" && liveUrl
+      ? ensureEsTag(liveUrl)
+      : buildAmazonUrl({ queryES, queryUS, asinES, asinUS }, region);
 
   const trackClick = () => {
     try {
@@ -78,14 +126,16 @@ export default function AmazonButton({
         </span>
       </a>
 
-      <button
-        type="button"
-        onClick={() => setRegion((r) => (r === "ES" ? "US" : "ES"))}
-        className="cursor-pointer rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 font-mono text-[10px] font-semibold text-slate-600 transition-colors hover:border-[#0088b8] hover:text-[#071b2c]"
-        title="Cambiar tienda de Amazon entre España y USA/Latinoamérica"
-      >
-        {region === "ES" ? "🌎 USA / LatAm" : "🇪🇸 España"}
-      </button>
+      {!hideRegionToggle && (
+        <button
+          type="button"
+          onClick={toggleRegion}
+          className="cursor-pointer rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 font-mono text-[10px] font-semibold text-slate-600 transition-colors hover:border-[#0088b8] hover:text-[#071b2c]"
+          title="Cambiar tienda de Amazon entre España y USA/Latinoamérica"
+        >
+          {region === "ES" ? "🌎 USA / LatAm" : "🇪🇸 España"}
+        </button>
+      )}
     </div>
   );
 }
